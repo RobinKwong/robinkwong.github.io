@@ -9,7 +9,7 @@ I set out at the beginning of the [FT-Nikkei fellowship](/fellowship/) asking ho
 
 I start with the position that we needed to rebuild from the ground up. I felt that our current model &mdash; one-way broadcasting optimised and personalised to deliver the most relevant information &mdash; is broken. It is leading to increasing tribalism, facts losing their persuasive powers, and, as my friend Lisa Charlotte Rost [noted](https://lisacharlotterost.github.io/2017/05/07/why-do-we-not-believe-in-facts/), "in more and more cases, we don’t have a discussion of what we should do, but what is true in the first place."
 
-<div class="videowrapper"><iframe width="560" height="315" src="https://www.youtube.com/embed/GnNazd3jZXU" frameborder="0" allowfullscreen></iframe></div>
+<div class="videowrapper"><iframe title="Video: Data Vis or: Why you don&#x27;t believe in facts, and how to fix it (re:publica 2017)" width="560" height="315" src="https://www.youtube.com/embed/GnNazd3jZXU" frameborder="0" allowfullscreen></iframe></div>
 
 <p></p>
 
@@ -56,4 +56,4 @@ As the late, great Leonard Cohen sang:
 > There is a crack, a crack in everything <br>
 > That’s how the light gets in.
 
-<div class="videowrapper"><iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/BCS_MwkWzes?rel=0" frameborder="0" allowfullscreen></iframe></div>
+<div class="videowrapper"><iframe title="Video: Leonard Cohen, Anthem" width="560" height="315" src="https://www.youtube-nocookie.com/embed/BCS_MwkWzes?rel=0" frameborder="0" allowfullscreen></iframe></div>

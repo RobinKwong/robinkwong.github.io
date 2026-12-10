@@ -6,7 +6,7 @@ tags: [games, digital, design]
 permalink: /florence-act-one/
 ---
 
-<iframe width="560" height="315" src="https://www.youtube-nocookie.com/embed/HPUwFEhgvVA?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+<iframe title="Video: Florence launch trailer" width="560" height="315" src="https://www.youtube-nocookie.com/embed/HPUwFEhgvVA?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
 
 [Florence](http://florencegame.com/) is an iOS mobile game that tells the story of a young woman's first love and subsequent heartbreak.
 

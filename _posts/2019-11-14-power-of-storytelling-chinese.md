@@ -145,7 +145,7 @@ Uber遊戲的成功使我們能夠繼續將遊戲設計技術應用於新聞業�
 
 如果我們將新聞業和詩詞共冶一爐又會如何呢？
 
-<div class="videowrapper"><iframe width="560" height="315" src="https://www.youtube.com/embed/8cZe2ihEZO8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="videowrapper"><iframe title="Video: Brexit: a cry from the Irish border (FT Standpoint)" width="560" height="315" src="https://www.youtube.com/embed/8cZe2ihEZO8" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 先簡單解釋和說明背景：「愛爾蘭邊境保障措施」一直是英國脫歐最有爭議的問題之一。 假如英國和歐盟未能達成共識，這將會是一項保險政策去決定愛爾蘭邊境的海關和出入境等措施。
 
@@ -153,7 +153,7 @@ Uber遊戲的成功使我們能夠繼續將遊戲設計技術應用於新聞業�
 
 這部電影對我們來說也是很成功。在電影節放映時，觀眾指這帶給了他們關於「邊境保障措施」的不同觀點。但同樣，詩詞只是一種情感敍事的形式。如果我們將新聞和戲劇結合起來又會怎麼樣？
 
-<div class="videowrapper"><iframe width="560" height="315" src="https://www.youtube.com/embed/j43XK0wzMd4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
+<div class="videowrapper"><iframe title="Video: Climate change: a cry from the future (FT)" width="560" height="315" src="https://www.youtube.com/embed/j43XK0wzMd4" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div>
 
 這是我同事朱麗葉製作的另一部電影。我們與皇家法院劇院的作家以及氣候科學家合作，探討如果我們現在不採取行動應對氣候危機，那麼2050年將會出現怎樣的新聞
 
