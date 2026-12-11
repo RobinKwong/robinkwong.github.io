@@ -1,3 +1,75 @@
+- title: <a href="https://www.youtube.com/watch?v=OLnLiTqemKE">How to Be Clear When You Can't Be Certain (Christine Zhang, posit::conf 2026)</a>
+  description: "Practical lessons on showing uncertainty, from polling charts and the election-night needle to jobs-report revisions"
+  date: 04/12/2026
+
+- title: <a href="https://weirdlittleapps.com/">weird little apps</a>
+  description: "A hand-picked collection of small, strange software, from a directory of 24,800 lighthouses to a guide to the world's pancakes"
+  date: 03/12/2026
+
+- title: <a href="https://swarmcha.se/posts/chinese-agent-fleet-full-report">We found a Tencent agent fleet</a>
+  description: "Hackathon researchers track a fleet of AI agents on Tencent's cloud querying Amap, China's answer to Google Maps. Reads like a detective story, right up to the agents apparently reading the researchers' first report"
+  date: 15/10/2026
+
+- title: <a href="https://rjionline.org/innovation/how-creativity-unlocks-connection/">How creativity unlocks connection</a>
+  description: "RJI research into local journalism, which starts with a room of people dancing in the dark at 10am on a Saturday in a North Wales slate-mining town"
+  date: 15/10/2026
+
+- title: <a href="https://anyhumanever.com/sources">Any Human Ever&#58; Sources</a>
+  description: "A project that draws human lives from 103 datasets labels every source by how much to trust it: data downloaded from the original, a model's claim about what the original says, or a fact a model asserts with no source at all"
+  date: 04/09/2026
+
+- title: <a href="https://www.theatlantic.com/games/lemony-snicket-suspicious-incident-dubious-park/">Lemony Snicket's Suspicious Incident in Dubious Park</a>
+  description: "A murder mystery from The Atlantic's games section: question the characters and comb the scene for clues"
+  date: 15/07/2026
+
+- title: <a href="https://www.gamepoems.com/">Game Poems</a>
+  description: "A playable literary magazine of short videogames that work as poems"
+  date: 30/06/2026
+
+- title: <a href="https://walzr.com/empty-screenings">Empty screenings</a>
+  description: "Finds the AMC cinema showings near you that have sold no tickets at all, which is about one in ten of them"
+  date: 18/06/2026
+
+- title: <a href="https://lebaguetteindex.fr/">Le prix de la baguette tradition en France</a>
+  description: "An AI agent phoned 5,173 bakeries in 147 French towns to find out what a baguette costs, and lets you find the cheapest near you"
+  date: 22/05/2026
+
+- title: <a href="https://jakubgornicki.com/blog/sea-of-sameness">The Sea of Sameness</a>
+  description: "A review of more than 4,000 news brand campaigns from 130 years of press history, which finds almost all of them saying the same four things: truth, objective, independent, trust"
+  date: 18/05/2026
+
+- title: <a href="https://davidfostergraphics.substack.com/p/the-data-that-ate-the-story">The data that ate the story</a>
+  description: "A designer sets out to chart NYC's worst pizza, has no collaborator to lean on, and follows the data somewhere he didn't plan to go"
+  date: 18/05/2026
+
+- title: <a href="https://walzr.com/in-every-language/crying">Crying in every language</a>
+  description: "One topic, such as crying, shown through the images each Wikipedia language edition picks for it"
+  date: 05/03/2026
+
+- title: <a href="https://gradient.horse/">gradient.horse</a>
+  description: "Draw a horse and watch it run"
+  date: 05/02/2026
+
+- title: <a href="https://www.nytimes.com/interactive/2024/09/26/upshot/ten-minute-challenge-bridge.html">10-Minute Challenge&#58; Hiroshige's 'Sudden Rain'</a>
+  description: "Asks you to look at one print for ten uninterrupted minutes, with a few prompts on how your eye moves through it"
+  date: 03/10/2024
+
+- title: <a href="https://ismy.blue/">Is my blue your blue?</a>
+  description: "The whole page is the colour swatch. One question, two buttons: is this blue or green?"
+  date: 05/09/2024
+
+- title: <a href="https://visdeurbel.nl/en/">The Fish Doorbell</a>
+  description: "Watch an underwater camera at a lock in Utrecht and ring the bell when fish are waiting, so the lock keeper lets them through. Back for the season on 1 March 2027"
+  date: 28/03/2024
+
+- title: <a href="https://pudding.cool/2023/10/romance-covers/">What does a happily ever after look like?</a>
+  description: "Romance novel covers, analysed, with the covers themselves standing in for the dots on the chart"
+  date: 02/11/2023
+
+- title: <a href="http://writtenkitten.co/">Written? Kitten!</a>
+  description: "A plain writing box that shows you a kitten for every 100 words you write"
+  date: 10/2021
+
 - title: <a href="https://www.washingtonpost.com/graphics/2020/national/coronavirus-deaths-neighborhood/">What if all covid‑19 deaths in the United States had happened in your neighborhood?</a>
   description: The social share function produce an image that is customised to your query 
   date: 27/09/2020
