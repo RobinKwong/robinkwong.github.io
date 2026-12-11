@@ -1,6 +1,18 @@
 # Press / coverage / talks. Newest first. `date` (YYYY-MM-DD) is for sorting;
 # `when` is the display label. `url` links straight to the source.
 
+- outlet: The Theater of Trust
+  title: "Journalism is lonely. It doesn't have to be."
+  url: https://theateroftrust.substack.com/p/journalism-is-lonely-it-doesnt-have
+  date: 2026-11-24
+  when: Nov 2026
+
+- outlet: Shorenstein Center
+  title: Introducing the 2026-27 class of Shorenstein Fellows
+  url: https://shorensteincenter.org/article/introducing-the-2026-27-class-of-shorenstein-fellows/
+  date: 2026-08-26
+  when: Aug 2026
+
 - outlet: EPIC People
   title: "Source Literacy: Evaluating and Using Information When the Story Has to Be Right"
   url: https://www.epicpeople.org/event/source-literacy-evaluating-and-using-information-when-the-story-has-to-be-right/
@@ -13,23 +25,11 @@
   date: 2025-12-23
   when: Dec 2025
 
-- outlet: Nieman Lab
-  title: Information becomes malleable
-  url: https://www.niemanlab.org/2025/12/information-becomes-malleable/
-  date: 2025-12-01
-  when: Dec 2025
-
 - outlet: IIT Institute of Design
   title: "2025 Shapeshift Summit: The Future of Media & Information"
   url: https://id.iit.edu/shapeshift-2025/program/
   date: 2025-05-29
   when: May 2025
-
-- outlet: Nieman Lab
-  title: Data and context makes a comeback
-  url: https://www.niemanlab.org/2024/12/data-and-context-makes-a-comeback/
-  date: 2024-12-01
-  when: Dec 2024
 
 - outlet: Talking Biz News
   title: WSJ's Kwong is departing
@@ -97,6 +97,12 @@
   date: 2022-09-21
   when: Sep 2022
 
+- outlet: APM
+  title: "Q&A with APM's newest Honorary Fellow, Robin Kwong"
+  url: https://www.apm.org.uk/news/qa-with-apm-s-newest-honorary-fellow-robin-kwong/
+  date: 2022-07-08
+  when: Jul 2022
+
 - outlet: ECREA
   title: ECREA Journalism Studies Conference 2022
   url: https://ecreajournalism2022.journalismlab.nl/program/
@@ -119,6 +125,12 @@
   title: Role change for Robin Kwong at The Wall Street Journal London
   url: https://www.responsesource.com/bulletin/news/the-wall-street-journal-london-appointment/
   date: 2021-09-23
+  when: Sep 2021
+
+- outlet: Talking Biz News
+  title: Kwong named new formats editor at WSJ
+  url: https://talkingbiznews.com/they-talk-biz-news/kwong-named-new-formats-editor-at-wsj/
+  date: 2021-09-20
   when: Sep 2021
 
 - outlet: The Drum
@@ -211,12 +223,6 @@
   date: 2019-02-25
   when: Feb 2019
 
-- outlet: Nieman Lab
-  title: Tech shouldn't be the only field pollinating 'news nerds'
-  url: https://www.niemanlab.org/2018/12/tech-shouldnt-be-the-only-field-pollinating-news-nerds/
-  date: 2018-12-16
-  when: Dec 2018
-
 - outlet: Storybench
   title: How the Financial Times used narrative game design to illustrate the lives of Uber drivers
   url: https://www.storybench.org/financial-times-used-narrative-game-design-illustrate-lives-uber-drivers/
@@ -253,12 +259,6 @@
   date: 2017-12-13
   when: Dec 2017
 
-- outlet: "Source: OpenNews"
-  title: How (and Why) the Financial Times made The Uber Game
-  url: https://source.opennews.org/articles/how-and-why-financial-times-made-uber-game/
-  date: 2017-10-27
-  when: Oct 2017
-
 - outlet: Storybench
   title: How the Financial Times built an interactive app to calculate what parts of your job will be automated
   url: https://www.storybench.org/how-the-financial-times-built-an-interactive-app-to-calculate-what-parts-of-your-job-will-be-automated/
@@ -277,12 +277,6 @@
   date: 2017-06-15
   when: Jun 2017
 
-- outlet: "Source: OpenNews"
-  title: Our IKEA-Inspired Kit for Newsroom Processes
-  url: https://source.opennews.org/articles/ikea-inspired-workflow/
-  date: 2017-03-15
-  when: Mar 2017
-
 - outlet: Splice
   title: "Leading Millennials: Robin Kwong, Financial Times"
   url: https://medium.com/splicenewsroom/leading-millennials-robin-kwong-financial-times-55e13f5ee93f
@@ -300,24 +294,6 @@
   url: https://www.journalism.co.uk/news/inside-the-financial-times-special-projects-strategy-six-months-on/s2/a663344/
   date: 2016-08-14
   when: Aug 2016
-
-- outlet: Journalism.co.uk
-  title: How publishers can learn more from their newsroom experiments
-  url: https://www.journalism.co.uk/news-commentary/how-publishers-can-learn-more-from-their-newsroom-experiments/s6/a662954/
-  date: 2016-08-10
-  when: Aug 2016
-
-- outlet: Flow
-  title: How to find clarity in your projects by asking questions
-  url: https://www.getflow.com/blog/2016/06/finding-project-clarity/
-  date: 2016-06-07
-  when: Jun 2016
-
-- outlet: Poynter
-  title: How the Financial Times is getting more out of its newsroom experiments
-  url: https://www.poynter.org/tech-tools/2016/how-the-financial-times-is-getting-more-out-of-its-newsroom-experiments/
-  date: 2016-05-21
-  when: May 2016
 
 - outlet: Journalism.co.uk
   title: "Podcast: The benefits of project management in the newsroom"
