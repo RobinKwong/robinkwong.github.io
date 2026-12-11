@@ -7,8 +7,8 @@
 {% assign d = page.description | default: page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 %}
 <meta name="description" content="{{ d }}">
 <meta property="og:title" content="{{ t }}"><meta property="og:description" content="{{ d }}"><meta property="og:type" content="{% if page.layout == 'post' %}article{% else %}website{% endif %}">
-<meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}"><meta property="og:image" content="{{ '/assets/img/robin-kwong-portrait.jpg' | absolute_url }}">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="{{ page.url | replace:'index.html','' | absolute_url }}"><meta property="og:image" content="{{ '/assets/img/og-crocus.jpg' | absolute_url }}">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml">
 <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32"><link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16"><link rel="apple-touch-icon-precomposed" sizes="152x152" href="/apple-touch-icon-152x152.png">
