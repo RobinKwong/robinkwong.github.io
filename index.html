@@ -16,7 +16,7 @@ footer_note: 'Crocus drawings: George Maw, <i>A Monograph of the Genus Crocus</i
     </div>
 <script>(function(){
   var g=document.currentScript.previousElementSibling;
-  if(!g||!window.requestAnimationFrame||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  if(!g||!window.requestAnimationFrame||matchMedia('(prefers-reduced-motion: reduce), (max-width: 760px)').matches)return;
   var items=[].slice.call(g.querySelectorAll('.f')).map(function(f){
     var cs=getComputedStyle(f);
     return {img:f.querySelector('img'),ax:cs.getPropertyValue('--ax').trim(),ay:cs.getPropertyValue('--ay').trim(),
