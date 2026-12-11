@@ -75,115 +75,115 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 
 - [The Data Vault Canyon](https://www.fortnite.com/@ccij/6120-3593-0647) (Centre for Collaborative Investigative Journalism, Nigeria; a Fortnite island, date unknown)
 
-- [Survive the Century](https://preview-survive-the-century.netlify.app/)
+- [Survive the Century](https://preview-survive-the-century.netlify.app/) (Sam Beckbessinger, Simon Nicholson and Christopher Trisos, 2021)
 
-- [Steer through the Suez Canal](https://edition.cnn.com/interactive/2021/03/cnnix-steership/)
+- [Steer through the Suez Canal](https://edition.cnn.com/interactive/2021/03/cnnix-steership/) (CNN, 2021)
 
-- [Do You Think You Can Tell How a Neighborhood Voted Just by Looking Around?](https://www.nytimes.com/interactive/2021/upshot/trump-biden-geography-quiz.html)
+- [Do You Think You Can Tell How a Neighborhood Voted Just by Looking Around?](https://www.nytimes.com/interactive/2021/upshot/trump-biden-geography-quiz.html) (The New York Times, 2021)
 
-- [What will it be like when we go back to the office?](https://graphics.reuters.com/GREAT-REBOOT/OFFICE/xlbpgdyjzvq/)
+- [What will it be like when we go back to the office?](https://graphics.reuters.com/GREAT-REBOOT/OFFICE/xlbpgdyjzvq/) (Reuters, 2021)
 
-- [Spend like an MP](https://newslab.malaysiakini.com/mp-game/en)
+- [Spend like an MP](https://newslab.malaysiakini.com/mp-game/en) (Malaysiakini, 2020)
 
-- [Playing for the 'right reasons'](https://www.washingtonpost.com/graphics/2020/entertainment/the-bachelorette-show-game/)
+- [Playing for the 'right reasons'](https://www.washingtonpost.com/graphics/2020/entertainment/the-bachelorette-show-game/) (The Washington Post, 2020)
 
-- [The ReDistricting Game](http://web.archive.org/web/20201213084440/http://www.redistrictinggame.org/) (archived)
+- [Quiz: Can You Tell a ‘Trump’ Fridge From a ‘Biden’ Fridge?](https://www.nytimes.com/interactive/2020/10/27/upshot/biden-trump-poll-quiz.html) (The New York Times, 2020)
 
-- [Quiz: Can You Tell a ‘Trump’ Fridge From a ‘Biden’ Fridge?](https://www.nytimes.com/interactive/2020/10/27/upshot/biden-trump-poll-quiz.html)
+- [Quatre Appart & Un Confinement](https://labs.letemps.ch/interactive/2020/quatre-apparts-un-confinement/) (Le Temps, 2020)
 
-- [Quatre Appart & Un Confinement](https://labs.letemps.ch/interactive/2020/quatre-apparts-un-confinement/)
+- [Choose Your Own Adventure: Renting!](https://www.vice.com/en_uk/article/9ke547/choose-your-own-adventure-renting) (Vice, 2019)
 
-- [Choose Your Own Adventure: Renting!](https://www.vice.com/en_uk/article/9ke547/choose-your-own-adventure-renting)
+- [The Ocean Game: The sea is rising. Can you save your town?](https://www.latimes.com/projects/la-me-climate-change-ocean-game/) (Los Angeles Times, 2019)
 
-- [The Ocean Game: The sea is rising. Can you save your town?](https://www.latimes.com/projects/la-me-climate-change-ocean-game/)
+- [Poverty game](https://www.rtlnieuws.nl/nieuws/nederland/artikel/4741176/armoede-game-kom-jij-rond-ervaar-het-zelf-interactief) (RTL Nieuws, 2019)
 
-- [Poverty game](https://www.rtlnieuws.nl/nieuws/nederland/artikel/4741176/armoede-game-kom-jij-rond-ervaar-het-zelf-interactief)
+- [Could you be Speaker?](https://www.thetimes.co.uk/article/could-you-be-speaker-house-of-commons-bercow-xck6lxv98) (The Times, 2019)
 
-- [Could you be Speaker?](https://www.thetimes.co.uk/article/could-you-be-speaker-house-of-commons-bercow-xck6lxv98)
+- [The Amazon Race](https://mobile.abc.net.au/news/2019-02-27/amazon-warehouse-workers-game-race/10803346) (ABC Australia, 2019)
 
-- [The Amazon Race](https://mobile.abc.net.au/news/2019-02-27/amazon-warehouse-workers-game-race/10803346)
+- [The nest egg game](https://www.wsj.com/graphics/nest-egg-game/) (The Wall Street Journal, 2019)
 
-- [The Betsy Devos board game](https://www.washingtonpost.com/graphics/2018/lifestyle/magazine/ben-folds-artists-alternative-storytelling-issue/?noredirect=on&utm_term=.71fe90b4e9f4#pg-devos)
+- [Troll Factory](https://trollfactory.yle.fi/) (Yle, 2019)
 
-- [You are Jeff Bezos, where should HQ2 go?](http://web.archive.org/web/20200105145730/https://gatehousenews.com/amazon) (archived)
+- [Play the credit score game](https://www.wsj.com/articles/play-the-credit-score-game-11571832001) (The Wall Street Journal, 2019)
 
-- [College Scholarship Tycoon](https://www.vox.com/policy-and-politics/2017/11/1/16526202/college-scholarship-tycoon-game)
+- [Can you make AI fairer than a judge?](https://www.technologyreview.com/s/613508/ai-fairer-than-judge-criminal-risk-assessment-algorithm/) (MIT Technology Review, 2019)
 
-- [The nest egg game](https://www.wsj.com/graphics/nest-egg-game/)
+- The Revolution of Our Times (an independent developer, 2019; removed from Google Play)
 
-- [Playspent](http://playspent.org/)
+- [Dodging Trump's Tariffs](https://ig.ft.com/trump-china-tariffs/) (FT, 2019)
 
-- [Payback](https://www.timeforpayback.com/)
+- [Profit vs Purpose: The Trade-off](https://ig.ft.com/esg-purpose-profit-game/) (FT, 2019)
 
-- [Game of $urvival](https://graphics.straitstimes.com/STI/STIMEDIA/Interactives/2018/02/game-of-survival-budget-2018/index.html)
+- [American Election](https://gregbuchanan.itch.io/american-election) (Greg Buchanan, 2019)
 
-- [American Mall Game](https://www.bloomberg.com/features/american-mall-game/)
+- [The Betsy Devos board game](https://www.washingtonpost.com/graphics/2018/lifestyle/magazine/ben-folds-artists-alternative-storytelling-issue/?noredirect=on&utm_term=.71fe90b4e9f4#pg-devos) (The Washington Post, 2018)
 
-- [The Voter Suppression Trail](https://www.nytimes.com/interactive/2016/11/01/opinion/voting-suppression-videogame.html)
+- [You are Jeff Bezos, where should HQ2 go?](http://web.archive.org/web/20200105145730/https://gatehousenews.com/amazon) (GateHouse Media, 2018; archived)
 
-- [Brexit Bus](http://web.archive.org/web/20201215071044/https://advisa.se/en/research/brexit-bus/) (archived)
+- [Game of $urvival](https://graphics.straitstimes.com/STI/STIMEDIA/Interactives/2018/02/game-of-survival-budget-2018/index.html) (The Straits Times, 2018)
 
-- [Pick Your Own Brexit](https://www.bloomberg.com/graphics/2018-pick-your-own-brexit/)
+- [American Mall Game](https://www.bloomberg.com/features/american-mall-game/) (Bloomberg, 2018)
 
-- [Build your own trading bot](https://www.wsj.com/graphics/build-your-own-trading-bot/)
+- [Pick Your Own Brexit](https://www.bloomberg.com/graphics/2018-pick-your-own-brexit/) (Bloomberg, 2018)
 
-- [The Trading Game](https://www.bloomberg.com/features/2015-stock-chart-trading-game/)
+- [Get Bad News](https://www.getbadnews.com/#intro) (DROG and the University of Cambridge, 2018)
 
-- [Chair the Fed](http://web.archive.org/web/20201111213941/https://www.sffed-education.org/chairthefed/) (archived)
+- [The Waiting Game](http://projects.propublica.org/asylum/) (ProPublica with Playmatics and WNYC, 2018)
 
-- [Fake it to make it](http://www.fakeittomakeitgame.com/play/initial)
+- [Think Military Strikes Could Stop North Korea? Try It and See.](https://www.nytimes.com/interactive/2018/05/24/opinion/north-korea-trump-military-strikes.html) (The New York Times, 2018)
 
-- [Troll Factory](https://trollfactory.yle.fi/)
+- [Could you be a cricket umpire?](https://www.thetimes.co.uk/article/cricket-umpire-lbw-game-tg06rcv7s) (The Times, 2018)
 
-- [Get Bad News](https://www.getbadnews.com/#intro)
+- [What makes a World Cup winner?](http://web.archive.org/web/20201109035600/https://www.telegraph.co.uk/world-cup/world-cup-2018-winners-predictions-forecast-champions/) (The Telegraph, 2018; archived)
 
-- [Syrian Journey: choose your own escape route](http://www.bbc.co.uk/news/world-middle-east-32057601)
+- [College Scholarship Tycoon](https://www.vox.com/policy-and-politics/2017/11/1/16526202/college-scholarship-tycoon-game) (Vox, 2017)
 
-- [Two billion miles](http://web.archive.org/web/20201228183544/http://twobillionmiles.com/) (archived)
+- [Payback](https://www.timeforpayback.com/) (McKinney and Next Gen Personal Finance, 2017)
 
-- [Bury me, my Love](http://web.archive.org/web/20201219184219/http://burymemylove.arte.tv/) (archived)
+- [Brexit Bus](http://web.archive.org/web/20201215071044/https://advisa.se/en/research/brexit-bus/) (Advisa, 2017; archived)
 
-- [The Good, the Bad and the Accountant](https://jplusplus.github.io/the-accountant/#/)
+- [Build your own trading bot](https://www.wsj.com/graphics/build-your-own-trading-bot/) (The Wall Street Journal, 2017)
 
-- [Play the credit score game](https://www.wsj.com/articles/play-the-credit-score-game-11571832001)
+- [Fake it to make it](http://www.fakeittomakeitgame.com/play/initial) (Amanda Warner, 2017)
 
-- [The Waiting Game](http://projects.propublica.org/asylum/)
+- [Bury me, my Love](http://web.archive.org/web/20201219184219/http://burymemylove.arte.tv/) (The Pixel Hunt and Figs for Arte, 2017; archived)
 
-- [Can you make AI fairer than a judge?](https://www.technologyreview.com/s/613508/ai-fairer-than-judge-criminal-risk-assessment-algorithm/)
+- [The Good, the Bad and the Accountant](https://jplusplus.github.io/the-accountant/#/) (Journalism++, 2017)
 
-- The Revolution of Our Times (removed from Google Play)
+- [Play Our Game To See If You Can Travel From Glasgow To London On A Typical Day As A Wheelchair User](https://www.buzzfeed.com/louiseridley/can-you-travel-from-glasgow-to-london-as-a-wheelchair-user?utm_term=.uw3BzjAv#.vxlRqx5w) (BuzzFeed UK, 2017)
 
-- [Think Military Strikes Could Stop North Korea? Try It and See.](https://www.nytimes.com/interactive/2018/05/24/opinion/north-korea-trump-military-strikes.html)
+- [The Uber Game](https://ig.ft.com/uber-game/) (FT, 2017)
 
-- [Could you be a cricket umpire?](https://www.thetimes.co.uk/article/cricket-umpire-lbw-game-tg06rcv7s)
+- [We are Chicago](http://wearechicagogame.com/) (Culture Shock Games, 2017)
 
-- [#Hacked](http://web.archive.org/web/20190426125744/http://www.julianaruhfus.com/interactive-investigations/hacked/) (archived)
+- [The Evolution of Trust](http://ncase.me/trust/) (Nicky Case, 2017)
 
-- [Pirate fishing](https://interactive.aljazeera.com/aje/2014/piratefishingdoc/)
+- [The Voter Suppression Trail](https://www.nytimes.com/interactive/2016/11/01/opinion/voting-suppression-videogame.html) (The New York Times, 2016)
 
-- [Play Our Game To See If You Can Travel From Glasgow To London On A Typical Day As A Wheelchair User](https://www.buzzfeed.com/louiseridley/can-you-travel-from-glasgow-to-london-as-a-wheelchair-user?utm_term=.uw3BzjAv#.vxlRqx5w)
+- [Chair the Fed](http://web.archive.org/web/20201111213941/https://www.sffed-education.org/chairthefed/) (Federal Reserve Bank of San Francisco, 2016; archived)
 
-- [The Uber Game](https://ig.ft.com/uber-game/)
+- [#Hacked](http://web.archive.org/web/20190426125744/http://www.julianaruhfus.com/interactive-investigations/hacked/) (Al Jazeera, 2016; archived)
 
-- [Dodging Trump's Tariffs](https://ig.ft.com/trump-china-tariffs/)
+- [Northern Exposure](https://www.theglobeandmail.com/arts/books-and-media/choose-your-own-profile-ryan-north/article30328294/) (The Globe and Mail, 2016)
 
-- [Profit vs Purpose: The Trade-off](https://ig.ft.com/esg-purpose-profit-game/)
+- [1979 Revolution: Black Friday](http://store.steampowered.com/app/388320/1979_Revolution_Black_Friday/) (iNK Stories, 2016)
 
-- [Northern Exposure](https://www.theglobeandmail.com/arts/books-and-media/choose-your-own-profile-ryan-north/article30328294/)
+- [The Trading Game](https://www.bloomberg.com/features/2015-stock-chart-trading-game/) (Bloomberg, 2015)
 
-- [Papers, Please](http://papersplea.se/)
+- [Syrian Journey: choose your own escape route](http://www.bbc.co.uk/news/world-middle-east-32057601) (BBC News, 2015)
 
-- [We are Chicago](http://wearechicagogame.com/)
+- [Two billion miles](http://web.archive.org/web/20201228183544/http://twobillionmiles.com/) (Channel 4 News, 2015; archived)
 
-- [1979 Revolution: Black Friday](http://store.steampowered.com/app/388320/1979_Revolution_Black_Friday/)
+- [Pirate fishing](https://interactive.aljazeera.com/aje/2014/piratefishingdoc/) (Al Jazeera, 2014)
 
-- [Spot the ball](https://www.theguardian.com/sport/series/spot-the-ball)
+- [Papers, Please](http://papersplea.se/) (Lucas Pope, 2013)
 
-- [What makes a World Cup winner?](http://web.archive.org/web/20201109035600/https://www.telegraph.co.uk/world-cup/world-cup-2018-winners-predictions-forecast-champions/) (archived)
+- [Playspent](http://playspent.org/) (Urban Ministries of Durham and McKinney, 2011)
 
-- [American Election](https://gregbuchanan.itch.io/american-election)
+- [The ReDistricting Game](http://web.archive.org/web/20201213084440/http://www.redistrictinggame.org/) (USC Game Innovation Lab, 2007; archived)
 
-- [The Evolution of Trust](http://ncase.me/trust/)
+- [Spot the ball](https://www.theguardian.com/sport/series/spot-the-ball) (The Guardian, a running series)
 
 - [Nicky Case's work](http://ncase.me/) and the [Explorable Explanations](http://explorabl.es/journalism/) site
 
