@@ -4,6 +4,7 @@ title: Problem seeking, not problem solving
 date: 2017-04-25 09:00
 tags: [design]
 permalink: /problem-seeking/
+group: other
 ---
 From Brian Collins's [interview with Debbie Millman](https://soundcloud.com/designmatters/design-matters-with-debbie-millman-brian-collins) on *Design Matters*:
 

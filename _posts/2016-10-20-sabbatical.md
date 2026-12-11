@@ -4,6 +4,8 @@ title: Things I actually want to do during my sabbatical
 date: 2016-10-20 21:00
 tags: [hobbies, short post, interest]
 permalink: /sabbatical/
+group: other
+kind: Personal
 ---
 
 When I tell people I will be going on sabbatical for much of November and December, the first question is invariably: "So, what are you going to do?"

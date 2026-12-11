@@ -4,6 +4,8 @@ title: Follow your frustrations and forge your own path
 date: 2017-12-13 19:00
 tags: [intrapreneur, management, career]
 permalink: /frustration/
+group: main
+kind: Essay
 ---
 When I first joined the Financial Times ten years ago, there were well-defined career milestones for young reporters like me: progress in a series of reporting jobs covering ever-more important issues, become a bureau chief or editor along the way, and you may one day be granted your own column to write.
 

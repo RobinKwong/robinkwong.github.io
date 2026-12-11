@@ -4,6 +4,8 @@ title: '"So, how was your sabbatical?"'
 date: 2016-12-09 09:00
 tags: [sabbatical, hobbies, interest, meditation]
 permalink: /sabbatical-summary/
+group: other
+kind: Personal
 ---
 The short answer is: "Yeah, pretty good."
 

@@ -4,6 +4,8 @@ title: Why editors &#8774; project managers
 date: 2016-02-07 09:00
 tags: [management, newsroom, editors, highlight]
 permalink: /editors/
+group: main
+kind: Essay
 ---
 Project management is fundamentally about organisation and communication, two skills also found in successful editors. This raises the question of why &mdash; and when &mdash; there ought to be two distinct roles.
  

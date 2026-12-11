@@ -4,6 +4,8 @@ title: Interacting with new audiences
 date: 2018-03-26 09:00
 tags: [conference, interactivity, audience, talk]
 permalink: /new-audiences/
+group: main
+kind: Talk
 ---
 
 This was a brief talk I gave at the [iDocs 2018](https://idocs2018.dcrc.org.uk/), a three day event dedicated to the expanding & evolving field of interactive documentary, in Bristol.

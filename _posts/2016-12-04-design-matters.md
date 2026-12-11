@@ -4,6 +4,8 @@ title: Have I finished listening to Design Matters yet?
 date: 2016-12-04 09:00
 tags: [sabbatical, podcast, design]
 permalink: /design-matters/
+group: other
+kind: Personal
 ---
 Whenever anyone asks me for a podcast recommendation, I always suggest Debbie Millman's [Design Matters](http://www.debbiemillman.com/designmatters) and its decade's worth of interviews with designers, writers, artists and other creative types.
 

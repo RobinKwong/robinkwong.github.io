@@ -4,6 +4,8 @@ title: OpenNews Unconference on Journalism Tech 2019
 date: 2019-10-25 07:00
 tags: [conference, journalism, digital, technology]
 permalink: /opennews-unconference-2019/
+group: other
+kind: Conference notes
 ---
 I returned to the OpenNews unconference on journalism and technology this year to facilitate a discussion on the topic of project initiation.
 

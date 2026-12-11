@@ -4,6 +4,8 @@ title: Deconstructing Act 1 of Florence
 date: 2018-03-12 20:00
 tags: [games, digital, design]
 permalink: /florence-act-one/
+group: main
+kind: Essay
 ---
 
 <iframe title="Video: Florence launch trailer" width="560" height="315" src="https://www.youtube-nocookie.com/embed/HPUwFEhgvVA?rel=0&amp;showinfo=0" frameborder="0" allow="autoplay; encrypted-media" allowfullscreen></iframe>

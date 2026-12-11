@@ -4,6 +4,8 @@ title: Three conversations&#58; UX, transitions, and theatre
 date: 2017-05-21 09:00
 tags: [fellowship, digital journalism]
 permalink: /three-conversations/
+group: main
+kind: Essay
 ---
 I've had the good fortune to talk to interesting people about digital storytelling and the use of interactivity during my [Nikkei-FT Fellowship](/fellowship/).
 

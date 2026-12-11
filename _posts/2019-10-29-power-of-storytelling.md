@@ -4,6 +4,8 @@ title: Journalism that Tells Emotional Truths
 date: 2019-10-29 09:00
 tags: [digital, interactivity, newsgames, conference, journalism, highlight, art]
 permalink: /power-of-storytelling/
+group: main
+kind: Talk
 ---
 
 ![Robin Kwong on stage in a white shirt presenting beside a Brexit word cloud slide at the Power of Storytelling conference](/images/DoR/cover.jpg)

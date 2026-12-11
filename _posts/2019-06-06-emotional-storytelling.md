@@ -4,6 +4,8 @@ title: Why emotional storytelling is the future of journalism
 date: 2019-06-06 09:00
 tags: [digital, interactivity, newsgames, conference, journalism, highlight]
 permalink: /storytelling/
+group: main
+kind: Talk
 ---
 
 ![Robin Kwong on stage at the Fifteen Seconds Festival media stage, with award logos projected behind him](/images/fifteenseconds/opening.jpg)

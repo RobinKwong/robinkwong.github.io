@@ -4,6 +4,8 @@ title: My assertions
 date: 2017-01-29 09:00
 tags: [journalism, digital]
 permalink: /assertions/
+group: other
+kind: List
 ---
 
 Here are three beliefs I hold that underpin nearly everything I do in my work.

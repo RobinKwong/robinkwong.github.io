@@ -4,6 +4,8 @@ title: iDocs 2018 summary
 date: 2018-04-09 09:00
 tags: [conference, interactivity, video]
 permalink: /idocs-summary/
+group: other
+kind: Conference notes
 ---
 
 I had a great time and learnt a lot from the [iDocs 2018](https://idocs2018.dcrc.org.uk/) conference in Bristol.

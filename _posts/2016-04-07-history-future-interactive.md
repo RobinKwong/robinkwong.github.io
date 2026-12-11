@@ -4,6 +4,8 @@ title: What history can tell us about the future of interactive journalism
 date: 2016-04-08 00:30
 tags: [digital, media, storytelling, journalism, history, games studies, visual journalism, highlight]
 permalink: /history/
+group: main
+kind: Essay
 ---
 
 [*Infographics in the time of cholera*, Scott Klein](https://www.guernicamag.com/daily/scott-klein-infographics-in-the-time-of-cholera/)

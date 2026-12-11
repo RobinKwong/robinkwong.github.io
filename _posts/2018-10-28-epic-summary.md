@@ -4,6 +4,8 @@ title: Epic 2018 summary
 date: 2018-10-28 09:00
 tags: [conference, ethnography]
 permalink: /epic2018-summary/
+group: other
+kind: Conference notes
 ---
 
 ![Packed EPIC conference ballroom with attendees at round tables facing a speaker at a lectern beside a projection screen](/images/epic2018/epicsummary.jpg)

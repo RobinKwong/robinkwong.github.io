@@ -1,8 +1,8 @@
 # Site settings
-title: Robin Kwong | Project management in newsrooms
+title: Robin Kwong
 baseurl: ""
 url: "https://robinkwong.com"
-description: "Personal website of Robin Kwong, Product Director for Data Services at Yahoo, exploring how people can organise themselves to create meaningful work at the intersection of journalism and technology."
+description: "Robin Kwong is an independent consultant who helps organisations grow ideas into things people use, through community work and through products and AI."
 # Build settings
 include: [_pages]
 markdown: kramdown
@@ -21,3 +21,11 @@ plugins:
 # Private research folders, excluded from git, must also stay out of the build.
 # Jekyll 3 replaces its default exclude list when this is set, so its defaults are restated.
 exclude: [raw, wiki, outputs, CLAUDE.md, Gemfile, Gemfile.lock, node_modules, vendor]
+
+# Posts load the post stylesheet through the shared site layout.
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      css: post

@@ -4,6 +4,8 @@ title: On language, articulation, and organisational change
 date: 2017-10-09 09:00
 tags: [journalism, digital, change, management, highlight]
 permalink: /change-management/
+group: main
+kind: Essay
 ---
 
 > An organisation<br>

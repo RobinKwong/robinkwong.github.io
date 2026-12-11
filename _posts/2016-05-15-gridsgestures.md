@@ -4,6 +4,8 @@ title: AltMBA Grids and Gestures
 date: 2016-05-15 02:00
 tags: [altMBA project, gridsgestures, diary]
 permalink: /gridsgestures/
+group: other
+kind: Personal
 ---
 I have been doing Seth Godin's [altMBA](www.altmba.com) for the last four weeks. I have also been using Nick Sousanis's [Grids & Gestures](http://spinweaveandcut.com/grids-and-gestures/#gallery-1) exercise to keep a visual journal of that time.
 

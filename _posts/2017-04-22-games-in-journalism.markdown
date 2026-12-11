@@ -4,6 +4,8 @@ title: Games and Empathy
 date: 2017-04-22 09:00
 tags: [journalism, digital, interactivity, games, fellowship, highlight]
 permalink: /newsgames/
+group: main
+kind: Essay
 ---
 
 > People put themselves at a distance from whatever stories we hear, unless extraordinary measures are taken by the storyteller. Our inabilities to conjure the emotional and physical enormities within a news story are ingrained as a defense mechanism, and it’s one we sorely need.

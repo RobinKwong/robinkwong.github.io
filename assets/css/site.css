@@ -1,0 +1,47 @@
+/* Preview styles from ~/consulting/design-system/DESIGN.md, site column: text 18px, title 32px, heading 26px,
+   text column 612px, label column 168px, ground lilac mist, walnut lines, a hairline red line under links (Robin, 10 December 2026). */
+@font-face{font-family:'Besley';font-style:normal;font-weight:400;src:url(/assets/fonts/Besley-PlI8FlO1MaNwaNG8XAeH2n5MnQ.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400 700;src:url(/assets/fonts/Newsreader-cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBAbNJYQ5ayZC.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;src:url(/assets/fonts/Newsreader-cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMwoT9ZHFjSShVCjzSY.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400 700;src:url(/assets/fonts/Public+Sans-ijwRs572Xtc6ZYQws9YVwnNGfJ7QwOk1.woff2) format('woff2')}
+:root{--black:#000;--white:#fff;--red:#B01E2A;--walnut:#38211A;--honey:#F0CC85;--mist:#EBE7EE;
+  --text:18px;--title:32px;--heading:26px;--col:612px;--label:168px;--gap:40px}
+*{box-sizing:border-box}
+html{background:var(--mist);color:var(--black)}
+body{margin:0;font:400 var(--text)/1.5 'Newsreader',Georgia,serif}
+a{color:inherit;text-decoration:underline;text-decoration-color:rgba(176,30,42,.7);text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover,a:focus-visible{text-decoration-color:var(--red);text-decoration-thickness:2px}
+.sans{font-family:'Public Sans',system-ui,sans-serif}
+header.site{display:flex;justify-content:space-between;align-items:baseline;max-width:calc(var(--label) + var(--gap) + var(--col));margin:0 auto;padding:28px 24px 0;font-family:'Public Sans',sans-serif;font-size:16px}
+header.site .name{font-weight:400;text-decoration:none}
+header.site nav a{margin-left:20px;color:var(--walnut)}
+header.site nav a{text-decoration:none}header.site nav a:hover,header.site nav a:focus-visible{text-decoration:underline}
+main{max-width:calc(var(--label) + var(--gap) + var(--col));margin:0 auto;padding:0 24px}
+.opening{padding:72px 0 48px;margin-left:calc(var(--label) + var(--gap))}
+h1{font:400 var(--title)/1.22 'Besley',Georgia,serif;margin:0 0 24px;max-width:var(--col)}
+.opening p{margin:0 0 16px;max-width:var(--col)}
+.creds{font-family:'Public Sans',sans-serif;font-size:15px;color:var(--walnut);line-height:1.55}
+.email{font-family:'Public Sans',sans-serif;font-size:16px;margin-top:20px}
+section.part{border-top:0;padding:28px 0 40px}
+h2{font:400 var(--heading)/1.25 'Besley',Georgia,serif;margin:0 0 20px;margin-left:calc(var(--label) + var(--gap))}
+.lt{display:grid;grid-template-columns:var(--label) 1fr;column-gap:var(--gap)}
+.lt .label{font-family:'Public Sans',sans-serif;font-size:15px;color:var(--walnut);padding-top:3px}
+.lt .items>div{border-top:1px solid var(--walnut);padding:10px 0}
+.lt .items>div:first-child{border-top:0;padding-top:0}
+.lt + .lt{margin-top:28px}
+figure{margin:0}
+figcaption{font-family:'Public Sans',sans-serif;font-size:14px;color:var(--walnut);margin-top:8px}
+footer.colophon{max-width:calc(var(--label) + var(--gap) + var(--col));margin:40px auto 0;padding:20px 24px 40px;border-top:1px solid var(--walnut);font-family:'Public Sans',sans-serif;font-size:14px;color:var(--walnut)}
+@media (max-width:760px){
+  :root{--title:28px;--text:17px}
+  header.site{padding:18px 20px 0;font-size:15px}
+  header.site nav a{margin-left:14px}
+  main{padding:0 20px}
+  .opening{margin-left:0;padding:40px 0 32px}
+  h2{margin-left:0}
+  .lt{grid-template-columns:1fr}
+  .lt .label{margin-bottom:8px}
+}
+
+@font-face{font-family:'Old Standard TT';font-style:italic;font-weight:400;src:url(/assets/fonts/OldStandardTT-400i.woff2) format('woff2')}
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:400;src:url(/assets/fonts/OldStandardTT-400.woff2) format('woff2')}

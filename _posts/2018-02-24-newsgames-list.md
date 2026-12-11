@@ -4,6 +4,8 @@ title: A list of recent newsgames
 date: 2018-02-24 20:00
 tags: [journalism, games, digital, highlight]
 permalink: /newsgames-list/
+group: other
+kind: List
 ---
 _Updated 8 December 2020_
 

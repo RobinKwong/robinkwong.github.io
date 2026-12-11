@@ -4,6 +4,8 @@ title: Using game design techniques in journalism
 date: 2016-11-28 09:00
 tags: [journalism, game design, digital, conference, games]
 permalink: /game-design/
+group: other
+kind: Conference notes
 ---
 
 At the [PRACTICE 2016 game design conference](http://gamecenter.nyu.edu/events/practice/practice-2016/) in New York in November, I had the opportunity to present an 'open problem' to the assembled group of designers and practitioners in attendance. 

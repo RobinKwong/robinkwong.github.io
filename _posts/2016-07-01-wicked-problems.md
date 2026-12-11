@@ -4,6 +4,8 @@ title: Wicked problems in the business of journalism
 date: 2016-07-03 09:00
 tags: [goals, business models, journalism, highlight]
 permalink: /wicked/
+group: main
+kind: Essay
 ---
 
 _Wicked problems in the [Rittel](https://en.wikipedia.org/wiki/Horst_Rittel)/[Buchanan](https://en.wikipedia.org/wiki/Richard_Buchanan_(academic)) sense of having [fundamental indeterminacy](http://www.coop2012.files.wordpress.com/2012/01/buchanan_wicked_problems.pdf)_

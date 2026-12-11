@@ -4,6 +4,8 @@ title: How do we create a need for news?
 date: 2017-03-26 09:00
 tags: [journalism, digital, interactivity, fellowship, highlight]
 permalink: /need-for-news/
+group: main
+kind: Essay
 ---
 
 > Many commentators worry that we’re segregating ourselves in ideological bubbles, exposed only to the views of those who think the same way we do. There’s something in that concern. But for 96 per cent of these web surfers the bubble that mattered wasn’t liberal or conservative, it was: **“Don’t bother with the news.”**

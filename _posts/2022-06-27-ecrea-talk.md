@@ -4,6 +4,8 @@ title: Interactivity is not &#40;the&#41; objective
 date: 2022-06-27 09:00
 tags: [conference, journalism, talk]
 permalink: /ecrea-talk/
+group: main
+kind: Talk
 ---
 
 I gave this talk at the ECREA Journalism conference in Utrecht on June 17. It was part of a panel on _Designing for deeper audience engagement_ that brought together researchers and journalism practitioners to discuss questions concerning the design for deeper audience engagement. The panel covered topics such as metrics, interactive formats, and finding a balance between audience-journalist participation. 

@@ -5,6 +5,8 @@ date: 2016-10-02 09:00
 tags: [purpose, publishing, platforms, distributed content, highlight]
 permalink: /web-publishing/
 redirect_from: "/medium/"
+group: main
+kind: Essay
 ---
 Anyone keen to write on the web faces a bewildering array of choices: They could use Medium or Wordpress, post directly on LinkedIn or Facebook, or use Squarespace or Wix to help them build a website. Or, if they want to dig deeper, they could explore [this list](https://github.com/postlight/awesome-cms) of web content management systems.
 

@@ -3,6 +3,8 @@ layout: post
 title: Notes from the Tapestry and NICAR conferences
 date: 2016-03-19 12:00
 tags: [digital, media, storytelling, data journalism]
+group: other
+kind: Conference notes
 ---
 
 I went to the [Tapestry](www.tapestryconference.com) and [NICAR](http://www.ire.org/conferences/nicar2016/) conferences in Denver earlier this month. Here are my notes. These are thoughts triggered by the sessions and not comprehensive summaries.

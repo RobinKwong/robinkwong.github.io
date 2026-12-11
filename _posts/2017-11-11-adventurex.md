@@ -4,6 +4,8 @@ title: AdventureX Conference notes
 date: 2017-11-11 09:00
 tags: [conference, ethnography]
 permalink: /adventureX/
+group: other
+kind: Conference notes
 ---
 I'm at the [AdventureX conference](http://www.adventurexpo.org/) this weekend. These are the notes
 

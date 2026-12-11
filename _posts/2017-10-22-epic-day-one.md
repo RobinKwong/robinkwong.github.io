@@ -4,6 +4,8 @@ title: Epic 2017 day 1 conference notes
 date: 2017-10-22 09:00
 tags: [conference, ethnography]
 permalink: /epic-day-one/
+group: other
+kind: Conference notes
 ---
 I am attending the [Ethnographic Practice in Industry Conference](https://2017.epicpeople.org) from October 22-25. Here are my notes from day one of the conference. 
 

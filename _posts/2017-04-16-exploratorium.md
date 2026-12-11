@@ -4,6 +4,8 @@ title: Lessons from the Exploratorium
 date: 2017-04-16 09:00
 tags: [journalism, digital, museum, interactivity, games, fellowship]
 permalink: /exploratorium/
+group: main
+kind: Essay
 ---
 A big focus of my [Nikkei-FT Fellowship](/fellowship/) is the question of how we can use interactivity in digital journalism to [encourage exploration and curiosity](/need-for-news/).
 

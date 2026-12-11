@@ -3,6 +3,8 @@ layout: post
 title: Hot vs Cold
 date: 2016-02-20 12:00
 tags: [digital, media, storytelling]
+group: main
+kind: Essay
 ---
 
 I've been thinking a lot about how different media work together and whether there's a model or a set of theories that can help better make sense of how they interact.

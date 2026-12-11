@@ -4,6 +4,8 @@ title: Help me build a bot&#42; to take my job
 date: 2016-04-19 20:00
 tags: [altMBA project, goals, project management, tools]
 permalink: /build-bot-take-job/
+group: other
+kind: News
 ---
 Brian Boyer, visuals editor at National Public Radio, once [gave some great advice](http://happyhacks.tumblr.com/post/99315291125/build-for-use-refactor-for-reuse) on how to approach a project. “Build for use, refactor for reuse”: Humans are bad at predicting things and technology changes rapidly, so you’re often better off just solving the problem at hand.
 

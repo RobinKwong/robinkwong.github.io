@@ -4,6 +4,8 @@ title: Why newsrooms need project managers
 date: 2016-01-31 09:00
 tags: [management, highlight]
 permalink: /project-managers/
+group: main
+kind: Essay
 ---
 *Or, who you need after you’ve added coders, designers and social media specialists to your newsroom*
 

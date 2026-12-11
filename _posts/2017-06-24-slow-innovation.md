@@ -4,6 +4,8 @@ title: Factories, workshops and labs
 date: 2017-06-24 09:00
 tags: [journalism, digital, interactivity, highlight]
 permalink: /slow-innovation/
+group: main
+kind: Essay
 ---
 *This post is written partly in response to [What happens when a big news company makes a small bet on “slow innovation”?](http://www.niemanlab.org/2017/06/what-happens-when-a-big-news-company-makes-a-small-bet-on-slow-innovation/)*
 

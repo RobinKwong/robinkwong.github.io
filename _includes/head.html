@@ -9,7 +9,7 @@
 	<link rel="apple-touch-icon-precomposed" sizes="152x152" href="/apple-touch-icon-152x152.png" />
 	<link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32" />
 	<link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16" />
-	<meta name="application-name" content="Robin Kwong | Innovation, Journalism and Leadership"/>
+	<meta name="application-name" content="Robin Kwong"/>
 	<meta name="msapplication-TileColor" content="#65B702" />
 	<meta name="msapplication-TileImage" content="/mstile-144x144.png" />
 
@@ -18,10 +18,10 @@
 	<meta name="twitter:creator" content="@robinkwong">
 	<meta name='twitter:url' content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}"/>
 	<meta name="twitter:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}">
-	<meta name="twitter:description" content="Personal website of Robin Kwong, Product Director for Data Services at Yahoo, exploring how people can organise themselves to create meaningful work at the intersection of journalism and technology.">
+	<meta name="twitter:description" content="{{ site.description }}">
 <!-- 	<meta name="twitter:image" content="">
 	<meta property="og:image" content=""> -->
-	<meta property="og:description" content="Personal website of Robin Kwong, Product Director for Data Services at Yahoo, exploring how people can organise themselves to create meaningful work at the intersection of journalism and technology." />
+	<meta property="og:description" content="{{ site.description }}" />
 	<meta property="og:type" content="website" />
 	<meta property="og:url" content="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}" />
 	<meta property="og:title" content="{% if page.title %}{{ page.title }}{% else %}{{ site.title }}{% endif %}" />

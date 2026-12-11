@@ -3,6 +3,8 @@ layout: post
 title: Quartz's news app
 date: 2016-02-14 09:00
 tags: [digital, publishing]
+group: main
+kind: Essay
 ---
 Quartz recently launched a news app. You can read their explanation of it [here](http://qz.com/613700/its-here-quartzs-first-news-app-for-iphone/), or write-ups about it from [Wired](http://www.wired.com/2016/02/with-quartzs-app-you-dont-read-the-news-you-chat-with-it/), [The Verge](http://www.theverge.com/2016/2/11/10963794/quartz-app-iphone-ios-the-atlantic-download), [Nieman Labs](https://www.google.co.uk/url?sa=t&rct=j&q=&esrc=s&source=web&cd=1&cad=rja&uact=8&ved=0ahUKEwi7rMHXuPfKAhXCvxQKHWg0BAMQqQIIITAA&url=http%3A%2F%2Fwww.niemanlab.org%2F2016%2F02%2Fwith-an-interface-that-looks-like-a-chat-platform-quartz-wants-to-text-you-the-news-in-its-new-app%2F&usg=AFQjCNGRYXvHxZh-MggQ-oKBGhi2XcJIEQ) or [The Guardian](http://www.theguardian.com/media-network/2016/feb/11/quartz-kevin-j-delaney-editor-in-chief-iphone-app). If you have an iPhone you can [download it](https://itunes.apple.com/us/app/quartz-news-in-a-whole-new-way/id1076683233) and try it out for yourself.
 

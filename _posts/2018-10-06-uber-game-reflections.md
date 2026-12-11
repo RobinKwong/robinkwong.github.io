@@ -4,6 +4,8 @@ title: Reflections on The Uber Game&#44; one year on
 date: 2018-10-06 09:00
 tags: [project, interactive, journalism, newsgames, highlight]
 permalink: /uber-game-reflections/
+group: main
+kind: Essay
 ---
 
 A year ago, we published [the Uber Game](https://ig.ft.com/uber-game), a newsgame that puts players into the shoes of a full-time Uber driver. It was an exploration how interactive storytelling can be used in service of journalism &mdash; and an experiment in [fostering curiosity about the news](/need-for-news/).  

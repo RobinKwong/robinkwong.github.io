@@ -4,6 +4,8 @@ title: A manifesto for a team that never was
 date: 2018-08-06 09:00
 tags: [project, change, journalism]
 permalink: /project-manifesto/
+group: main
+kind: Essay
 ---
 
 Three years ago, in a moment of confidence while I was Special Projects Editor, I privately wrote down a set of rules that explained how I approached project management, and how I thought a team of project managers ought to operate when trying to establish a beachhead in a traditional newsroom.

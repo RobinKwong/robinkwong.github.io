@@ -4,6 +4,8 @@ title: Lessons from the Ethnographic Pratice in Industry Conference
 date: 2017-10-27 10:00
 tags: [conference, ethnography]
 permalink: /epic-summary/
+group: other
+kind: Conference notes
 ---
 
 I attended the 2017 [Ethnographic Pratice in Industry Conference](https://2017.epicpeople.org/), or EPIC for short, in Montreal from October 22-25. 

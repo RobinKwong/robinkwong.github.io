@@ -4,6 +4,7 @@ title: Contemporary Narratives Lab&#58; Work-in-progress presentations
 date: 2018-07-22 09:00
 tags: [project, interactivity, audience, journalism, highlight]
 permalink: /cnl-scratch/
+group: other
 ---
 
 Contemporary Narratives Laboratory (CNL) is a partnership between People's Palace Projects, Queen Mary University of London, The Financial Times and Battersea Arts Centre. It brings together artists, researchers and journalists to explore how creative approaches to storytelling can support innovation in journalistic and artistic practices.
