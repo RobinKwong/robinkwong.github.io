@@ -3,7 +3,7 @@
 .post .lt{align-items:start}
 .post .label{font:400 14px/1.5 'Public Sans',sans-serif;color:var(--walnut);padding-top:10px}
 .post .label b{display:block;font-weight:600;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:4px}
-.post h1{margin:0 0 12px}
+.post h1{margin:0 0 32px}
 .dated{font:400 15px/1.5 'Public Sans',sans-serif;color:var(--walnut);margin:0 0 32px;max-width:var(--col)}
 .body{max-width:var(--col)}
 .body p,.body li{margin:0 0 18px}
