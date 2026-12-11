@@ -45,3 +45,6 @@ footer.colophon{max-width:calc(var(--label) + var(--gap) + var(--col));margin:40
 
 @font-face{font-family:'Old Standard TT';font-style:italic;font-weight:400;src:url(/assets/fonts/OldStandardTT-400i.woff2) format('woff2')}
 @font-face{font-family:'Old Standard TT';font-style:normal;font-weight:400;src:url(/assets/fonts/OldStandardTT-400.woff2) format('woff2')}
+
+/* Larger touch targets on phones without moving the layout (WCAG 2.5.8 margin). */
+@media (pointer:coarse){header.site nav a,header.site a.name,ul.posts a,.dl a,footer.colophon a{padding:6px 0}}

@@ -6,6 +6,7 @@ tags: [digital, interactivity, newsgames, conference, journalism, art]
 permalink: /power-of-storytelling-chinese/
 group: other
 kind: Translation
+lang: zh-Hant
 ---
 
 ![Robin Kwong speaks on stage in front of a slide showing a Brexit word cloud and a 75 percent figure](/images/DoR/cover.jpg)
