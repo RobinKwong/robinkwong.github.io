@@ -7,20 +7,73 @@ permalink: /newsgames-list/
 group: other
 kind: List
 ---
-_Updated 8 December 2020_
+_Updated December 2026_
 
 I've [written previously](/newsgames/) about how games can help journalism find new ways to make people [care about the news](/need-for-news/) beyond the personal relevance and utility of information. I've been keeping an eye out for examples of newsgames ever since we started making [The Uber Game](https://ig.ft.com/uber-game/) in early 2017, and am really glad to see this becoming an ever-widening field with examples from both newsrooms, game studios and other places. 
 
 This proliferation means that the boundaries between what is a newsgames, simulations, interactive explanation and interactive fiction is becoming increasingly blurred. And that, I think, is a good thing. 
 
-<blockquote class="twitter-tweet" data-partner="tweetdeck"><p lang="en" dir="ltr">Really cute news game about understanding the new Singapore government budget <a href="https://twitter.com/hashtag/SGBudget2018?src=hash&amp;ref_src=twsrc%5Etfw">#SGBudget2018</a> from <a href="https://twitter.com/STcom?ref_src=twsrc%5Etfw">@STcom</a> <a href="https://t.co/xA0GkUqsHO">https://t.co/xA0GkUqsHO</a> I guess from <a href="https://twitter.com/vivi_pazos?ref_src=twsrc%5Etfw">@vivi_pazos</a> and team? <a href="https://twitter.com/RobinKwong?ref_src=twsrc%5Etfw">@RobinKwong</a> someone should collect links to all of these in one place</p>&mdash; Yan (@yanoak) <a href="https://twitter.com/yanoak/status/965768546637643777?ref_src=twsrc%5Etfw">February 20, 2018</a></blockquote>
-<script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>
+> "Someone should collect links to all of these in one place."
+>
+> [Yan (@yanoak), February 2018](https://twitter.com/yanoak/status/965768546637643777), on The Straits Times' news game about Singapore's 2018 budget
 
-Paul Bradshaw [has a nice pinboard list](http://pinboard.in/u:paulbradshaw/t:gamejournalism), and Ian Bogost's book, [Newsgames](http://bogost.com/books/newsgamesbook/), give a comprehensive overview. 
+Paul Bradshaw [has a nice pinboard list](http://pinboard.in/u:paulbradshaw/t:gamejournalism), and Ian Bogost's book, [Newsgames](http://bogost.com/books/), give a comprehensive overview. 
 
-But in any case, here's the list I compiled. Apologies in advance for any I have missed, and please let me know about any omissions [@robinkwong](https://twitter.com/RobinKwong) on Twitter! 
+For newer lists, see the University of Miami's [newsgames catalogue](https://www.journalismgames.org), Nieman Lab's [Can we gamify that?](https://www.niemanlab.org/2026/08/can-we-gamify-that-the-innovators-turning-investigations-on-spying-scandals-and-vote-rigging-into-video-games/) (August 2026), iMEdD Lab's [Turning investigations into games](https://lab.imedd.org/en/turning-investigations-into-games/) (August 2026) and the entries to the [Floodlight investigative journalism game jam](https://itch.io/jam/floodlight-gaming-investigative-journalism-game-jam) (2025 and 2026).
 
-I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) on Refind that's meant to be a guided introduction to newsgames and their role in journalism. [Check it out!](https://refind.com/RobinKwong/newsgames)
+But in any case, here's the list I compiled. Apologies in advance for any I have missed, and please [email me](mailto:robin.kwong@gmail.com) about any omissions! 
+
+I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames) on Refind that's meant to be a guided introduction to newsgames and their role in journalism. [Check it out!](https://refind.com/robin-kwong/newsgames)
+
+- [Could you do better than Reeves as chancellor?](https://www.theguardian.com/politics/ng-interactive/2025/nov/20/you-be-the-chancellor-play-our-interactive-budget-game) (The Guardian, 2025; [2026 budget version](https://www.theguardian.com/uk-news/ng-interactive/2026/oct/22/uk-budget-game-2026-john-healey-labour-andy-burnham))
+
+- [That's What You Say](https://thatswhatyousay.com/) (Michigan Public, 2026)
+
+- [BOTTLENECK](https://jakubgornicki.itch.io/bottleneck) (Jakub Górnicki, 2026)
+
+- [Predatorgate](https://izzyfiacco.itch.io/predatorgate) (Izzy Fiacco and Z. Daniel Barnett, 2026)
+
+- [Influence](https://pgmstudio.itch.io/influence) (Pol Grasland-Mongrain, 2026)
+
+- [Voting Simulator](https://theonion.com/voting-simulator/) (The Onion, 2026)
+
+- [A Journey Through Infertility](https://pudding.cool/2026/03/ivf/) (The Pudding, 2026)
+
+- [Hunting the Hunter](https://cylowen.itch.io/hunting-the-hunter) (Cy Lowen, 2025)
+
+- [Desktop Detective](https://downloadingmedia.itch.io/desktop-detective) (downloading media, 2025)
+
+- [Rootersville](https://www.reuters.com/graphics/VIDEO-GAMES/MENTAL-HEALTH/akpeewkqgpr/) (Reuters, 2025)
+
+- [US Election Game](https://ig.ft.com/us-election-game/) (FT, 2024)
+
+- [The United States of Abortion Mazes](https://pudding.cool/2024/10/abortion-mazes/) (The Pudding, 2024)
+
+- [The New York Times Simulator](https://molleindustria.itch.io/the-new-york-times-simulator) (Molleindustria, 2024)
+
+- [Headlines and High Water](https://fielddaylab.wisc.edu/play/headlines) (Field Day Lab, 2024)
+
+- [de_voyna, a Counter-Strike map carrying war news into Russia](https://sanoma.com/en/news/2023/helsingin-sanomat-rakensi-counter-strike-peliin-salahuoneen-johon-on-piilotettu-sotauutisia) (Helsingin Sanomat, 2023)
+
+- [Stay Alive, My Son](https://www.ume.ai/stay-alive-my-son-chapter-1/) (UME Studios, 2023)
+
+- [You Be the Ump](https://www.nytimes.com/interactive/2022/sports/baseball/umpire-pitch-ball-strike-game.html) (The New York Times, 2022)
+
+- [SimRatty](https://www.washingtonpost.com/dc-md-va/interactive/2022/dc-rats-thrive-pandemic/) (The Washington Post, 2022)
+
+- [Game of Votes (El Juego de Votos)](https://cuestionpublica.com/juego-de-votos/el-juego/) (Cuestión Pública, 2022)
+
+- [The Climate Game](https://ig.ft.com/climate-game/) (FT, 2022)
+
+- [Cat Park](https://catpark.game) (Tilt, 2022)
+
+- [Voting in Texas: The Game](https://dmdaviestprorg.itch.io/voting-in-texas-the-game) (Texas Public Radio, 2021)
+
+- [Anna 1971](https://www.srf.ch/kultur/interaktives-game-anna-1971-tauchen-sie-ein-in-den-kampf-fuer-das-frauenstimmrecht) (SRF, 2021)
+
+- [Testris](https://outride.rs/en/testris-the-positive-rate-game/) (Outriders, 2021)
+
+- [The Data Vault Canyon](https://www.fortnite.com/@ccij/6120-3593-0647) (Centre for Collaborative Investigative Journalism, Nigeria; a Fortnite island, date unknown)
 
 - [Survive the Century](https://preview-survive-the-century.netlify.app/)
 
@@ -34,7 +87,7 @@ I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) 
 
 - [Playing for the 'right reasons'](https://www.washingtonpost.com/graphics/2020/entertainment/the-bachelorette-show-game/)
 
-- [The ReDistricting Game](http://www.redistrictinggame.org/)
+- [The ReDistricting Game](http://web.archive.org/web/20201213084440/http://www.redistrictinggame.org/) (archived)
 
 - [Quiz: Can You Tell a ‘Trump’ Fridge From a ‘Biden’ Fridge?](https://www.nytimes.com/interactive/2020/10/27/upshot/biden-trump-poll-quiz.html)
 
@@ -52,7 +105,7 @@ I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) 
 
 - [The Betsy Devos board game](https://www.washingtonpost.com/graphics/2018/lifestyle/magazine/ben-folds-artists-alternative-storytelling-issue/?noredirect=on&utm_term=.71fe90b4e9f4#pg-devos)
 
-- [You are Jeff Bezos, where should HQ2 go?](http://gatehousenews.com/amazon)
+- [You are Jeff Bezos, where should HQ2 go?](http://web.archive.org/web/20200105145730/https://gatehousenews.com/amazon) (archived)
 
 - [College Scholarship Tycoon](https://www.vox.com/policy-and-politics/2017/11/1/16526202/college-scholarship-tycoon-game)
 
@@ -68,7 +121,7 @@ I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) 
 
 - [The Voter Suppression Trail](https://www.nytimes.com/interactive/2016/11/01/opinion/voting-suppression-videogame.html)
 
-- [Brexit Bus](https://advisa.se/en/research/brexit-bus/)
+- [Brexit Bus](http://web.archive.org/web/20201215071044/https://advisa.se/en/research/brexit-bus/) (archived)
 
 - [Pick Your Own Brexit](https://www.bloomberg.com/graphics/2018-pick-your-own-brexit/)
 
@@ -76,7 +129,7 @@ I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) 
 
 - [The Trading Game](https://www.bloomberg.com/features/2015-stock-chart-trading-game/)
 
-- [Chair the Fed](https://sffed-education.org/chairthefed/)
+- [Chair the Fed](http://web.archive.org/web/20201111213941/https://www.sffed-education.org/chairthefed/) (archived)
 
 - [Fake it to make it](http://www.fakeittomakeitgame.com/play/initial)
 
@@ -86,9 +139,9 @@ I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) 
 
 - [Syrian Journey: choose your own escape route](http://www.bbc.co.uk/news/world-middle-east-32057601)
 
-- [Two billion miles](http://twobillionmiles.com/)
+- [Two billion miles](http://web.archive.org/web/20201228183544/http://twobillionmiles.com/) (archived)
 
-- [Bury me, my Love](http://burymemylove.arte.tv/)
+- [Bury me, my Love](http://web.archive.org/web/20201219184219/http://burymemylove.arte.tv/) (archived)
 
 - [The Good, the Bad and the Accountant](https://jplusplus.github.io/the-accountant/#/)
 
@@ -98,17 +151,15 @@ I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) 
 
 - [Can you make AI fairer than a judge?](https://www.technologyreview.com/s/613508/ai-fairer-than-judge-criminal-risk-assessment-algorithm/)
 
-- [The Revolution of Our Times](https://play.google.com/store/apps/details?id=story.hk.noiab)
+- The Revolution of Our Times (removed from Google Play)
 
 - [Think Military Strikes Could Stop North Korea? Try It and See.](https://www.nytimes.com/interactive/2018/05/24/opinion/north-korea-trump-military-strikes.html)
 
 - [Could you be a cricket umpire?](https://www.thetimes.co.uk/article/cricket-umpire-lbw-game-tg06rcv7s)
 
-- [#Hacked](http://www.julianaruhfus.com/interactive-investigations/hacked/)
+- [#Hacked](http://web.archive.org/web/20190426125744/http://www.julianaruhfus.com/interactive-investigations/hacked/) (archived)
 
-- [Pirate fishing](http://www.julianaruhfus.com/interactive-investigations/pirate-fishing-2/)
-
-- [The good, the bad, and the accountant](https://jplusplus.github.io/the-accountant/#/)
+- [Pirate fishing](https://interactive.aljazeera.com/aje/2014/piratefishingdoc/)
 
 - [Play Our Game To See If You Can Travel From Glasgow To London On A Typical Day As A Wheelchair User](https://www.buzzfeed.com/louiseridley/can-you-travel-from-glasgow-to-london-as-a-wheelchair-user?utm_term=.uw3BzjAv#.vxlRqx5w)
 
@@ -128,9 +179,9 @@ I've also put together a ['Deep Dive'](https://refind.com/RobinKwong/newsgames) 
 
 - [Spot the ball](https://www.theguardian.com/sport/series/spot-the-ball)
 
-- [What makes a World Cup winner?](https://www.telegraph.co.uk/world-cup/world-cup-2018-winners-predictions-forecast-champions/)
+- [What makes a World Cup winner?](http://web.archive.org/web/20201109035600/https://www.telegraph.co.uk/world-cup/world-cup-2018-winners-predictions-forecast-champions/) (archived)
 
-- [American Eleciton](https://gregbuchanan.itch.io/american-election)
+- [American Election](https://gregbuchanan.itch.io/american-election)
 
 - [The Evolution of Trust](http://ncase.me/trust/)
 
