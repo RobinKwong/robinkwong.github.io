@@ -7,8 +7,10 @@ nav: writing
 redirect_from: /archive/
 description: "Essays, talks and conference notes by Robin Kwong, mostly from his years at the Financial Times."
 ---
-<h1 class="w">Writing</h1><div class="intro"><p>Essays, talks and notes from conferences, mostly written between 2016 and 2019 while I was at the Financial Times. {{ site.posts | size }} posts.</p><p class="rss"><a href="/feed.xml">Subscribe by RSS</a></p></div>
+<h1 class="w">Writing</h1><div class="intro"><p>Essays, talks, guides and conference notes, from 2016 to now. Some first appeared elsewhere; each of those posts links to the original. {{ site.posts | size }} posts.</p><p class="rss"><a href="/feed.xml">Subscribe by RSS</a></p></div>
 <h2>Essays and talks</h2>
 {% assign main = site.posts | where: "group", "main" %}{% include post-years.html posts=main %}
+<h2 class="grp" id="guides">Guides and playbooks</h2>
+{% assign guides = site.posts | where: "group", "guides" %}<div class="lt"><div class="label"></div><ul class="posts flat noyear">{% for p in guides %}<li><span><a href="{{ p.url }}">{{ p.title }}</a>{% if p.outlet %}<span class="k">{{ p.outlet }}</span>{% endif %}</span></li>{% endfor %}</ul></div>
 <h2 class="grp">Conference notes and other posts</h2>
 {% assign rest = site.posts | where: "group", "other" %}{% include post-years.html posts=rest kind=true %}

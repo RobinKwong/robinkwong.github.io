@@ -9,7 +9,11 @@ ul.posts li:first-child{border-top:0}
 ul.posts .m{font:400 13px/1.9 'Public Sans',sans-serif;color:var(--walnut)}
 ul.posts .k{display:block;font:400 13px/1.4 'Public Sans',sans-serif;color:var(--walnut);margin-top:2px}
 ul.posts a{text-decoration-color:rgba(176,30,42,.35)}
-.lt + .lt{margin-top:36px}
+.lt + .lt{margin-top:0}
+.lt + .lt ul.posts li:first-child{border-top:1px solid rgba(56,33,26,.4)}
+.lt + .lt .label{padding-top:13px}
 h2.grp{margin-top:64px}
 .rss{font:400 15px/1.5 'Public Sans',sans-serif}
 @media (max-width:760px){h1.w,.intro{margin-left:0} h1.w{margin-top:48px}}
+ul.posts.flat li{grid-template-columns:44px 1fr}
+ul.posts.noyear li{grid-template-columns:1fr}

@@ -1,7 +1,11 @@
 ---
-layout: default
+layout: site
 title: Press
 permalink: /press/
+css: about
+nav: about
 sitemap: false
+description: "Press coverage of Robin Kwong: interviews, profiles and mentions, 2016–2026."
 ---
-{% include sections/press.html %}
+<div class="about"><h1>Press</h1><p>Interviews, profiles and mentions, newest first. For my own pieces published elsewhere, see <a href="/writing/">Writing</a>.</p></div>
+<section class="part" style="border-top:0"><div class="lt"><div class="label">{{ site.data.press | size }} items</div><div><dl class="rec">{% assign press_sorted = site.data.press | sort: 'date' | reverse %}{% for item in press_sorted %}<div><dt>{{ item.date | date: "%Y" }}</dt><dd><a href="{{ item.url }}">{{ item.title }}</a><small>{{ item.outlet }}</small></dd></div>{% endfor %}</dl></div></div></section>

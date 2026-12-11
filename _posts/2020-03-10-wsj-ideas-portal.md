@@ -5,7 +5,7 @@ date: 2020-03-10 09:00
 tags: [innovation, culture change, wsj]
 outlet: WSJ Digital Experience & Strategy (Medium)
 permalink: /wsj-ideas-portal/
-group: other
+group: main
 kind: Published elsewhere
 ---
 

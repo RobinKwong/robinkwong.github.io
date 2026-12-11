@@ -3,13 +3,13 @@ layout: post
 title: The FT's newsroom project management toolkit
 date: 2017-03-15 09:00
 tags: [journalism, digital, press, project management]
-outlet: Source Opennews
+outlet: "Source: OpenNews"
 permalink: /project-toolkit/
-group: other
-kind: Published elsewhere
+group: guides
+kind: Guide
 ---
 
-> Read the [full story](https://source.opennews.org/articles/ikea-inspired-workflow/) on Source Opennews
+> Read the [full story](https://source.opennews.org/articles/ikea-inspired-workflow/) on OpenNews's Source
 
 ***
 

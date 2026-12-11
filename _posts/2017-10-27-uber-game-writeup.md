@@ -3,13 +3,13 @@ layout: post
 title: How (and Why) the Financial Times made The Uber Game
 date: 2017-10-27 09:00
 tags: [journalism, digital, press, interactivity, games]
-outlet: Source Opennews
+outlet: "Source: OpenNews"
 permalink: /uber-game-writeup/
-group: other
+group: main
 kind: Published elsewhere
 ---
 
-> Read the [full write-up](https://source.opennews.org/articles/how-and-why-financial-times-made-uber-game/) on Source Opennews
+> Read the [full write-up](https://source.opennews.org/articles/how-and-why-financial-times-made-uber-game/) on OpenNews's Source
 
 ***
 
@@ -19,4 +19,4 @@ In this case, the story was the plight of full-time Uber drivers, and more broad
 
 After the game was published, our team wrote a detailed explanation of how and why we created this game. We explained the process, some of the choices we made, and how we overcame challenges we encountered.
 
-Read the [full write-up](https://source.opennews.org/articles/how-and-why-financial-times-made-uber-game/) on Source Opennews
+Read the [full write-up](https://source.opennews.org/articles/how-and-why-financial-times-made-uber-game/) on OpenNews's Source

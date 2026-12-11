@@ -22,3 +22,5 @@ dl.rec small{display:block;font:400 14px/1.5 'Public Sans',sans-serif;color:var(
 @media (max-width:760px){.about{margin-top:40px}.portrait{max-width:220px;margin-bottom:24px}
  dl.rec>div{grid-template-columns:56px 1fr;column-gap:12px}}
 @media (min-width:761px){.portrait{margin-top:calc(var(--title)*.25)}}
+.part .more{margin:12px 0 0;font:400 15px/1.5 'Public Sans',sans-serif}
+.stage{margin:32px 0 0;max-width:var(--col)}.stage img{width:100%;height:auto;display:block}.stage figcaption{font:400 13px/1.5 'Public Sans',sans-serif;color:var(--walnut);margin-top:8px}

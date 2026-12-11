@@ -5,7 +5,7 @@ date: 2016-05-21 09:00
 tags: [experiments, process, poynter, press]
 outlet: Poynter
 permalink: /experiments/
-group: other
+group: main
 kind: Published elsewhere
 ---
 Read the full post [on Poynter](https://www.poynter.org/tech-tools/2016/how-the-financial-times-is-getting-more-out-of-its-newsroom-experiments/)
