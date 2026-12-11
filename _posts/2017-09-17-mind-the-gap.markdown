@@ -8,7 +8,7 @@ redirect_from: /fellowship/
 group: main
 kind: Essay
 ---
-I set out at the beginning of the [FT-Nikkei fellowship](/fellowship/) asking how we can create a [need for news](/need-for-news/): How journalism can encourage curiosity, empathy, and [emotional understanding](/two-types/) to lead people to look beyond their narcissistic instincts.
+I set out at the beginning of the FT-Nikkei fellowship asking how we can create a [need for news](/need-for-news/): How journalism can encourage curiosity, empathy, and [emotional understanding](/two-types/) to lead people to look beyond their narcissistic instincts.
 
 I start with the position that we needed to rebuild from the ground up. I felt that our current model &mdash; one-way broadcasting optimised and personalised to deliver the most relevant information &mdash; is broken. It is leading to increasing tribalism, facts losing their persuasive powers, and, as my friend Lisa Charlotte Rost [noted](https://lisacharlotterost.github.io/2017/05/07/why-do-we-not-believe-in-facts/), "in more and more cases, we don’t have a discussion of what we should do, but what is true in the first place."
 
