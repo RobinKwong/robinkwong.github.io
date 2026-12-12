@@ -8,6 +8,7 @@ group: other
 kind: List
 object: seed-catalogue
 dek: Games about the news, made by others
+description: "Games about the news from newsrooms, game studios and independent makers, 2007 to 2026: a catalogue kept by Robin Kwong since 2018."
 ---
 _Updated December 2026_
 
@@ -21,7 +22,7 @@ This proliferation means that the boundaries between what is a newsgames, simula
 
 Paul Bradshaw [has a nice pinboard list](http://pinboard.in/u:paulbradshaw/t:gamejournalism), and Ian Bogost's book, [Newsgames](http://bogost.com/books/), give a comprehensive overview. 
 
-For newer lists, see the University of Miami's [JournalismGames.org](https://www.journalismgames.org), Nieman Lab's [Can we gamify that?](https://www.niemanlab.org/2026/08/can-we-gamify-that-the-innovators-turning-investigations-on-spying-scandals-and-vote-rigging-into-video-games/) (August 2026), iMEdD Lab's [Turning investigations into games](https://lab.imedd.org/en/turning-investigations-into-games/) (August 2026) and the entries to the Floodlight investigative journalism game jam ([2025](https://itch.io/jam/floodlight-game-jam) and [2026](https://itch.io/jam/floodlight-gaming-investigative-journalism-game-jam)).
+For newer round-ups, see the University of Miami's [JournalismGames.org](https://www.journalismgames.org), Nieman Lab's [Can we gamify that?](https://www.niemanlab.org/2026/08/can-we-gamify-that-the-innovators-turning-investigations-on-spying-scandals-and-vote-rigging-into-video-games/) (August 2026), iMEdD Lab's [Turning investigations into games](https://lab.imedd.org/en/turning-investigations-into-games/) (August 2026) and the entries to the Floodlight investigative journalism game jam ([2025](https://itch.io/jam/floodlight-game-jam) and [2026](https://itch.io/jam/floodlight-gaming-investigative-journalism-game-jam)).
 
 But in any case, here's the list I compiled. Apologies in advance for any I have missed, and please [email me](mailto:robin.kwong@gmail.com) about any omissions! 
 
