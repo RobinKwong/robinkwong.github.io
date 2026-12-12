@@ -27,7 +27,10 @@ But in any case, here's the list I compiled. Apologies in advance for any I have
 
 I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames) on Refind that's meant to be a guided introduction to newsgames and their role in journalism. [Check it out!](https://refind.com/robin-kwong/newsgames)
 
-- [Could you do better than Reeves as chancellor?](https://www.theguardian.com/politics/ng-interactive/2025/nov/20/you-be-the-chancellor-play-our-interactive-budget-game) (The Guardian, 2025; [2026 budget version](https://www.theguardian.com/uk-news/ng-interactive/2026/oct/22/uk-budget-game-2026-john-healey-labour-andy-burnham))
+<nav class="years" aria-label="Jump to a year"><a href="#y2026">2026</a><a href="#y2025">2025</a><a href="#y2024">2024</a><a href="#y2023">2023</a><a href="#y2022">2022</a><a href="#y2021">2021</a><a href="#y2020">2020</a><a href="#y2019">2019</a><a href="#y2018">2018</a><a href="#y2017">2017</a><a href="#y2016">2016</a><a href="#before-2016">Before 2016</a><a href="#ongoing">Ongoing</a></nav>
+
+## 2026
+{: #y2026 .yr}
 
 - [That's What You Say](https://thatswhatyousay.com/) (Michigan Public, 2026)
 
@@ -41,11 +44,19 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 
 - [A Journey Through Infertility](https://pudding.cool/2026/03/ivf/) (The Pudding, 2026)
 
+## 2025
+{: #y2025 .yr}
+
+- [Could you do better than Reeves as chancellor?](https://www.theguardian.com/politics/ng-interactive/2025/nov/20/you-be-the-chancellor-play-our-interactive-budget-game) (The Guardian, 2025; [2026 budget version](https://www.theguardian.com/uk-news/ng-interactive/2026/oct/22/uk-budget-game-2026-john-healey-labour-andy-burnham))
+
 - [Hunting the Hunter](https://cylowen.itch.io/hunting-the-hunter) (Cy Lowen, 2025)
 
 - [Desktop Detective](https://downloadingmedia.itch.io/desktop-detective) (downloading media, 2025)
 
 - [Rootersville](https://www.reuters.com/graphics/VIDEO-GAMES/MENTAL-HEALTH/akpeewkqgpr/) (Reuters, 2025)
+
+## 2024
+{: #y2024 .yr}
 
 - [US Election Game](https://ig.ft.com/us-election-game/) (FT, 2024)
 
@@ -55,9 +66,15 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 
 - [Headlines and High Water](https://fielddaylab.wisc.edu/play/headlines) (Field Day Lab, 2024)
 
+## 2023
+{: #y2023 .yr}
+
 - [de_voyna, a Counter-Strike map carrying war news into Russia](https://sanoma.com/en/news/2023/helsingin-sanomat-rakensi-counter-strike-peliin-salahuoneen-johon-on-piilotettu-sotauutisia) (Helsingin Sanomat, 2023)
 
 - [Stay Alive, My Son](https://www.ume.ai/stay-alive-my-son-chapter-1/) (UME Studios, 2023)
+
+## 2022
+{: #y2022 .yr}
 
 - [You Be the Ump](https://www.nytimes.com/interactive/2022/sports/baseball/umpire-pitch-ball-strike-game.html) (The New York Times, 2022)
 
@@ -69,13 +86,14 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 
 - [Cat Park](https://catpark.game) (Tilt, 2022)
 
+## 2021
+{: #y2021 .yr}
+
 - [Voting in Texas: The Game](https://dmdaviestprorg.itch.io/voting-in-texas-the-game) (Texas Public Radio, 2021)
 
 - [Anna 1971](https://www.srf.ch/kultur/interaktives-game-anna-1971-tauchen-sie-ein-in-den-kampf-fuer-das-frauenstimmrecht) (SRF, 2021)
 
 - [Testris](https://outride.rs/en/testris-the-positive-rate-game/) (Outriders, 2021)
-
-- [The Data Vault Canyon](https://www.fortnite.com/@ccij/6120-3593-0647) (Centre for Collaborative Investigative Journalism, Nigeria; a Fortnite island, date unknown)
 
 - [Survive the Century](https://preview-survive-the-century.netlify.app/) (Sam Beckbessinger, Simon Nicholson and Christopher Trisos, 2021)
 
@@ -85,6 +103,9 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 
 - [What will it be like when we go back to the office?](https://graphics.reuters.com/GREAT-REBOOT/OFFICE/xlbpgdyjzvq/) (Reuters, 2021)
 
+## 2020
+{: #y2020 .yr}
+
 - [Spend like an MP](https://newslab.malaysiakini.com/mp-game/en) (Malaysiakini, 2020)
 
 - [Playing for the 'right reasons'](https://www.washingtonpost.com/graphics/2020/entertainment/the-bachelorette-show-game/) (The Washington Post, 2020)
@@ -92,6 +113,9 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 - [Quiz: Can You Tell a ‘Trump’ Fridge From a ‘Biden’ Fridge?](https://www.nytimes.com/interactive/2020/10/27/upshot/biden-trump-poll-quiz.html) (The New York Times, 2020)
 
 - [Quatre Appart & Un Confinement](https://labs.letemps.ch/interactive/2020/quatre-apparts-un-confinement/) (Le Temps, 2020)
+
+## 2019
+{: #y2019 .yr}
 
 - [Choose Your Own Adventure: Renting!](https://www.vice.com/en_uk/article/9ke547/choose-your-own-adventure-renting) (Vice, 2019)
 
@@ -119,6 +143,9 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 
 - [American Election](https://gregbuchanan.itch.io/american-election) (Greg Buchanan, 2019)
 
+## 2018
+{: #y2018 .yr}
+
 - [The Betsy Devos board game](https://www.washingtonpost.com/graphics/2018/lifestyle/magazine/ben-folds-artists-alternative-storytelling-issue/?noredirect=on&utm_term=.71fe90b4e9f4#pg-devos) (The Washington Post, 2018)
 
 - [You are Jeff Bezos, where should HQ2 go?](http://web.archive.org/web/20200105145730/https://gatehousenews.com/amazon) (GateHouse Media, 2018; archived)
@@ -138,6 +165,9 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 - [Could you be a cricket umpire?](https://www.thetimes.co.uk/article/cricket-umpire-lbw-game-tg06rcv7s) (The Times, 2018)
 
 - [What makes a World Cup winner?](http://web.archive.org/web/20201109035600/https://www.telegraph.co.uk/world-cup/world-cup-2018-winners-predictions-forecast-champions/) (The Telegraph, 2018; archived)
+
+## 2017
+{: #y2017 .yr}
 
 - [College Scholarship Tycoon](https://www.vox.com/policy-and-politics/2017/11/1/16526202/college-scholarship-tycoon-game) (Vox, 2017)
 
@@ -161,6 +191,9 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 
 - [The Evolution of Trust](http://ncase.me/trust/) (Nicky Case, 2017)
 
+## 2016
+{: #y2016 .yr}
+
 - [The Voter Suppression Trail](https://www.nytimes.com/interactive/2016/11/01/opinion/voting-suppression-videogame.html) (The New York Times, 2016)
 
 - [Chair the Fed](http://web.archive.org/web/20201111213941/https://www.sffed-education.org/chairthefed/) (Federal Reserve Bank of San Francisco, 2016; archived)
@@ -170,6 +203,9 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 - [Northern Exposure](https://www.theglobeandmail.com/arts/books-and-media/choose-your-own-profile-ryan-north/article30328294/) (The Globe and Mail, 2016)
 
 - [1979 Revolution: Black Friday](http://store.steampowered.com/app/388320/1979_Revolution_Black_Friday/) (iNK Stories, 2016)
+
+## Before 2016
+{: #before-2016 .yr}
 
 - [The Trading Game](https://www.bloomberg.com/features/2015-stock-chart-trading-game/) (Bloomberg, 2015)
 
@@ -184,6 +220,11 @@ I've also put together a ['Deep Dive'](https://refind.com/robin-kwong/newsgames)
 - [Playspent](http://playspent.org/) (Urban Ministries of Durham and McKinney, 2011)
 
 - [The ReDistricting Game](http://web.archive.org/web/20201213084440/http://www.redistrictinggame.org/) (USC Game Innovation Lab, 2007; archived)
+
+## Ongoing and undated
+{: #ongoing .yr}
+
+- [The Data Vault Canyon](https://www.fortnite.com/@ccij/6120-3593-0647) (Centre for Collaborative Investigative Journalism, Nigeria; a Fortnite island, date unknown)
 
 - [Spot the ball](https://www.theguardian.com/sport/series/spot-the-ball) (The Guardian, a running series)
 

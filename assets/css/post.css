@@ -39,3 +39,6 @@
 .pick .d p{margin:4px 0 0;font-size:16px;line-height:1.5}
 .pick .when{font:400 13px/1.5 'Public Sans',sans-serif;color:var(--walnut);margin-top:4px}
 @media (max-width:760px){.gh-obj{display:flex;align-items:end;gap:14px;margin:16px 0 24px}.gh-obj img{width:72px}.gh-obj.gh-seed-box img{width:52px}.gh-obj.gh-plant-case img{width:120px}.gh-obj figcaption{margin:0}.dek{margin-top:-16px}}
+/* The newsgames catalogue: year sections in the post's markdown (## 2026 with {: .yr}). */
+.body h2.yr{margin:40px 0 16px;padding-top:12px;border-top:1px solid var(--walnut);font:600 13px/1.5 'Public Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--walnut)}
+.body nav.years{margin:8px 0 0}.years a{white-space:nowrap;display:inline-block}

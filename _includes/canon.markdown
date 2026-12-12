@@ -5,7 +5,7 @@ These are articles, books, videos and podcasts that I find myself returning to o
 - [How brains work](https://www.amazon.co.uk/Master-His-Emissary-Divided-Western/dp/0300188374?ie=UTF8&qid=1434306773&ref_=sr_1_1&s=books&sr=1-1)
 - [How to live your life](https://www.youtube.com/watch?v=yoEezZD71sc)
 - [How to be creative](https://www.ted.com/talks/elizabeth_gilbert_on_genius?language=en)
-- [Ira Glass on perserverence](https://vimeo.com/85040589)
+- [Ira Glass on perseverance](https://vimeo.com/85040589)
 
 ## Design
 - [Butterick's Practical Typography](http://practicaltypography.com)
