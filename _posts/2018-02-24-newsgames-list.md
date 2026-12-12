@@ -1,6 +1,6 @@
 ---
 layout: post
-title: A list of recent newsgames
+title: A newsgames catalogue
 date: 2018-02-24 20:00
 tags: [journalism, games, digital, highlight]
 permalink: /newsgames-list/
