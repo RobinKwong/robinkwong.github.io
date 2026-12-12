@@ -14,3 +14,28 @@
 .body h2{margin-left:0;font-size:22px}
 .next{margin:56px 0 0 calc(var(--label) + var(--gap));font:400 15px/1.5 'Public Sans',sans-serif}
 @media (max-width:760px){.post{margin-top:40px}.next{margin-left:0}}
+
+/* The greenhouse: Perennials, Seen this? and the newsgames catalogue (12 December 2026).
+   The object from the back-room drawing sits in the label column; a plain second line follows the title. */
+.dek{font:400 20px/1.4 'Newsreader',serif;font-style:italic;color:var(--walnut);margin:-20px 0 32px;max-width:var(--col)}
+.gh-obj{margin:28px 0 0}
+.gh-obj img{display:block;height:auto;width:110px}
+.gh-obj.gh-seed-box img{width:80px}
+.gh-obj.gh-plant-case img{width:168px}
+.gh-obj figcaption{font:400 13px/1.4 'Public Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--walnut);margin-top:10px}
+.post .label .gh-obj:first-child{margin-top:0}
+/* Perennials: the markdown's group headings sit beside their lists. */
+.groups h2{font:600 13px/1.5 'Public Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--walnut);margin:32px 0 10px;padding-top:12px;border-top:1px solid var(--walnut)}
+.groups ul{list-style:none;padding:0;margin:0}
+.groups li{margin:0 0 10px;padding-left:18px;text-indent:-18px}
+.groups li::before{content:'·';display:inline-block;width:18px;text-indent:0;color:var(--walnut)}
+/* Seen this?: a year per row, picks listed newest first. */
+.years{font:400 15px/1.5 'Public Sans',sans-serif;color:var(--walnut);margin:0 0 8px}
+.years a{margin-right:14px}
+.year{margin-top:40px;padding-top:12px;border-top:1px solid var(--walnut)}
+.year h2{margin:0 0 16px;font:600 13px/1.5 'Public Sans',sans-serif;letter-spacing:.08em;color:var(--walnut)}
+.pick{margin:0 0 22px}
+.pick .t{margin:0}
+.pick .d p{margin:4px 0 0;font-size:16px;line-height:1.5}
+.pick .when{font:400 13px/1.5 'Public Sans',sans-serif;color:var(--walnut);margin-top:4px}
+@media (max-width:760px){.gh-obj{display:flex;align-items:end;gap:14px;margin:16px 0 24px}.gh-obj img{width:72px}.gh-obj.gh-seed-box img{width:52px}.gh-obj.gh-plant-case img{width:120px}.gh-obj figcaption{margin:0}.dek{margin-top:-16px}}

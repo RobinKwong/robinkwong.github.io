@@ -17,6 +17,6 @@
 <body>
 <header class="site"><a class="name" href="/">Robin Kwong</a><nav><a href="/about/"{% if page.nav == "about" %} aria-current="page"{% endif %}>About</a><a href="/writing/"{% if page.nav == "writing" %} aria-current="page"{% endif %}>Writing</a><a href="/speaking/"{% if page.nav == "speaking" %} aria-current="page"{% endif %}>Speaking</a><a href="/#contact">Contact</a></nav></header><main>
 {{ content }}
-</main>{% if page.footer_note %}<footer class="colophon plates">{{ page.footer_note }}</footer>{% else %}<footer class="colophon">Robin Kwong · <a href="/about/">About</a> · <a href="/writing/">Writing</a> · <a href="/speaking/">Speaking</a> · <a href="/feed.xml">RSS</a></footer>{% endif %}
+</main>{% if page.object %}{% assign fn = site.data.greenhouse[page.object].credit %}{% else %}{% assign fn = page.footer_note %}{% endif %}{% if fn %}<footer class="colophon plates">{{ fn }}</footer>{% else %}<footer class="colophon">Robin Kwong · <a href="/about/">About</a> · <a href="/writing/">Writing</a> · <a href="/speaking/">Speaking</a> · <a href="/feed.xml">RSS</a></footer>{% endif %}
 </body>
 </html>

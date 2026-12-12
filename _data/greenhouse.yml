@@ -1,0 +1,17 @@
+# The greenhouse collection: one entry per page, keyed by the page's `object` front matter.
+# Objects are cut from public-domain plates for the back-room mockup (outputs/back-room/mockup-2026-12-11/cutouts.py).
+seed-catalogue:
+  img: /assets/img/greenhouse/seed-catalogue.webp
+  w: 295
+  h: 400
+  credit: "Seed catalogue: Wm. Henry Maule, <i>Maule’s Seed Catalogue</i>, 1895, cover."
+seed-box:
+  img: /assets/img/greenhouse/seed-box.webp
+  w: 166
+  h: 260
+  credit: "Seed box: John Ellis, <i>Directions for Bringing Over Seeds and Plants</i>, 1770 (Wellcome Collection)."
+plant-case:
+  img: /assets/img/greenhouse/plant-case.webp
+  w: 502
+  h: 260
+  credit: "Plant case: John Ellis, <i>Directions for Bringing Over Seeds and Plants</i>, 1770 (Wellcome Collection)."

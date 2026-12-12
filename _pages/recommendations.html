@@ -1,38 +1,20 @@
 ---
-layout: default
-title: Recommendations
+layout: site
+title: Seen this?
 permalink: /recommendations/
+css: post
+object: plant-case
+dek: Recent things worth your time
+description: "Things Robin Kwong has seen and thinks are worth your time: journalism, games, tools and oddities from the web, newest first."
 ---
-<a class="arrow" href="/">← Home</a>
-<p></p>
-
-{% for item in site.data.recommendations  %}
-  {% capture this_year %}{{ item.date | date: "%Y" }}{% endcapture %}
-
-  {% if forloop.first %}
-  {% assign year = this_year %}
-  <section class="section">
-    <h2 class="section-title"><span>&#x4e94;</span><span>Seen this?</span></h2>
-    <ul class="list">
-  {% endif %}
-  {% if this_year != year %}
-    </ul>
-  </section>
-
-  <section class="section">
-    <h2 class="section-title" id="{{ this_year }}-ref">{{this_year}}</h2>
-    <ul class="list">
-    {% assign year = this_year %}
-  {% endif %}
-      <li>
-        <span class="date">{{ item.date }}</span><br>
-        {{ item.title }}
-        <p class="recommendation-text">
-        {{ item.description }}
-        </p>
-      </li>
-  {% if forloop.last %}
-    </ul>
-  </section>
-  {% endif %}
+{% assign months = "January,February,March,April,May,June,July,August,September,October,November,December" | split: "," %}
+{% assign years = "" | split: "" %}{% for item in site.data.recommendations %}{% assign y = item.date | strip | split: "/" | last %}{% unless years contains y %}{% assign years = years | push: y %}{% endunless %}{% endfor %}
+<div class="post lt"><div class="label">{% include greenhouse-object.html %}</div><div>
+<h1>{{ page.title }}</h1><p class="dek">{{ page.dek }}</p>
+<nav class="years" aria-label="Jump to a year">{% for y in years %}<a href="#y{{ y }}">{{ y }}</a>{% endfor %}</nav>
+<div class="body">
+{% for y in years %}<section class="year" id="y{{ y }}"><h2>{{ y }}</h2>
+{% for item in site.data.recommendations %}{% assign p = item.date | strip | split: "/" %}{% if p.last == y %}{% if p.size == 3 %}{% assign m = p[1] | plus: 0 | minus: 1 %}{% assign when = p[0] | plus: 0 | append: " " | append: months[m] | append: " " | append: y %}{% else %}{% assign m = p[0] | plus: 0 | minus: 1 %}{% assign when = months[m] | append: " " | append: y %}{% endif %}<div class="pick"><p class="t">{{ item.title }}</p><div class="d"><p>{{ item.description }}</p></div><div class="when">{{ when }}</div></div>
+{% endif %}{% endfor %}</section>
 {% endfor %}
+</div></div></div>

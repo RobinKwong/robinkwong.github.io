@@ -1,8 +1,8 @@
 ---
 layout: site
 ---
-<div class="post lt"><div class="label">{% if page.kind %}<b>{{ page.kind }}</b>{% endif %}{{ page.date | date: "%-d %B %Y" }}</div><div>
-<h1{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ page.title }}</h1>
+<div class="post lt"><div class="label">{% if page.kind %}<b>{{ page.kind }}</b>{% endif %}{{ page.date | date: "%-d %B %Y" }}{% if page.object %}{% include greenhouse-object.html %}{% endif %}</div><div>
+<h1{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ page.title }}</h1>{% if page.dek %}<p class="dek">{{ page.dek }}</p>{% endif %}
 <div class="body">
 {{ content }}
 </div></div></div>

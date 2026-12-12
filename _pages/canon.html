@@ -1,18 +1,15 @@
 ---
-layout: default
+layout: site
 title: Perennials
 permalink: /canon/
+css: post
+object: seed-box
+dek: What I keep going back to
+description: "Articles, books, videos and podcasts Robin Kwong returns to again and again, on life, design, storytelling and management."
 ---
-<a class="arrow" href="/">← Home</a>
-<p></p>
-<section class="section">
-  <h2 class="section-title"><span>&#22235;</span><span>Perennials</span></h2>
-  <div class="section-content body">
-
+<div class="post lt"><div class="label">{% include greenhouse-object.html %}</div><div>
+<h1>{{ page.title }}</h1><p class="dek">{{ page.dek }}</p>
+<div class="body groups">
 {% capture my-include %}{% include canon.markdown %}{% endcapture %}
-{{my-include | markdownify }}
-
-  </div>
-</section>
-
-
+{{ my-include | markdownify }}
+</div></div></div>
