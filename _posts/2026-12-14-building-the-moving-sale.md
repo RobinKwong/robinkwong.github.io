@@ -13,7 +13,7 @@ I initially started doing that because the prospect of completely uprooting my e
 
 As I did this, I gradually realised what I had: a dataset, a product problem (the classic BTF i.e. "Belongings/Takers Fit" challenge). And a Claude subscription.
 
-I ended up designing, building and running a moving sale page using Claude. People could browse it, put things in a basket and claim them by email. I hosted two Saturday open houses where they could come to collect, and which doubled as my goodbye party.
+I ended up designing, building and running [a moving sale page](/moving-sale/) using Claude. People could browse it, put things in a basket and claim them by email. I hosted two Saturday open houses where they could come to collect, and which doubled as my goodbye party.
 
 In total, twenty-one people booked 120 things through the site, the rest I gave away on the stoop, sold, or otherwise got rid of. By 31 October I had an empty flat that I handed back the keys to.
 
