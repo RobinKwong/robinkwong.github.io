@@ -42,3 +42,4 @@
 /* The newsgames catalogue: year sections in the post's markdown (## 2026 with {: .yr}). */
 .body h2.yr{margin:40px 0 16px;padding-top:12px;border-top:1px solid var(--walnut);font:600 13px/1.5 'Public Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--walnut)}
 .body nav.years{margin:8px 0 0}.years a{white-space:nowrap;display:inline-block}
+.body figure{margin:32px 0}
