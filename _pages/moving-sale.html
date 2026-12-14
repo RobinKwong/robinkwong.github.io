@@ -339,12 +339,13 @@ body.archived #basket,body.archived #scrim{display:none !important}
 {% assign freebies = all | where:"free",true %}
 {% assign goneitems = all | where:"gone",true %}
 {% assign gonecount = goneitems | size %}
-{% assign helditems = all | where:"held",true %}
+{% comment %}A lot that was held and then collected carries both flags, so "spoken
+for" counts only held lots not yet gone, and what is left is counted directly.{% endcomment %}
+{% assign helditems = all | where:"held",true | where_exp:"i","i.gone != true" %}
 {% assign heldcount = helditems | size %}
 {% assign total = all | size %}
-{% assign taken = gonecount | plus: heldcount %}
-{% assign left = total | minus: taken %}
 {% assign liveitems = all | where_exp:"i","i.gone != true" | where_exp:"i","i.held != true" %}
+{% assign left = liveitems | size %}
 {% assign livefree = liveitems | where:"free",true | size %}
 {% comment %}Only report what has gone once a quarter of it has. Two out of a
 hundred and twenty-seven reads as nothing happening.{% endcomment %}
