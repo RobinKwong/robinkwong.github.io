@@ -473,14 +473,25 @@
   liftEl.addEventListener('click', e => { if (!e.target.closest('img, button, a')) drop(); });   // anywhere but the card itself, a button or a link goes back to the sky
   view.addEventListener('pointerleave', () => { if (!ptrs.size) { setHover(0); cardEl.innerHTML = ''; } });
 
+  // an ID map's exact bytes: read back through WebGL with colour conversion off, because Safari colour-manages
+  // greyscale PNGs drawn to a 2D canvas, which shifts the IDs
+  function idPixels(im) {
+    const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE3); gl.bindTexture(gl.TEXTURE_2D, t);
+    gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
+    gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, im);
+    const fb = gl.createFramebuffer(); gl.bindFramebuffer(gl.FRAMEBUFFER, fb);
+    gl.framebufferTexture2D(gl.FRAMEBUFFER, gl.COLOR_ATTACHMENT0, gl.TEXTURE_2D, t, 0);
+    const px = new Uint8Array(im.width * im.height * 4); gl.readPixels(0, 0, im.width, im.height, gl.RGBA, gl.UNSIGNED_BYTE, px);
+    gl.bindFramebuffer(gl.FRAMEBUFFER, null); gl.deleteFramebuffer(fb); gl.deleteTexture(t);
+    return px;
+  }
   Promise.all([load(U.sky), load(U.owner), load(CONS.map), load(CONS.mapFull)]).then(([sky, own, cm, cmFull]) => {
     const tc = gl.createTexture(); gl.activeTexture(gl.TEXTURE1); gl.bindTexture(gl.TEXTURE_2D, tc);
     gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL, gl.NONE); gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL, false);
     gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, cmFull);
     for (const [k, v] of [[gl.TEXTURE_MIN_FILTER, gl.NEAREST], [gl.TEXTURE_MAG_FILTER, gl.NEAREST], [gl.TEXTURE_WRAP_S, gl.REPEAT], [gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE]]) gl.texParameteri(gl.TEXTURE_2D, k, v);
     gl.uniform1i(u('uCon'), 1);
-    const c3 = document.createElement('canvas'); c3.width = conW = cm.width; c3.height = conH = cm.height;
-    const x3 = c3.getContext('2d'); x3.drawImage(cm, 0, 0); conMap = x3.getImageData(0, 0, conW, conH).data;
+    conW = cm.width; conH = cm.height; conMap = idPixels(cm);
     // each constellation's centre and angular radius, from its area on the map
     const n = CONS.names.length + 1, sum = Array.from({ length: n }, () => [0, 0, 0]), vec = (ra, dec) => [Math.cos(dec) * Math.cos(ra), Math.cos(dec) * Math.sin(ra), Math.sin(dec)];
     const pix = (x, y) => vec((x + .5) / conW * 2 * Math.PI, Math.PI / 2 - (y + .5) / conH * Math.PI);
@@ -496,12 +507,11 @@
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR_MIPMAP_LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
     gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.REPEAT); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
     gl.uniform1i(u('uSky'), 0); gl.uniform1f(u('uPhi'), PHI); gl.uniform1f(u('uDmin'), U.dmin * D2R); gl.uniform1f(u('uTexW'), sky.width);
-    const c2 = document.createElement('canvas'); c2.width = ownerW = own.width; c2.height = ownerH = own.height;
-    const x2 = c2.getContext('2d'); x2.drawImage(own, 0, 0); owner = x2.getImageData(0, 0, ownerW, ownerH).data;
+    ownerW = own.width; ownerH = own.height; owner = idPixels(own);
     ready = true; layout(); suggest();
     if (AH > W * 1.2) { cam.pitch = FACE.pitch = 42 * D2R; draw(); }   // a tall phone screen: tip the view up so less of it is ground
     view.focus({ preventScroll: true });
-  });
+  }).catch(err => { readout.textContent = 'The sky could not be drawn in this browser.'; console.error(err); });
   addEventListener('resize', layout);
   // ---- find a constellation (in the About text): by name or by what it shows; picking one goes back up to the sky ----
   const findIn = document.getElementById('findIn'), findList = document.getElementById('findList');
