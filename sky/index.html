@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="The sky over London right now, drawn with the hand-coloured constellation cards of Urania’s Mirror (1825). Click a constellation to read what a book of the time said about it.">
+<meta property="og:title" content="Look up at tonight’s sky through Urania’s Mirror"><meta property="og:description" content="The sky over London right now, drawn with the hand-coloured constellation cards of Urania’s Mirror (1825). Click a constellation to read what a book of the time said about it."><meta property="og:type" content="website">
+<meta property="og:url" content="https://robinkwong.com/sky/"><meta property="og:image" content="https://robinkwong.com/sky/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://robinkwong.com/sky/">
+<link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32"><link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16"><link rel="apple-touch-icon-precomposed" sizes="152x152" href="/apple-touch-icon-152x152.png">
+<title>Look up at tonight’s sky through Urania’s Mirror</title>
+<style>
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;src:url(/assets/fonts/Newsreader-cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMwoT9ZHFjSShVCjzSY.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400 700;src:url(/assets/fonts/Newsreader-cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBAbNJYQ5ayZC.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400 700;src:url(/assets/fonts/Public+Sans-ijwRs572Xtc6ZYQws9YVwnNGfJ7QwOk1.woff2) format('woff2')}
+@font-face{font-family:'Old Standard TT';font-style:normal;font-weight:400;src:url(/assets/fonts/OldStandardTT-400.woff2) format('woff2')}
+@font-face{font-family:'Old Standard TT';font-style:italic;font-weight:400;src:url(/assets/fonts/OldStandardTT-400i.woff2) format('woff2')}
+:root{--mist:#EBE7EE;--walnut:#38211A;--red:#B01E2A;--ink:#f3ead8}
+*{box-sizing:border-box}
+html,body{margin:0;background:#120c0a}
+@media (prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+body{font:15px/1.5 'Public Sans',sans-serif;color:var(--ink)}
+#view{position:fixed;inset:0;touch-action:none;cursor:grab;outline:none}
+#view.dragging{cursor:grabbing}
+#view canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#view::after{content:'';position:absolute;inset:0;pointer-events:none;border:3px solid transparent}
+body.kbd #view:focus::after{border-color:var(--ink);box-shadow:inset 0 0 0 2px #120c0a}
+body.kbd #view:focus::before{content:'';position:absolute;z-index:1;left:50%;top:var(--cy,50%);width:30px;height:30px;margin:-15px 0 0 -15px;border:2px solid var(--ink);border-radius:50%;box-shadow:0 0 0 2px rgba(18,12,10,.75),inset 0 0 0 2px rgba(18,12,10,.75);pointer-events:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.kbd-line{display:none}
+body.kbd .kbd-line{display:block}
+.pt{position:absolute;font:600 13px 'Public Sans',sans-serif;letter-spacing:.08em;transform:translate(-50%,-50%);pointer-events:none;text-shadow:0 0 6px rgba(0,0,0,.8)}
+.panel{position:fixed;left:0;right:0;pointer-events:none;padding:16px 20px;display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
+.panel>*{pointer-events:auto}
+.bottom{bottom:0;flex-direction:column;align-items:center;background:linear-gradient(rgba(18,12,10,0),rgba(18,12,10,.9) 40%);padding-bottom:max(18px,env(safe-area-inset-bottom))}
+a{color:inherit;text-decoration-color:rgba(243,234,216,.5);text-underline-offset:3px}
+.intro{position:fixed;z-index:2;left:50%;top:30%;transform:translate(-50%,-50%) rotate(-1deg);width:min(420px,calc(100vw - 48px));pointer-events:none;
+  background:#efe6cf;color:#2a2420;padding:22px 26px 18px;text-align:center;box-shadow:0 18px 50px rgba(0,0,0,.5),inset 0 0 0 1px rgba(60,40,20,.25);transition:opacity .6s,transform .6s}
+.intro::before{content:'';position:absolute;inset:8px;border:1px solid rgba(120,90,60,.45)}
+.intro .ttl{font:400 26px/1.2 'Old Standard TT',serif;color:var(--walnut);margin:0 0 14px}
+.intro svg{display:block;margin:0 auto 10px;width:84px;height:84px;overflow:visible}
+.intro .tip{animation:swipe 4s ease-in-out infinite}
+@keyframes swipe{0%,6%,25%,31%,50%,56%,75%,81%,100%{transform:none}14%,18%{transform:translate(22px,0)}39%,43%{transform:translate(0,22px)}64%,68%{transform:translate(-22px,0)}89%,93%{transform:translate(0,-22px)}}
+.intro p{margin:0;font:15px/1.4 'Public Sans',sans-serif;color:#5a4a3e}
+.intro.gone{opacity:0;transform:translate(-50%,-56%) rotate(-1deg)}
+@media (prefers-reduced-motion:reduce){.intro .tip{animation:none}.intro{transition:opacity .3s}.intro.gone{transform:translate(-50%,-50%) rotate(-1deg)}}
+@media (max-width:600px){.intro .ttl{font-size:22px}}
+.readout{margin:0;text-align:center;min-height:1.5em}
+.readout .note{display:block;font-size:14px;opacity:.85}
+.card{margin:0;font:italic 17px 'Newsreader',serif;text-align:center;min-height:1.6em}
+.controls{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:6px}
+.controls button{font:14px 'Public Sans',sans-serif;color:var(--ink);background:rgba(18,12,10,.35);border:1px solid rgba(243,234,216,.7);padding:7px 14px;cursor:pointer}
+.controls button:hover{background:rgba(243,234,216,.12)}
+.controls button[aria-pressed=true]{background:var(--ink);color:#120c0a}
+.controls button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.hint{font-size:14px;opacity:.85;margin:2px 0 0;text-align:center}
+.readout,.hint,.bottom .card{text-shadow:0 0 2px #120c0a,0 0 8px #120c0a,0 0 14px rgba(18,12,10,.8)}
+.zoom{position:fixed;right:16px;top:calc((100svh - var(--panel,0px)) / 2);transform:translateY(-50%);z-index:2;display:flex;flex-direction:column;gap:6px}
+.zoom button{width:40px;height:40px;font:22px/1 'Public Sans',sans-serif;padding:0;color:var(--ink);background:rgba(18,12,10,.55);border:1px solid rgba(243,234,216,.7);cursor:pointer}
+.zoom button:hover{background:rgba(243,234,216,.12)}
+.zoom button:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.card .note{display:block;font:14px 'Public Sans',sans-serif;font-style:normal;opacity:.85}
+.lift{position:fixed;inset:0;z-index:5;background:rgba(10,7,6,.94);display:flex;align-items:center;justify-content:center;padding:20px}
+.lift[hidden]{display:none}
+.lift figure{position:relative;margin:0;display:flex;flex-direction:column;align-items:center;gap:12px;max-width:min(94vw,1100px);transform-origin:var(--ox,50%) var(--oy,50%);animation:lift .7s cubic-bezier(.2,.8,.2,1)}
+.lift img{display:block;max-width:100%;max-height:calc(100svh - 150px);background:#e9e3d2;box-shadow:0 24px 70px rgba(0,0,0,.65);transition:filter .6s}
+.cardwrap{position:relative;line-height:0}
+.lift canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;opacity:0;transition:opacity .6s}
+.lift .lamp+canvas{opacity:1}
+.lift img.lamp{filter:grayscale(1) contrast(1.6) brightness(.17) sepia(.9) saturate(1.6)}
+.lift.loading img{min-width:min(80vw,700px);min-height:50svh}
+.lift.loading figure::before{content:'Fetching the card…';position:absolute;top:45%;font-size:14px;opacity:.8}
+.lift figcaption{text-align:center;font-size:14px;max-width:760px}
+.lift .lb{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.lift button{font:14px 'Public Sans',sans-serif;color:var(--ink);background:rgba(18,12,10,.35);border:1px solid rgba(243,234,216,.7);padding:7px 14px;cursor:pointer}
+.lift button[aria-pressed=true]{background:var(--ink);color:#120c0a}
+.lift button:focus-visible,.lift a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+@keyframes lift{from{transform:scale(.25) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
+.hint a{white-space:nowrap}
+/* the page scrolls: the sky stays fixed and this sheet slides up over it */
+.spacer{height:100svh}
+.about{position:relative;z-index:4;background:var(--mist);color:#2a2420;font:17px/1.6 'Newsreader',Georgia,serif;padding:56px 24px 72px;box-shadow:0 -20px 60px rgba(0,0,0,.6)}
+.about .col{max-width:640px;margin:0 auto}
+.about h2{font:600 14px 'Public Sans',sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--walnut);margin:40px 0 10px}
+.about h1{font:400 36px/1.2 'Old Standard TT',serif;color:var(--walnut);margin:0 0 8px}
+.about h1+h2{margin-top:24px}
+.about p{margin:0 0 14px}
+.about ul{margin:0;padding:0;list-style:none;font:14px/1.5 'Public Sans',sans-serif;color:#4a3f37}
+.about li{margin:0 0 10px}
+.about a{text-decoration-color:rgba(176,30,42,.7)}
+.about a:hover{text-decoration-thickness:2px;text-decoration-color:var(--red)}
+.about a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.about .plates{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin:28px -80px 32px}
+.about figure{margin:0}
+.about figure a{display:block;line-height:0}
+.about figure img{width:100%;aspect-ratio:500/351;object-fit:cover;background:#ddd3bb;box-shadow:0 6px 18px rgba(40,25,15,.25)}
+.about figcaption{font:14px/1.4 'Public Sans',sans-serif;color:#4a3f37;margin-top:8px}
+@media (max-width:900px){.about .plates{margin-left:0;margin-right:0}}
+@media (max-width:600px){.about .plates{grid-template-columns:1fr}}
+.about .find{position:relative;margin:4px 0 8px}
+.about .find input{width:100%;font:17px 'Newsreader',Georgia,serif;color:#2a2420;background:#fbf8f2;border:1px solid #8a7a6c;padding:10px 12px}
+.about .find input:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.about .find ul{position:absolute;left:0;right:0;top:100%;z-index:2;margin:2px 0 0;padding:4px 0;list-style:none;background:#fbf8f2;border:1px solid #8a7a6c;box-shadow:0 8px 24px rgba(40,25,15,.2)}
+.about .find ul[hidden]{display:none}
+.about .find li{margin:0;padding:7px 12px;cursor:pointer;display:flex;justify-content:space-between;gap:12px;font:16px/1.3 'Newsreader',Georgia,serif}
+.about .find li small{font:14px 'Public Sans',sans-serif;color:#6e6257;white-space:nowrap}
+.about .find li[aria-selected=true]{background:#efe6cf;outline:1px solid #8a7a6c}
+.about .up{font:14px 'Public Sans',sans-serif;margin-top:32px}
+@media (max-width:600px){.about h1{font-size:28px}.controls button{min-height:40px;padding:8px 12px}.bottom{background:linear-gradient(rgba(18,12,10,0),rgba(18,12,10,.92) 24%)}}
+@media (pointer:coarse){.controls button{min-height:40px}}
+@media (prefers-reduced-motion:reduce){.lift figure{animation:none}.lift img,.lift canvas{transition:none}}
+/* the card that comes up on the first click: what an 1830s schoolbook said about the constellation */
+.ncard{position:fixed;z-index:3;left:24px;top:calc((100svh - var(--bot,150px)) / 2);width:min(390px,34vw);display:flex;flex-direction:column;max-height:calc(100svh - var(--bot,150px) - 24px);transform:translateY(-50%) rotate(-1deg);
+  background:#efe6cf;color:#2a2420;padding:16px 10px 12px;box-shadow:0 18px 50px rgba(0,0,0,.55),inset 0 0 0 1px rgba(60,40,20,.25);animation:deal .5s cubic-bezier(.2,.8,.2,1)}
+.ncard[hidden]{display:none}
+.ncard .nin{overflow:auto;padding:8px 16px 6px;min-height:0}
+.ncard::before{content:'';position:absolute;inset:8px;border:1px solid rgba(120,90,60,.45);pointer-events:none}
+.ncard h2{font:400 27px/1.1 'Old Standard TT',serif;margin:0 32px 0 0;color:#7a1a20}
+.ncard .nm{font:italic 16px/1.3 'Newsreader',serif;margin:2px 0 10px;color:#5a4a3e}
+.ncard blockquote{margin:0;font:15px/1.42 'Newsreader',serif;hyphens:auto}
+.ncard .below{font:14px/1.4 'Public Sans',sans-serif;color:#7a1a20;margin:-4px 0 10px}
+.ncard .cite{font:13px/1.4 'Public Sans',sans-serif;color:#6e6257;margin:8px 0 0}
+.ncard .cite a{color:inherit;text-decoration-color:rgba(60,40,20,.4)}
+.ncard .none{font:italic 15px/1.4 'Newsreader',serif;color:#6e6257;margin:0}
+.ncard .hall{display:flex;gap:12px;align-items:center;width:100%;margin-top:12px;padding:8px;background:none;border:1px solid rgba(60,40,20,.35);cursor:pointer;text-align:left;font:14px/1.35 'Public Sans',sans-serif;color:#2a2420}
+.ncard .hall:hover{background:rgba(60,40,20,.07)}
+.ncard .hall img{width:92px;height:64px;object-fit:cover;flex:none;background:#ddd3bb}
+.ncard .hall[hidden]{display:none}
+.ncard .nx{position:absolute;right:12px;top:10px;width:30px;height:30px;border:0;background:none;font:22px/1 'Public Sans',sans-serif;color:#6e6257;cursor:pointer}
+.ncard button:focus-visible,.ncard a:focus-visible,body.kbd .ncard h2:focus{outline:2px solid var(--red);outline-offset:2px}
+.ncard h2:focus{outline:none}
+@media (min-width:761px){body:has(#ncard:not([hidden])) .bottom .card{max-width:calc(100vw - 2*min(430px,36vw));margin-inline:auto}}
+@media (max-width:760px){body:has(#ncard:not([hidden])) .zoom{visibility:hidden}
+  .ncard .nin{display:flex;flex-direction:column;padding-bottom:28px;-webkit-mask-image:linear-gradient(#000 calc(100% - 26px),transparent);mask-image:linear-gradient(#000 calc(100% - 26px),transparent)}
+  .ncard h2,.ncard .nm,.ncard .below{order:-2}.ncard .hall{order:-1;margin:0 0 12px}}
+@keyframes deal{from{transform:translate(-30px,-45%) rotate(-6deg);opacity:0}}
+@media (max-width:760px){.ncard{left:0;right:0;top:auto;bottom:var(--bot,0px);width:auto;max-height:min(50svh,calc(100svh - var(--bot,0px) - 12px));transform:none;padding:14px 6px 10px;box-shadow:0 -12px 40px rgba(0,0,0,.6)}.ncard h2{font-size:24px}@keyframes deal{from{transform:translateY(40px);opacity:0}}}
+@media (prefers-reduced-motion:reduce){.ncard{animation:none}}
+</style>
+</head>
+<body>
+<div id="view" tabindex="0" role="application" aria-roledescription="interactive sky" aria-label="The sky over London now, drawn with the figures from Urania’s Mirror, seen as if looking up" aria-describedby="kbdHelp">
+  <canvas id="gl"></canvas><canvas id="stars"></canvas><div id="pts"></div>
+</div>
+
+<div class="intro" id="intro">
+  <p class="ttl">Look up at tonight’s sky through <i>Urania’s Mirror</i></p>
+  <svg viewBox="-40 -40 80 80" aria-hidden="true"><path d="M-34 0H34M0-34V34M-27-6-34 0-27 6M27-6 34 0 27 6M-6-27 0-34 6-27M-6 27 0 34 6 27" fill="none" stroke="#8a6a50" stroke-width="1.5"/><circle class="tip" r="9" fill="#b01e2a" fill-opacity=".85" stroke="#efe6cf" stroke-width="2"/></svg>
+  <p>Drag the sky to look around.</p>
+</div>
+
+<section class="panel bottom" aria-label="Sky controls">
+  <p class="card" id="card"></p>
+  <p class="readout" id="readout"></p>
+  <p class="sr" id="status" role="status" aria-live="polite"></p>
+  <div class="zoom" role="group" aria-label="Zoom"><button type="button" id="zoomIn" aria-label="Zoom in">+</button><button type="button" id="zoomOut" aria-label="Zoom out">−</button></div>
+  <div class="controls">
+    <button type="button" id="lampBtn" aria-pressed="false">Light up the stars</button>
+    <button type="button" id="upBtn" aria-pressed="false">Lie on your back</button>
+    <button type="button" id="nightBtn" class="motion" aria-pressed="false">Watch tonight</button>
+    <button type="button" id="yearBtn" class="motion" aria-pressed="false">Through the year</button>
+    <button type="button" id="nowBtn">Now</button>
+  </div>
+  <p class="hint">Pinch or use + and − to zoom. Click a constellation to find it and read about it, and click it again to lift out its card. <a href="#about">About the cards and sources</a></p>
+  <p class="hint kbd-line" id="kbdHelp">With the keyboard: the arrow keys turn the sky, Enter picks the constellation in the ring and again lifts out its card, and Esc lets go.</p>
+  <noscript><p class="readout">The sky needs JavaScript.</p></noscript>
+</section>
+
+<aside class="ncard" id="ncard" hidden aria-labelledby="ncName">
+  <button type="button" class="nx" id="ncClose" aria-label="Close and let go of the constellation">×</button>
+  <div class="nin" id="ncIn" tabindex="0"><h2 id="ncName" tabindex="-1"></h2><p class="nm" id="ncMean"></p>
+  <div id="ncBody"></div>
+  <button type="button" class="hall" id="ncHall"><img id="ncImg" alt=""><span id="ncHallT"></span></button></div>
+</aside>
+
+<div class="lift" id="lift" hidden role="dialog" aria-modal="true" aria-labelledby="liftT">
+  <figure><div class="cardwrap"><img id="liftImg" alt=""><canvas id="liftStars" aria-hidden="true"></canvas></div>
+    <figcaption><span id="liftT"></span>
+      <span class="lb"><button type="button" id="liftLamp" aria-pressed="false">Light up the stars</button><button type="button" id="liftClose">Back to the sky</button></span>
+    </figcaption>
+  </figure>
+</div>
+
+<div class="spacer" id="sky" aria-hidden="true"></div>
+<main class="about" id="about">
+  <div class="col">
+    <h1>Look up at tonight’s sky through <i>Urania’s Mirror</i></h1>
+    <p>This page shows the sky over London as it is right now, drawn with the figures from a set of star cards printed in 1825.</p>
+    <h2>The cards</h2>
+    <p><i>Urania’s Mirror</i> is a set of 32 constellation cards published in London in 1825. Each card is a hand-coloured etching by Sidney Hall on layered board, and its stars are pierced through, so that held up to a lamp they shine through the figures. The set’s publisher, Samuel Leigh, advertised the set as “designed by a lady”.</p>
+    <div class="plates">
+      <figure><a href="https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Ursa_Major.jpg"><img src="cards/pl09-s.jpg" srcset="cards/pl09-s.jpg 300w, cards/pl09.jpg 1600w" sizes="(max-width:600px) 92vw, 300px" alt="Hall’s card of Ursa Major: a golden bear among labelled stars. Opens on Wikimedia Commons." loading="lazy"></a><figcaption>Plate 9: Ursa Major, the Great Bear.</figcaption></figure>
+      <figure><a href="https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Taurus.jpg"><img src="cards/pl17-s.jpg" srcset="cards/pl17-s.jpg 300w, cards/pl17.jpg 1600w" sizes="(max-width:600px) 92vw, 300px" alt="Hall’s card of Taurus: the front half of a grey bull, head lowered. Opens on Wikimedia Commons." loading="lazy"></a><figcaption>Plate 17: Taurus, the bull.</figcaption></figure>
+      <figure><a href="https://commons.wikimedia.org/wiki/File:Sidney_Hall_-_Urania%27s_Mirror_-_Monoceros,_Canis_Minor,_and_Atelier_Typographique.jpg"><img src="cards/pl31-s.jpg" srcset="cards/pl31-s.jpg 300w, cards/pl31.jpg 1600w" sizes="(max-width:600px) 92vw, 300px" alt="Hall’s card of Monoceros: a leaping unicorn, a small dog above it and a printing press below. Opens on Wikimedia Commons." loading="lazy"></a><figcaption>Plate 31: Monoceros and Canis Minor.</figcaption></figure>
+    </div>
+    <p>The cards came with a book, Jehoshaphat Aspin’s <i>A Familiar Treatise on Astronomy</i>, which explained the constellations and their stories. No digital copy of it could be found, so the words on this page come from two other books of the same period.</p>
+    <h2>How this page uses them</h2>
+    <p>Each card was fitted to the real sky by matching its pierced stars against a modern star catalogue. The cards were then cut along the modern constellation boundaries, and the pieces were laid together into one map of the whole sky. Hall’s Argo, a single ship, now spans three constellations, Carina, Puppis and Vela, and is painted across all three. Figures that are no longer constellations, such as the printing press on Plate 31, fall outside the boundaries and are mostly cut away. The page shows that map overhead in London, turning with the time. Of the 484 stars matched, nine in ten land within half a degree of the real ones and none is more than about a degree off. The few stars placed by hand to start each fit, counted separately, miss by up to two degrees. So a figure can sit slightly off its stars. A few gaps between cards are left as blank paper.</p>
+    <p>The glowing stars are the catalogue’s, each lit and sized by its brightness. The lines that join them when you point at a constellation are modern stick figures, not Hall’s. “Light up the stars” darkens the cards so the stars shine through, as the real cards did when held up to a lamp.</p>
+    <p>Click a constellation and a note comes up with what an astronomy book of the time said about it; click it again to lift out Hall’s card. The quotations come from two books: Elijah H. Burritt’s <i>The Geography of the Heavens</i> (5th edition, 1838) and G. Rubie’s <i>The British Celestial Atlas</i> (London, 1830). They are given as printed, misprints included, and were checked against page images of the scans. Neither book covers most of the far southern constellations, so those have no quotation. The short line under each name, saying what the figure is, was written for this page.</p>
+    <h2>Find a constellation</h2>
+    <p>Type a name, or what the figure shows, such as “swan”, and the sky turns to it, with its note open. Constellations too far south ever to rise over London are left out.</p>
+    <div class="find">
+      <label class="sr" for="findIn">Find a constellation</label>
+      <input id="findIn" type="text" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="findList" autocomplete="off" spellcheck="false" placeholder="Try Orion or Cassiopeia">
+      <ul id="findList" role="listbox" hidden></ul>
+    </div>
+    <h2>Credits</h2>
+    <ul>
+      <li>The cards: Sidney Hall, <i>Urania’s Mirror</i> (London, 1825), restored by Adam Cuerden from prints in the Library of Congress, on <a href="https://commons.wikimedia.org/wiki/Category:Urania%27s_Mirror">Wikimedia Commons</a>. Public domain.</li>
+      <li>The words: Elijah H. Burritt, <a href="https://archive.org/details/geographyheaven02dickgoog"><i>The Geography of the Heavens</i></a>, 5th edition, 1838, and G. Rubie, <a href="https://archive.org/details/britishcelestia00rubigoog"><i>The British Celestial Atlas</i></a>, London, 1830, both on the Internet Archive. Public domain.</li>
+      <li>The stars: the Yale Bright Star Catalogue, its 3,124 stars brighter than magnitude 5.6.</li>
+      <li>Constellation boundaries and stick figures: Olaf Frohn’s <a href="https://github.com/ofrohn/d3-celestial">d3-celestial</a>, © 2015, BSD licence.</li>
+      <li>Made by <a href="https://robinkwong.com/">Robin Kwong</a> with help from Claude. Corrections and questions are welcome through the <a href="https://robinkwong.com/#contact">contact page</a>.</li>
+      <li>Reuse: the cards and the quotations are public domain; the boundaries and stick figures are under d3-celestial’s BSD licence. This page’s own words and the assembled sky map may be reused under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>, crediting Robin Kwong, and its code under the <a href="https://opensource.org/license/mit">MIT licence</a>.</li>
+    </ul>
+    <p class="up"><a href="#sky">Back to the sky</a></p>
+  </div>
+</main>
+
+<script src="sky.js"></script>
+<script src="cons.js"></script>
+<script src="cardstars.js"></script>
+<script src="lines.js"></script>
+<script src="notes.js"></script>
+<script src="burritt.js"></script>
+<script src="look.js"></script>
+</body>
+</html>
