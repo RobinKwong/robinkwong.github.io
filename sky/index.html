@@ -78,6 +78,19 @@ a{color:inherit;text-decoration-color:rgba(243,234,216,.5);text-underline-offset
 .lift button:focus-visible,.lift a:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 @keyframes lift{from{transform:scale(.25) rotate(-6deg);opacity:0}to{transform:none;opacity:1}}
 .hint a{white-space:nowrap}
+.more{font:14px 'Public Sans',sans-serif;margin-top:6px;padding:4px 10px;text-decoration:none;border-bottom:1px solid rgba(243,234,216,.5);opacity:.9}
+.more:hover{opacity:1;border-bottom-color:var(--ink)}
+.more:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
+.more span{display:inline-block;transform:translateY(-3px)}
+.peek{display:none}
+/* phones: the About sheet's top edge shows under the buttons, with a grip, so a swipe up there reads as pulling up a page */
+@media (max-width:760px){:root{--peek:calc(34px + env(safe-area-inset-bottom))}
+  div.spacer{height:calc(100svh - var(--peek))}
+  .bottom{bottom:var(--peek);padding-bottom:10px}
+  .more{display:none}
+  main.about{padding-top:64px}
+  .peek{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;position:absolute;left:0;right:0;top:0;height:34px;font:600 13px 'Public Sans',sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--walnut);text-decoration:none}
+  .peek .grip{width:36px;height:4px;border-radius:2px;background:rgba(56,33,26,.35)}}
 /* the page scrolls: the sky stays fixed and this sheet slides up over it */
 .spacer{height:100svh}
 .about{position:relative;z-index:4;background:var(--mist);color:#2a2420;font:17px/1.6 'Newsreader',Georgia,serif;padding:56px 24px 72px;box-shadow:0 -20px 60px rgba(0,0,0,.6)}
@@ -162,7 +175,8 @@ a{color:inherit;text-decoration-color:rgba(243,234,216,.5);text-underline-offset
     <button type="button" id="yearBtn" class="motion" aria-pressed="false">Through the year</button>
     <button type="button" id="nowBtn">Now</button>
   </div>
-  <p class="hint">Pinch or use + and − to zoom. Click a constellation to find it and read about it, and click it again to lift out its card. <a href="#about">About the cards and sources</a></p>
+  <p class="hint">Pinch or use + and − to zoom. Click a constellation to find it and read about it, and click it again to lift out its card.</p>
+  <a class="more" href="#about">About the map <span aria-hidden="true">⌄</span></a>
   <p class="hint kbd-line" id="kbdHelp">With the keyboard: the arrow keys turn the sky, Enter picks the constellation in the ring and again lifts out its card, and Esc lets go.</p>
   <noscript><p class="readout">The sky needs JavaScript.</p></noscript>
 </section>
@@ -184,6 +198,7 @@ a{color:inherit;text-decoration-color:rgba(243,234,216,.5);text-underline-offset
 
 <div class="spacer" id="sky" aria-hidden="true"></div>
 <main class="about" id="about">
+  <a class="peek" href="#about"><span class="grip" aria-hidden="true"></span>About the map</a>
   <div class="col">
     <h1>Look up at tonight’s sky through <i>Urania’s Mirror</i></h1>
     <p>This page shows the sky over London as it is right now, drawn with the figures from a set of star cards printed in 1825.</p>

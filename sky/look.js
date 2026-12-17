@@ -295,7 +295,7 @@
 
   // ---- looking around: drag, pinch, wheel, keys ----
   const clampCam = () => { cam.pitch = Math.max(P_MIN, Math.min(P_MAX, cam.pitch)); cam.fov = Math.max(FOV_MIN, Math.min(FOV_MAX, cam.fov)); };
-  const ptrs = new Map(); let pinch = null, dragMoved = 0;
+  const ptrs = new Map(); let pinch = null, dragMoved = 0, multi = false;
   // the opening card (page name and a drag cue) goes once the sky is first moved
   const intro = document.getElementById('intro');
   document.addEventListener('keydown', e => { if (!e.ctrlKey && !e.metaKey && e.key !== 'Escape') document.body.classList.add('kbd'); });   // Esc alone is a mouse user letting go, not keyboard use
@@ -303,7 +303,9 @@
   const dismissIntro = () => { if (intro && !intro.classList.contains('gone')) { intro.classList.add('gone'); intro.setAttribute('aria-hidden', 'true'); setTimeout(() => intro.hidden = true, 700); } };
   document.querySelector('.controls').addEventListener('click', e => { if (e.target.closest('button')) dismissIntro(); });
   view.addEventListener('pointerdown', e => {
-    move = null; ptrs.set(e.pointerId, [e.clientX, e.clientY]); view.setPointerCapture(e.pointerId); view.classList.add('dragging'); dragMoved = 0;
+    move = null; if (!ptrs.size) { dragMoved = 0; multi = false; }   // a new gesture starts only when no finger is already down
+    ptrs.set(e.pointerId, [e.clientX, e.clientY]); view.setPointerCapture(e.pointerId); view.classList.add('dragging');
+    if (ptrs.size > 1) multi = true;   // a gesture that ever had two fingers is a pinch, never a tap
     if (ptrs.size === 2) { const [a, b] = [...ptrs.values()]; pinch = { d: Math.hypot(a[0] - b[0], a[1] - b[1]), fov: cam.fov }; }
   });
   view.addEventListener('pointermove', e => {
@@ -320,7 +322,7 @@
   });
   const end = e => {
     ptrs.delete(e.pointerId); if (ptrs.size < 2) pinch = null;
-    if (!ptrs.size) { view.classList.remove('dragging'); if (dragMoved < 4 && e.type === 'pointerup') { dismissIntro(); click(e.clientX, e.clientY); } }
+    if (!ptrs.size) { view.classList.remove('dragging'); if (dragMoved < 4 && !multi && e.type === 'pointerup') { dismissIntro(); click(e.clientX, e.clientY); } }
   };
   view.addEventListener('pointerup', end); view.addEventListener('pointercancel', end);
   // plain scrolling is left alone; only a trackpad pinch (which browsers send as a wheel event with ctrlKey) zooms
