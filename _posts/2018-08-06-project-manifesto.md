@@ -21,7 +21,7 @@ While I would still stand by most of these proclamations, I now think a more inc
 What can I say? [WTTMSASTMSUTFW](https://twitter.com/tom_peters/status/541990064012939264)
 
 <hr>
-### Who we are
+## Who we are
 
 We manage special projects.  
 
@@ -39,7 +39,7 @@ Working with our team must be seen as an opportunity - to do something different
 
 We do not work with unpleasant people.
 
-### We are the business of generating envy 
+## We are the business of generating envy 
 
 How do we do this?
 
@@ -55,7 +55,7 @@ How do we do this?
 
 We want reporters to be desperate to work with us. This is important because we (as project managers) MUST run the show.  So until they are familiar with how we work (i.e. until they’ve done at least one project with us) We MUST be able to dictate the terms on which they engage with us.
 
-### Projects
+## Projects
 
 Each project must have a concrete start date and an end date.  The pitch process, including research, background reading, and refining the pitch, can be outside of these dates.  But during these dates, you are working on just that one project.
 
@@ -95,7 +95,7 @@ You will need to write two reviews afterwards: one for external consumption and 
 
 When the project is over, you will need to start evangelising and teaching.  You DID learn something from doing the project, right? 
 
-### Dealing with people
+## Dealing with people
 
 If you are going to criticise or suggest how something could be done better, you MUST first point out one thing you particularly liked about it
 

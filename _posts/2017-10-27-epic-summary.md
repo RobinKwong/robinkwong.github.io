@@ -12,7 +12,7 @@ I attended the 2017 [Ethnographic Pratice in Industry Conference](https://2017.e
 
 [ed. I'm back at EPIC for 2018! [Day 1 notes here](/epic2018-day-one/)]
 
-![EPIC 2017 Perspectives Montreal title slide on stage as speakers open the conference](/images/epic.JPG)
+![EPIC 2017 Perspectives Montreal title slide on stage as speakers open the conference](/images/epic.JPG){: width="1600" height="1200"}
 
 - [Notes for day one](/epic-day-one/)
 
@@ -30,7 +30,7 @@ The second is my long-standing interest in exploring the boundaries of journalis
 
 I took notes of all the sessions I attended ([day 1](/epic-day-one/), [day 2](/epic-day-two/), [day 3](/epic-day-three/), [day 4](/epic-day-four/)), but they were written in the moment and therfore largely an exercise in stenography. So, in the interest of synthesis and reduction (a lesson I learnt in Sam Ladner's Ethnographic Research Design tutorial), here are my main takeaways from the conference. Any misinterpretation or misunderstanding is my own.
 
-### A different way to make sense of data
+## A different way to make sense of data
 
 Quantitative data journalism takes a very directed approach towards interrogating data sets. In fact, the whole idea of 'interrogating data sets' and 'treating the data as a source' presupposes certain things: You already have a way to come up with what questions to ask, there's a way to abstract the data or manipulate it into a 'useable' form.
 
@@ -42,13 +42,13 @@ One example of this difference is in the construction of new data sets. Both dat
 
 The observational researcher, however, uses the process of creating the data set to focus her mind, spark curiosity, and to generate questions and hypotheses about the bigger whole. Representativeness and accuracy matters a lot less than salience and what she chooses to focus on. The process matters more than the outcome.
 
-### Note taking
+## Note taking
 
 How do you bring rigor to unstructured data? Ethnographers have a set of methods for note-taking, and the organisation and structuring of notes into files. Not everything is recorded; a firehose of data is overwhelming. Instead, they take notes with an eye towards: capturing information about the context in which the observation takes place, and metadata about the observations that will allow them to be turned into data sets later on (i.e. location, date, time and time span, and what’s being observed).
 
 It's a [dance between structure and openness](https://medium.com/@sladner/design-researchers-must-think-fast-and-slow-feefde8d0ced), and (compared to data scientists, at least) a much greater willingness to abandon or remake data structures so that the ethnographer can examine the data from different perspectives and in different contexts. This requires them to capture and work in much 'bigger' data at the outset. A really good illustration of the importance of embracing openness is [Dana Sherwood's talk on day two](/epic-day-two/). Also, Fiona Moore's research identifying that long-term vs short-term joiners are more relevant demographic categories than gender or ethnic ones at the BMW Mini plant in Oxford.
 
-### Communication and articulation
+## Communication and articulation
 
 Part of the value of ethnography lies in articulation and explanation. Barry Dornfield (_“Delivering the Secret Sauce”: Culture and Identity in a Corporate Merger_) noted, for example, that it's critical to understand what, in the client’s world, counts as culture and how to make it concrete to work on.
 
@@ -62,13 +62,13 @@ Emma Saunders, MaiLynn Stormon-Trinh & Stephani Buckland's talk on the different
 
 But it is easier to communicate a scientific and teleological understanding than an ethnographic and experiential one: you can take people step by step through your data analysis in a way that you cannot when the knowledge is embodied. Ethnographers have found (and are continuing to evolve) methods around this problem: ethnographic film, interactive maps (Ageing Gracefully in Singapore: An Interactive Journey by Gabriella Piccolo & Michele Visciola • Experientia), workshops, providing 'actionable objects' and 'precise measures' etc.
 
-### Digital Challenge
+## Digital Challenge
 
 Ethnography is very much rooted in practices that took place in physical space. There are a lot that still happens in physical space (see talks on Red Rooster, ridesharing, etc) but the fact that increasingly what people are doing within a digital space is more salient than what they are doing within a physical space at any given time is presenting a challenge.
 
 Some of this has to do with grappling with tools and techniques of digital observation (Christopher Golias on remote usability testing). But the bigger question is how to achieve, within a digital context, the sort of embodied, experiential understanding that ethnography is so good at in physical spaces. (Julia Hines's talk on Multi-Dimensional Ethnography) What does it mean to do observational research when the researcher cannot engage all of his/her senses?
 
-### Having an impact
+## Having an impact
 
 How to advocate and create change within a shifting corporate context was a running theme in the conference (The Ethnography/agile session that I missed, for example). What was interesting to me is the framing/language used was interventions and recommendations, which seems to presuppose the ethnographer as coming in from the outside and of not being in charge. Much of the questions and discussion appeared to revolve around how researchers can be leaders and impact strategy.
 
@@ -95,7 +95,7 @@ To me, this echoes similar discussions among designers about 'design leadership'
 
 > "Oh my god that babooon just stole someone’s birthday cake!"
 
-![Speaker on stage beside a slide showing a baboon raiding a cooler bag of food](/images/baboon.JPG)
+![Speaker on stage beside a slide showing a baboon raiding a cooler bag of food](/images/baboon.JPG){: width="1600" height="1200"}
 
 <div class="quote-attrib"><i>Dana Sherwood</i></div>
 

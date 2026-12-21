@@ -21,14 +21,14 @@ On June 29, after just four days of development and rehearsal, five sets of arti
 
 The artists were paired up with Financial Times reporters and each of their 10-minute pieces explored how theatre, performance and journalism can come together to spark curiosity and create meaningful experiences.
 
-### Actions from the afterlife
+## Actions from the afterlife
 _Rhiannon Armstrong / Emma Jacobs_
 
 Rhiannon chose to work Emma Jacobs' story on 'grief tech', or [How technology is changing the way we grieve](https://www.ft.com/content/95dc5584-1c12-11e8-aaca-4574d7dabfb6). In her piece, Emma wrote about technology such as AI chatbots and digital monuments that sought to help people communicate their loss and process their grief.
 
 “With so much anguish about technology ruining people’s ability to forge human connections, grief tech feels, perversely, rather cathartic to me," Emma wrote in her story. "Strip out the exuberance of tech inventors and what you find is nothing new — just the latest machine through which to process grief.”
 
-![Audience gathered around a tablecloth-covered table with a projected seascape, in Rhiannon Armstrong's piece](/images/rhiannon.jpg)
+![Audience gathered around a tablecloth-covered table with a projected seascape, in Rhiannon Armstrong's piece](/images/rhiannon.jpg){: width="1600" height="898"}
 <p class="caption"><i>Actions from the afterlife</i>, Rhiannon Armstrong</p>
 
 Rhiannon created an interactive piece that asked participants sat around a table to perform actions on behalf of others in the audience. It represented the commemorative rituals we do for those who have died, and argues that it is those actions that make up their afterlife. This provided a jumping off point to explore how we do things for and on behalf of others as part of our online life, of private grief vs public ritual, and, crucially, who profits from digital acts of remembrance.
@@ -39,7 +39,7 @@ _[Rhiannon Armstrong](http://www.rhiannonarmstrong.com/) makes work under the li
 
 *[Emma Jacobs](https://www.ft.com/emma-jacobs) writes features and interviews across the Financial Times, including for Weekend and UK news. She has a particular focus on Business Life, exploring business culture and entrepreneurship. Her new column Working Lives takes a look at thriving and dying jobs amid the economic downturn.*
  
-### Work Tribes
+## Work Tribes
 _Paula Varjack / Emma Jacobs and Andrew Hill_
 
 [Work Tribes](https://www.ft.com/work-tribes) is a new series in the Financial Times about the people who populate our modern workplaces, from Millennial managers and Mompreneurs to the professional conference-goer and the long-distance commuter. It's a fictional column, but the characters and workplace dynamics it describes are informed by Emma and Andrew's observations and experience in their career covering business life and management.
@@ -52,7 +52,7 @@ _[Paula Varjack](http://www.paulavarjack.com/) is a writer, filmmaker and perfor
 
 _[Andrew Hill](https://www.ft.com/andrew-hill) is an associate editor and the management editor of the FT. He is a former City editor, financial editor and comment and analysis editor. ‘Leadership in the Headlines’, a collection of his columns was published in 2016. He joined the FT in 1988 and has also worked as New York bureau chief, foreign news editor and correspondent in Brussels and Milan._
 
-### Blockchain as memory
+## Blockchain as memory
 _Harun Morrison / Chloe Cornish_
 
 Reporters have to learn about their beats before they can explain and analyse the news to readers. To do so, they construct mental models of their areas of coverage. These mental models are usually hidden from readers but are hugely important because they inform and underpin the reporter's articles. When Chloe first started covering blockchain and cryptocurrencies, the metaphor of Blockchain as Memory stuck in her mind as a way of understanding this complex subject. Thinking about the ways in which the two are similar, and where they differed, helped Chloe make sense of blockchain technology.
@@ -64,7 +64,7 @@ Harun tackled this piece by considering several other questions.
 - If economies and societies are a series of contracts and bets, how is that some forms of betting carry differnt moral judgements than others? 
 - Those who are in positions to actively influence societal outcome tend to have the luxury to think and plan for the long term. How do we recreate that type of systemic and long-term thinking for people who don't have the luxury?
 
-![Harun Morrison addressing a seated audience beside a grid of question cards on the wall](/images/harun.jpg)
+![Harun Morrison addressing a seated audience beside a grid of question cards on the wall](/images/harun.jpg){: width="1600" height="895"}
 <p class="caption">Harun Morrision</p>
 
 These questions led to the concept that Harun presented: Pose a series of questions about the state of the world that won't be proven true until twenty, or fifty years later. Each question becomes a wager that the audience can bet on using real money, and all the bets in this prediction market is transacted and tracked using cryptocurrency and blockchain technology. That cryptocurrency becomes both a financial instrument and the artwork itself. 
@@ -75,7 +75,7 @@ _[Harun Morrision](http://www.theyarehere.net/) is one half of They Are Here, is
 
 _[Chloe Cornish](https://www.ft.com/chloe-cornish) is a Financial Times graduate trainee reporter, currently covering European capital markets from London. She previously covered a variety of technologies, including cryptocurrencies, for the FT in San Francisco._ 
 
-### Ten
+## Ten
 _Tassos Stevens / Leslie Hook_
 
 The global effort to combat climate change requires countries and individuals to make different trade-offs in order to meet their commitments. This has follow-on effects on energy and economic policy, creating a complex, interlocking set of constraints and consequences This context is difficult to convey to readers but crucial for understanding any individual piece of news about climate policy.
@@ -86,7 +86,7 @@ This tension became a focus of the conversations between Tassos and Leslie.
 
 "We talked about the difficulty of understanding the complex chains of cause and effect in the human impact on climate, and how that gives wriggle room for doubt when people want to doubt," Tassos said. "As a species, we are wired to perceive our impact on systems when there is immediate feedback for our actions, where individual actions can be tallied. We are wired for stories."
 
-![Audience standing and seated during Tassos Stevens's participatory game Ten](/images/tassos.jpg)
+![Audience standing and seated during Tassos Stevens's participatory game Ten](/images/tassos.jpg){: width="1600" height="897"}
 <p class="caption"><i>Ten</i>, Tassos Stevens</p> 
 
 _Ten_ was the resulting work. The audience, as a group, won if exactly ten people stood up at the end of the game, but the rules created incentives for individuals to act against the group's interest. At the end of the contest, Tassos brought the game back to the central theme by asking the audience to discuss, and collectively answer, a climate change-related question.
@@ -99,7 +99,7 @@ _[Tassos Stevens](https://coneyhq.org/tassos-stevens/) is artistic director of C
 
 _[Leslie Hook](https://www.ft.com/leslie-hook) reports from ​London on carbon, the environment and the renewable energy transition worldwide. ​Her previous roles at the FT include San​ ​Francisco correspondent, Lex writer and Beijing correspondent. Prior to that she was at the Wall Street Journal._
 
-### Uber interview transcripts
+## Uber interview transcripts
 
 _Andre Piza and Conrad Murray / Leslie Hook_
 
@@ -111,8 +111,8 @@ In this project, Andre and Conrad wanted to adapt and transform that raw materia
 
 This contrast was interesting because Uber ostensibly has a business-to-business relationship with its drivers, who are expected to operate as independent contractor and manage themselves as small, independent businesses.
 
-![Conrad Murray performing into a microphone, projected on screen as he plays an Uber driver](/images/conrad1.jpg)
-![Conrad Murray performing to the audience, holding a magazine, in the Uber transcripts piece](/images/conrad2.jpg)
+![Conrad Murray performing into a microphone, projected on screen as he plays an Uber driver](/images/conrad1.jpg){: width="996" height="680"}
+![Conrad Murray performing to the audience, holding a magazine, in the Uber transcripts piece](/images/conrad2.jpg){: width="1016" height="700"}
 <p class="caption">Conrad Murray</p>
 
 Andre and Conrad used rap, beatboxing and spoken-word poetry to focus the performance's emphasis on the language. The performance had two halves: the first where Conrad played an Uber driver, and the second where he played an Uber executive. 

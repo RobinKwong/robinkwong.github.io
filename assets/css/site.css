@@ -53,3 +53,7 @@ footer.colophon{max-width:calc(var(--label) + var(--gap) + var(--col));margin:40
 footer.plates{font:400 14px/1.45 'Newsreader',serif;margin-top:72px;padding-top:14px}
 footer.plates i{font-style:italic}
 @media (min-width:761px){footer.plates{padding-left:calc(24px + var(--label) + var(--gap))}}
+
+/* Even out ragged last lines (craft rulebook E10, design QA 21 December 2026). */
+h1,h2,h3{text-wrap:balance}
+p,li{text-wrap:pretty}

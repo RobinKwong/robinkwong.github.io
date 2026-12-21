@@ -17,7 +17,7 @@ I ended up designing, building and running [a moving sale page](/moving-sale/) u
 
 In total, twenty-one people booked 120 things through the site, the rest I gave away on the stoop, sold, or otherwise got rid of. By 31 October I had an empty flat that I handed back the keys to.
 
-<figure><img src="/images/moving-sale-worth-the-trip.jpg" alt="The sale page: a search box for 53 things, filters for Free, Under $20, $20 and up and Still available, then the &quot;Worth the trip&quot; row with three cards: a Breville Sous Chef food processor for $50, a blue Our Place Always Pan for free, and a BoJack Horseman horse-head costume for $10"><figcaption>The sale page, with its filters and the &quot;Worth the trip&quot; row.</figcaption></figure>
+<figure><img src="/images/moving-sale-worth-the-trip.jpg" width="1400" height="981" alt="The sale page: a search box for 53 things, filters for Free, Under $20, $20 and up and Still available, then the “Worth the trip” row with three cards: a Breville Sous Chef food processor for $50, a blue Our Place Always Pan for free, and a BoJack Horseman horse-head costume for $10"><figcaption>The sale page, with its filters and the “Worth the trip” row.</figcaption></figure>
 
 ## Who (and what) the sale was for
 
@@ -29,7 +29,7 @@ My brief to Claude followed from these decisions. I described what visitors need
 
 Claude complied. A section headed "It's also a goodbye" opens with "This isn't a yard sale" and asks anyone I know to come and stay a while. Next to it is a photo of me in a tiara, holding a toy wand, with Coco, one of my two cats. Petal, the other one, turns up in the background of the listings, and the small print says "Cats not included".
 
-<figure><img src="/images/moving-sale-goodbye.jpg" alt="The sale page's goodbye section: a photo of Robin in a tiara, holding a toy wand, beside Coco the black cat, next to the heading 'It's also a goodbye'"><figcaption>The goodbye section of the sale page.</figcaption></figure>
+<figure><img src="/images/moving-sale-goodbye.jpg" width="1414" height="640" alt="The sale page's goodbye section: a photo of Robin in a tiara, holding a toy wand, beside Coco the black cat, next to the heading 'It's also a goodbye'"><figcaption>The goodbye section of the sale page.</figcaption></figure>
 
 The mechanics worked the same way. Visitors to the site could claim items by having the page generate an email for them to send to me. Every claim email said which Saturday you were coming on (or that neither worked), and the site also let you send the email with an empty shopping basket if you just wanted to RSVP to the open house (free food and drinks!).
 
