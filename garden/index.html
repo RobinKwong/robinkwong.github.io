@@ -1,0 +1,139 @@
+---
+layout: site
+title: What I’m growing and gathering
+permalink: /garden/
+description: "A potting shed of things Robin Kwong is making and a greenhouse of things he has gathered, drawn as a garden."
+footer_note: |
+  The shed and greenhouse were drawn by an image model (FLUX.2 Klein, run on my own computer). The objects in them are cut from public-domain pictures: the seed cask, the box with divisions and the plant case from John Ellis, <i>Directions for bringing over seeds and plants</i> (1770, Wellcome Collection); the seed catalogue from the cover of Maule’s catalogue for 1895; the magnifying glass from <i>Gately’s World’s Progress</i> (1886, British Library) and the zoetrope from <i>Meyers Konversations-Lexikon</i> (4th edition, about 1885), both coloured for this page; and the star card from Sidney Hall’s <i>Urania’s Mirror</i> (1825).
+---
+{% raw %}<style>
+:root{--honey:#F0CC85;--walnut:#38211A}body{background:#FAF7E9}
+.wrap{width:100vw;position:relative;left:50%;margin-left:-50vw}
+.wrap .room,.keys{max-width:min(1400px,calc((100vh - 225px) * 1320 / 590));margin:0 auto}
+.scroller{overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x proximity}
+.snap{position:absolute;top:0;width:1px;height:1px;scroll-snap-align:start}
+.room{position:relative;aspect-ratio:1320/590;background:url(/garden/img/room-Q7F45Q2.png) 0 0/100% 100% no-repeat}
+.it{position:absolute;display:block;text-decoration:none;color:var(--walnut);transition:opacity .2s}
+.it img{position:relative;display:block;width:100%;height:auto;filter:drop-shadow(0 1px 0 rgba(56,33,26,.25));transition:transform .2s}
+.it b{position:absolute;top:calc(100% + 3px);left:50%;transform:translateX(-50%);white-space:nowrap;font:600 12px/1.1 'Newsreader',serif;
+  text-shadow:0 0 2px #FAF7E9,0 0 3px #FAF7E9,0 0 5px #FAF7E9,0 0 8px #FAF7E9;pointer-events:none;transition:color .2s}
+.it.up b{top:auto;bottom:calc(100% + 3px)}
+.it.sit::before{content:'';position:absolute;left:6%;right:6%;bottom:-4px;height:9px;background:radial-gradient(ellipse at center,rgba(56,33,26,.32),rgba(56,33,26,0) 70%)}
+.it.far img{filter:saturate(.75) brightness(1.03) drop-shadow(1px 1px 0 rgba(56,33,26,.35))}
+.it.card{display:flex;align-items:flex-end;justify-content:center}
+.it.card img{width:auto;height:auto;max-width:100%;max-height:100%;transform:rotate(-2deg);box-shadow:1px 2px 4px rgba(56,33,26,.35);filter:saturate(.85)}
+.it.card::after{content:'';position:absolute;left:50%;top:var(--pin,0);width:5px;height:5px;margin-left:-2px;border-radius:50%;background:#7a1a20;box-shadow:0 1px 1px rgba(0,0,0,.4)}
+.garden:has([data-k=anim]:hover,[data-k=anim]:focus-within) .it:not([data-k=anim]){opacity:.4}.garden:has([data-k=anim]:hover,[data-k=anim]:focus-within) .it[data-k=anim] img{transform:translateY(-3px)}.garden:has([data-k=anim]:hover,[data-k=anim]:focus-within) .it[data-k=anim] b{color:#b01e2a}.garden:has([data-k=anim]:hover,[data-k=anim]:focus-within) li[data-k=anim]{background:rgba(240,204,133,.45)}
+.garden:has([data-k=lit]:hover,[data-k=lit]:focus-within) .it:not([data-k=lit]){opacity:.4}.garden:has([data-k=lit]:hover,[data-k=lit]:focus-within) .it[data-k=lit] img{transform:translateY(-3px)}.garden:has([data-k=lit]:hover,[data-k=lit]:focus-within) .it[data-k=lit] b{color:#b01e2a}.garden:has([data-k=lit]:hover,[data-k=lit]:focus-within) li[data-k=lit]{background:rgba(240,204,133,.45)}
+.garden:has([data-k=sale]:hover,[data-k=sale]:focus-within) .it:not([data-k=sale]){opacity:.4}.garden:has([data-k=sale]:hover,[data-k=sale]:focus-within) .it[data-k=sale] img{transform:translateY(-3px)}.garden:has([data-k=sale]:hover,[data-k=sale]:focus-within) .it[data-k=sale] b{color:#b01e2a}.garden:has([data-k=sale]:hover,[data-k=sale]:focus-within) li[data-k=sale]{background:rgba(240,204,133,.45)}
+.garden:has([data-k=sky]:hover,[data-k=sky]:focus-within) .it:not([data-k=sky]){opacity:.4}.garden:has([data-k=sky]:hover,[data-k=sky]:focus-within) .it[data-k=sky] img{transform:rotate(-2deg) translateY(-3px)}.garden:has([data-k=sky]:hover,[data-k=sky]:focus-within) .it[data-k=sky] b{color:#b01e2a}.garden:has([data-k=sky]:hover,[data-k=sky]:focus-within) li[data-k=sky]{background:rgba(240,204,133,.45)}
+.garden:has([data-k=seen]:hover,[data-k=seen]:focus-within) .it:not([data-k=seen]){opacity:.4}.garden:has([data-k=seen]:hover,[data-k=seen]:focus-within) .it[data-k=seen] img{transform:translateY(-3px)}.garden:has([data-k=seen]:hover,[data-k=seen]:focus-within) .it[data-k=seen] b{color:#b01e2a}.garden:has([data-k=seen]:hover,[data-k=seen]:focus-within) li[data-k=seen]{background:rgba(240,204,133,.45)}
+.garden:has([data-k=canon]:hover,[data-k=canon]:focus-within) .it:not([data-k=canon]){opacity:.4}.garden:has([data-k=canon]:hover,[data-k=canon]:focus-within) .it[data-k=canon] img{transform:translateY(-3px)}.garden:has([data-k=canon]:hover,[data-k=canon]:focus-within) .it[data-k=canon] b{color:#b01e2a}.garden:has([data-k=canon]:hover,[data-k=canon]:focus-within) li[data-k=canon]{background:rgba(240,204,133,.45)}
+.garden:has([data-k=games]:hover,[data-k=games]:focus-within) .it:not([data-k=games]){opacity:.4}.garden:has([data-k=games]:hover,[data-k=games]:focus-within) .it[data-k=games] img{transform:translateY(-3px)}.garden:has([data-k=games]:hover,[data-k=games]:focus-within) .it[data-k=games] b{color:#b01e2a}.garden:has([data-k=games]:hover,[data-k=games]:focus-within) li[data-k=games]{background:rgba(240,204,133,.45)}
+
+.hint{display:none;font-size:14px;margin:.4em 1em;color:var(--walnut)}
+.keys{display:grid;grid-template-columns:650fr 670fr;gap:0 2.5em;padding:1.4em 1em 0;box-sizing:border-box}
+.keys h2{font-size:1.5em;margin:0}.keys h2 small{display:block;font:italic 400 .62em/1.3 'Old Standard TT',serif;color:var(--walnut);margin-top:.25em}
+.keys ul{list-style:none;padding:0;margin:.7em 0 0}
+.keys li{display:flex;gap:.8em;align-items:center;margin:0 -.4em;padding:.35em .4em;border-radius:3px;transition:background .2s}
+.keys .th{flex:0 0 46px;height:46px;display:flex;align-items:center;justify-content:center}
+.keys .th img{max-width:46px;max-height:46px;width:auto;height:auto;filter:drop-shadow(0 1px 0 rgba(56,33,26,.25))}
+.keys .th #skyThumb{max-width:36px;transform:rotate(-2deg);box-shadow:1px 1px 3px rgba(56,33,26,.35);filter:none}
+@media (max-width:760px){.room{width:990px}.hint{display:block}.keys{grid-template-columns:1fr;gap:1.5em}}
+@media (prefers-reduced-motion:reduce){.it,.it img,.it b,.keys li{transition:none}.it:not(.card) img{transform:none!important}}
+.credit{font-size:13px;color:#555;max-width:680px;margin:3em auto 2em;padding:0 1em}
+</style>
+<div class="garden">
+<h1 style="max-width:680px;margin:1em auto .3em;padding:0 1em">What I’m growing and gathering</h1>
+<p class="hint">Swipe sideways to go through into the greenhouse →</p>
+<div class="wrap"><div class="scroller"><div class="room" role="img" aria-label="A drawing of a potting shed and a greenhouse in section, holding the things listed below.">
+<i class="snap" style="left:0"></i><i class="snap" style="left:49.242%"></i>
+<a class="it sit" data-k="anim" href="/early-animation/" tabindex="-1" aria-hidden="true" style="left:10.455%;top:56.441%;width:4.554%"><img src="/garden/img/zoetrope.png" alt=""><b>Early animation</b></a>
+<a class="it sit" data-k="lit" href="https://pypi.org/project/lit-reader/" tabindex="-1" aria-hidden="true" style="left:20.076%;top:63.898%;width:8.073%"><img src="/garden/img/hand-lens.png" alt=""><b>lit-reader</b></a>
+<a class="it sit" data-k="sale" href="/moving-sale/" tabindex="-1" aria-hidden="true" style="left:19.318%;top:77.966%;width:4.250%"><img src="/garden/img/cask.png" alt=""><b>The moving sale</b></a>
+<a class="it card" id="skyCard" data-k="sky" href="/sky/" tabindex="-1" aria-hidden="true" style="left:33.939%;top:49.492%;width:5.909%;height:13.220%"><img src="/sky/cards/pl09-s.jpg" alt=""><b>Tonight’s sky</b></a>
+<a class="it sit" data-k="seen" href="/recommendations/" tabindex="-1" aria-hidden="true" style="left:78.788%;top:53.898%;width:10.531%"><img src="/garden/img/plant-case.png" alt=""><b>Seen this?</b></a>
+<a class="it sit up" data-k="canon" href="/canon/" tabindex="-1" aria-hidden="true" style="left:79.167%;top:44.068%;width:3.096%"><img src="/garden/img/box-divisions.png" alt=""><b>Perennials</b></a>
+<a class="it far" data-k="games" href="/newsgames-list/" tabindex="-1" aria-hidden="true" style="left:68.030%;top:41.356%;width:3.911%"><img src="/garden/img/maule.png" alt=""><b>A newsgames catalogue</b></a>
+</div></div>
+<div class="keys">
+<section><h2>In the potting shed<small>things I’m growing</small></h2><ul>
+<li data-k="anim"><span class="th"><img src="/garden/img/zoetrope.png" alt=""></span><span><a href="/early-animation/">Early animation</a>: the zoetrope and the mutoscope, rebuilt from their patents so you can spin and crank them</span></li>
+<li data-k="lit"><span class="th"><img src="/garden/img/hand-lens.png" alt=""></span><span><a href="https://pypi.org/project/lit-reader/">lit-reader</a>: a tool that turns an academic paper into an offline reading copy</span></li>
+<li data-k="sale"><span class="th"><img src="/garden/img/cask.png" alt=""></span><span><a href="/moving-sale/">The moving sale</a>: how I emptied a flat with one web page, and <a href="/building-the-moving-sale/">how it was built</a></span></li>
+<li data-k="sky"><span class="th"><img id=skyThumb src="/sky/cards/pl09-s.jpg" alt=""></span><span><a href="/sky/">Tonight’s sky</a>: <span id="skyGloss">the stars over London now, drawn with Sidney Hall’s star cards of 1825</span></span></li>
+</ul></section>
+<section><h2>In the greenhouse<small>things I’ve gathered</small></h2><ul>
+<li data-k="seen"><span class="th"><img src="/garden/img/plant-case.png" alt=""></span><span><a href="/recommendations/">Seen this?</a>: recent things worth your time</span></li>
+<li data-k="canon"><span class="th"><img src="/garden/img/box-divisions.png" alt=""></span><span><a href="/canon/">Perennials</a>: what I keep going back to</span></li>
+<li data-k="games"><span class="th"><img src="/garden/img/maule.png" alt=""></span><span><a href="/newsgames-list/">A newsgames catalogue</a>: games about the news, made by others</span></li>
+</ul></section>
+</div></div>
+
+</div>
+<script>
+// pin up the card of the constellation highest over London: now, if it is dark; otherwise once it gets dark tonight.
+// Sidereal time and the sun's place from the standard low-precision formulas; constellation centres from the sky page's stick figures.
+(() => {
+  const SKY = [["Andromeda",7.7,38.7,5],["Antlia",154.4,-35.1,32],["Aquila",294.8,5,13],["Aquarius",335.7,-7.4,26],["Aries",32.7,22.8,16],["Auriga",81.7,42.1,7],["Bo\u00f6tes",216.6,32.9,10],["Canis Major",103.7,-21.9,30],["Canis Minor",113.3,6.8,31],["Canes Venatici",191.3,39.9,10],["Caelum",71.3,-39.9,30],["Camelopardalis",71.7,66.2,2],["Capricornus",314.2,-18.3,25],["Carina",142.1,-61.3,32],["Cassiopeia",14.8,60.4,3],["Centaurus",200.9,-49.7,32],["Cepheus",327.6,64.6,4],["Cetus",31.4,-2.6,28],["Cancer",130.6,18,19],["Columba",88.1,-36.3,30],["Coma Berenices",194.2,24.7,10],["Corona Australis",285,-40,24],["Corona Borealis",236,28.1,11],["Crater",171.5,-16.5,32],["Corvus",184.5,-21.3,32],["Cygnus",302.7,40.7,14],["Delphinus",309.9,14.6,13],["Draco",256.4,66.5,1],["Equuleus",318.4,8.5,15],["Eridanus",53.5,-26.4,28],["Fornax",40.5,-30.4,28],["Gemini",105.9,23,18],["Hercules",254.8,32.8,11],["Hydra",152.6,-10.2,32],["Leo Minor",154.1,35.4,20],["Lacerta",336.5,46.2,14],["Leo",157.3,18.8,20],["Lepus",83.1,-17.3,30],["Libra",229.6,-19.3,22],["Lupus",232.2,-41.4,32],["Lynx",124.6,47.2,8],["Lyra",281.9,36.8,14],["Microscopium",315.4,-36.2,24],["Monoceros",104,-0.3,31],["Ophiuchus",255,-8,12],["Orion",81.7,6.5,29],["Pegasus",341.5,21.1,15],["Perseus",50.8,45.3,6],["Piscis Austrinus",336.8,-31.3,26],["Pisces",8.4,9.9,27],["Puppis",115.8,-31.1,32],["Pyxis",128.8,-34.1,32],["Sculptor",358.9,-32.3,28],["Scorpius",251.3,-32.9,23],["Scutum",279.5,-9,12],["Serpens",250.5,3.8,12],["Sextans",153.8,-3,32],["Sagitta",296.7,18.4,13],["Sagittarius",284.8,-27.8,24],["Taurus",63.6,14.3,17],["Telescopium",275.6,-47,24],["Triangulum",30.7,32,5],["Ursa Major",164.9,53.1,9],["Ursa Minor",236.4,79.7,1],["Vela",142.4,-49,32],["Virgo",198.4,-0.8,21],["Vulpecula",296.7,25.2,14]], R = Math.PI / 180, LAT = 51.5072 * R, LON = -0.1276, DARK = -12;   // the sun 12° down: most stars are out
+  const days = ms => ms / 864e5 + 2440587.5 - 2451545.0;
+  const lst = ms => ((280.46061837 + 360.98564736629 * days(ms) + LON) % 360 + 360) % 360;
+  const alt = (ms, ra, de) => Math.asin(Math.sin(LAT) * Math.sin(de * R) + Math.cos(LAT) * Math.cos(de * R) * Math.cos((lst(ms) - ra) * R)) / R;
+  const sunAlt = ms => { const n = days(ms), g = (357.528 + 0.9856003 * n) * R, l = (280.46 + 0.9856474 * n) * R + (1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * R, e = (23.439 - 4e-7 * n) * R;
+    return alt(ms, Math.atan2(Math.cos(e) * Math.sin(l), Math.cos(l)) / R, Math.asin(Math.sin(e) * Math.sin(l)) / R); };
+  const highest = ms => { let best = null, top = -99; for (const [n, ra, de, pl] of SKY) { const a = alt(ms, ra, de); if (a > top) { top = a; best = [n, pl]; } } return best; };
+  const now = Date.now();
+  let when = now, gloss;
+  if (sunAlt(now) <= DARK) gloss = n => n + ' is overhead right now';
+  else {
+    while (sunAlt(when) > DARK && when < now + 864e5) when += 3e5;   // step on five minutes at a time to dusk
+    when = Math.ceil(when / 36e5) * 36e5;   // the next whole hour (London is a whole number of hours from UTC)
+    const h = +new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', hour: 'numeric', hourCycle: 'h23' }).format(when);
+    const at = h === 0 ? 'midnight' : (h % 12 || 12) + ' tonight';
+    gloss = n => n + ' will be overhead at ' + at;
+  }
+  const [name, pl] = highest(when), a = document.getElementById('skyCard'), img = a.querySelector('img');
+  img.onload = () => a.style.setProperty('--pin', (a.clientHeight - img.clientHeight + 3) + 'px');   // the pin sits at the card's top edge
+  img.src = '/sky/cards/pl' + String(pl).padStart(2, '0') + '-s.jpg';
+  document.getElementById('skyGloss').textContent = 'the stars over London, drawn with Sidney Hall’s star cards of 1825. ' + gloss(name) + '.';
+  document.getElementById('skyThumb').src = img.src;
+})();
+// the zoetrope on the bench spins while you point at it or its entry: its front slits, painted out of img/zoetrope-base.png, are drawn here
+(() => {
+  const a = document.querySelector('.it[data-k=anim]'), img = a.querySelector('img');
+  const W = 657, H = 918, CX = 328, R = 300, TOP = 178, BOT = 342, SW = 20, N = 12, X0 = 46, X1 = 611;   // image pixels
+  img.src = '/garden/img/zoetrope-base.png';
+  const c = document.createElement('canvas'); c.width = W; c.height = H;
+  c.style.cssText = 'position:absolute;left:0;top:0;width:100%;pointer-events:none;transition:transform .2s';
+  a.style.position = 'absolute'; a.insertBefore(c, img.nextSibling);
+  const x = c.getContext('2d');
+  let th = 0.12, v = 0, on = false, last = 0;
+  const still = matchMedia('(prefers-reduced-motion: reduce)');
+  const draw = () => {
+    x.clearRect(0, 0, W, H); x.save(); x.beginPath(); x.rect(X0, 0, X1 - X0, H); x.clip();
+    for (let i = 0; i < N; i++) {
+      const t = th + i * 2 * Math.PI / N, cs = Math.cos(t); if (cs <= 0.05) continue;
+      const cx = CX + R * Math.sin(t), w = SW * cs;
+      x.fillStyle = `rgba(40,22,16,${0.35 + 0.65 * cs})`; x.fillRect(cx - w / 2, TOP, w, BOT - TOP);
+    }
+    x.restore();
+    c.style.transform = getComputedStyle(img).transform;   // lift with the picture on hover
+  };
+  const tick = ms => {
+    const dt = Math.min(0.05, (ms - last) / 1000 || 0); last = ms;
+    v += ((on ? 2.2 : 0) - v) * Math.min(1, dt * (on ? 3 : 1.5));   // spin up quickly, run down slowly, in radians a second
+    th += v * dt; draw();
+    if (on || v > 0.02) requestAnimationFrame(tick); else { v = 0; last = 0; }
+  };
+  const go = state => { if (still.matches) return; const was = on || v > 0.02; on = state; if (!was && on) requestAnimationFrame(tick); };
+  document.querySelectorAll('[data-k=anim]').forEach(el => {
+    el.addEventListener('pointerenter', () => go(true)); el.addEventListener('pointerleave', () => go(false));
+    el.addEventListener('focusin', () => go(true)); el.addEventListener('focusout', () => go(false));
+  });
+  // touch screens have no hover, and a tap opens the page: there it spins for a few seconds each time it comes into view
+  if (matchMedia('(hover: none)').matches) new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) { go(true); setTimeout(() => go(false), 2500); }
+  }), { threshold: 0.9 }).observe(a);
+  img.complete ? draw() : img.addEventListener('load', draw); draw();
+})();
+</script>{% endraw %}
