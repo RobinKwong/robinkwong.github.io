@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Interactive recreations of two nineteenth-century animation machines, the zoetrope and the mutoscope, drawn from their patents and real pictures of the period.">
+<meta property="og:title" content="Recreating early animation techniques"><meta property="og:description" content="Interactive recreations of two nineteenth-century animation machines, the zoetrope and the mutoscope, drawn from their patents and real pictures of the period.">
+<meta property="og:url" content="https://robinkwong.com/early-animation/"><meta property="og:image" content="https://robinkwong.com/early-animation/preview.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://robinkwong.com/early-animation/">
+<link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32"><link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16">
+<title>Recreating early animation techniques</title>
+<style>
+
+@font-face{font-family:'Newsreader';font-style:normal;font-weight:400 700;src:url(/assets/fonts/Newsreader-cY9VfjOCX1hbuyalUrK49dLac06G1ZGsZBtoBAbNJYQ5ayZC.woff2) format('woff2')}
+@font-face{font-family:'Newsreader';font-style:italic;font-weight:400;src:url(/assets/fonts/Newsreader-cY9kfjOCX1hbuyalUrK439vogqC9yFZCYg7oRZaLP4obnf7fTXglsMwoT9ZHFjSShVCjzSY.woff2) format('woff2')}
+@font-face{font-family:'Public Sans';font-style:normal;font-weight:400 700;src:url(/assets/fonts/Public+Sans-ijwRs572Xtc6ZYQws9YVwnNGfJ7QwOk1.woff2) format('woff2')}
+:root{--paper:#FAF7E9;--ink:#2a2420;--faint:#8a8178;--red:#B01E2A;--walnut:#38211A}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.5 'Newsreader',Georgia,serif}
+main{max-width:1120px;margin:0 auto;padding:48px 24px 80px}
+h1{font-weight:400;font-size:32px;margin:0 0 8px}
+h2{font-weight:400;font-size:26px;margin:0 0 8px}
+h2 span{color:var(--faint);font-size:20px}
+.intro{max-width:612px;margin:0 0 16px}
+.contents{font:15px/1.5 'Public Sans',sans-serif;margin:0 0 56px;padding:0;list-style:none;display:flex;gap:24px}
+.contents a{color:var(--ink)}
+.machine{padding-top:48px;border-top:1px solid #ddd6c4;margin-top:72px}
+.machine:first-of-type{margin-top:0}
+.lede{max-width:612px;margin:0 0 32px}
+.after{max-width:612px;margin:48px auto 0}
+.after .lede{margin:0 0 16px}
+figure{margin:0}
+figcaption{font:13px/1.4 'Public Sans',sans-serif;color:var(--faint);margin-top:6px;text-align:center}
+figcaption b{font:italic 15px 'Newsreader',serif;color:var(--ink);font-weight:400;display:block}
+svg{width:100%;height:auto;display:block;overflow:visible}
+svg text{font:12px 'Public Sans',sans-serif;fill:var(--faint)}
+svg .lbl-strong{fill:var(--ink)}
+svg .letter{font:italic 15px 'Newsreader',serif;fill:var(--ink)}
+.line{fill:none;stroke:var(--ink);stroke-width:1.3}
+.viewer{position:relative;background:var(--walnut)}
+.viewer canvas{width:100%;height:100%;display:block}
+.controls{margin:28px auto 0;max-width:612px;font:15px/1.4 'Public Sans',sans-serif}
+.readout{color:var(--faint);margin-top:6px;min-height:2.8em}
+.readout b{color:var(--ink);font-weight:600}
+button{font:14px 'Public Sans',sans-serif;background:none;border:1px solid var(--ink);color:var(--ink);padding:6px 12px;cursor:pointer;margin-top:10px}
+.note{font:13px/1.45 'Public Sans',sans-serif;color:var(--faint);margin-top:14px}
+.sources{display:grid;grid-template-columns:220px 1fr;gap:28px;margin-top:64px;align-items:start;font:14px/1.5 'Public Sans',sans-serif;color:var(--faint)}
+.sources img{width:100%;display:block;border:1px solid #ddd6c4;background:#fff}
+.sources .strip,.sources .plate{width:100%;margin-bottom:10px}
+.sources a{color:var(--ink)}
+.flat{margin:0 0 36px}
+.flat img{width:100%;display:block;border:1px solid #ddd6c4}
+.flat figcaption{text-align:left}
+/* the zoetrope */
+#zoetrope .stage{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:28px;align-items:start}
+#zoetrope .viewer{aspect-ratio:360/428;border:1.3px solid var(--ink)}
+#z-elev{cursor:grab;touch-action:none}
+#z-elev.dragging{cursor:grabbing}
+#z-elev:focus-visible{outline:2px solid var(--red);outline-offset:4px}
+.rates{max-width:612px;margin:40px auto 0}
+.rates h3{font-weight:400;font-size:20px;margin:0 0 6px}
+.rates p{margin:0 0 14px}
+.controls .presets{margin-top:10px}
+.presets{font:15px/1.4 'Public Sans',sans-serif;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+#zoetrope .hint,#mutoscope .hint{fill:none;stroke:var(--red);stroke-width:1.4;stroke-linecap:round;transition:opacity .6s}
+#zoetrope .hint text,#mutoscope .hint text{fill:var(--red);stroke:none;font-size:13px}
+#zoetrope .hint.gone,#mutoscope .hint.gone{opacity:0}
+.presets .stop{margin-left:12px}
+.presets button{margin:0;min-width:44px;min-height:36px}
+.presets button[aria-pressed=true]{background:var(--walnut);color:var(--paper);border-color:var(--walnut)}
+/* the mutoscope */
+#mutoscope .stage{display:grid;grid-template-columns:0.8fr 1.25fr 1.1fr;gap:28px;align-items:center}
+#mutoscope .viewer{aspect-ratio:304/180;border:10px solid var(--walnut);outline:1.3px solid var(--ink)}
+.col{display:flex;flex-direction:column;gap:22px;align-items:center}
+.col figure{width:100%}
+.dialfig{max-width:260px;justify-self:center;width:100%}
+#m-dial{cursor:grab;touch-action:none}
+#m-dial.turning{cursor:grabbing}
+#m-dial:focus-visible{outline:2px solid var(--red);outline-offset:4px;border-radius:50%}
+@media (max-width:760px){
+  .contents{flex-direction:column;gap:4px}
+  #zoetrope .stage,#mutoscope .stage{grid-template-columns:1fr;justify-items:center}
+  #zoetrope .stage figure{width:100%;max-width:360px}
+  #mutoscope .stage figure{width:100%;max-width:420px}
+  #mutoscope .stage .dialfig{max-width:250px}
+  #mutoscope .viewfig{order:1}#mutoscope .dialfig{order:2}#mutoscope .reelfig{order:3}
+  .sources{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<main>
+<h1>Recreating early animation techniques</h1>
+<p class="intro">I’m experimenting with building interactive visual explainers with Claude, starting with two early animation machines from the nineteenth century: the zoetrope and the mutoscope. These explainers use drawings from each machine’s patent and real pictures from the period to digitally recreate their mechanism.</p>
+<ul class="contents">
+  <li><a href="#zoetrope">The zoetrope, 1867</a></li>
+  <li><a href="#mutoscope">The mutoscope, 1895</a></li>
+</ul>
+
+<section class="machine" id="zoetrope" aria-labelledby="zoetrope-h">
+<h2 id="zoetrope-h">The zoetrope <span>US patent, 1867</span></h2>
+
+<figure class="flat">
+  <img src="img/zoetrope-strip.jpg" alt="The zoetrope strip laid flat: twelve pictures of a couple waltzing">
+  <figcaption>The strip laid flat, twelve pictures of a waltzing couple</figcaption>
+</figure>
+
+<div class="stage">
+  <figure>
+    <svg id="z-elev" viewBox="0 0 360 330" tabindex="0" role="img" aria-label="The drum seen from the side, with its slits moving round as it turns. Swipe it sideways to spin it; with the keyboard, the arrow keys turn it.">
+      <g id="z-elevDrum"></g>
+    </svg>
+    <figcaption><b>Fig. 1</b>The drum from the side. Swipe it to spin it. People spun zoetropes by sweeping a palm along the side of the drum.</figcaption>
+  </figure>
+
+  <figure>
+    <svg id="z-plan" viewBox="0 0 340 360" role="img" aria-label="The drum seen from above. A line of sight runs from the eye through a slit to the picture on the far side.">
+      <g id="z-planDrum"></g>
+    </svg>
+    <figcaption><b>Fig. 2</b>From above, with the line of sight</figcaption>
+  </figure>
+
+  <figure>
+    <div class="viewer"><canvas id="z-view" width="720" height="856" aria-label="What the eye sees through the slit"></canvas></div>
+    <figcaption><b>Fig. 3</b>What the eye sees</figcaption>
+  </figure>
+</div>
+
+<div class="controls">
+  <div class="readout" id="z-readout"></div>
+  <div class="presets" role="group" aria-labelledby="z-hold">
+    <span id="z-hold">Give it a spin at</span>
+    <button type="button" data-pps="3" aria-pressed="false">3</button>
+    <button type="button" data-pps="10" aria-pressed="false">10</button>
+    <button type="button" data-pps="24" aria-pressed="false">24</button>
+    <span>pictures a second</span>
+    <button type="button" id="z-stop" class="stop">Stop</button>
+  </div>
+</div>
+
+<div class="after">
+<p class="lede">A zoetrope is a drum with a strip of twelve pictures inside it and a row of slits around its side. As the drum spins, you look through the slits, and each one gives you a glimpse of the picture on the far side. Spin it slowly and you see twelve separate pictures. Spin it fast and the couple waltzes. The drawings follow William Lincoln’s US patent of 1867, and the strip is a real one from about 1860.</p>
+</div>
+
+<div class="rates">
+  <h3>How fast is fast enough?</h3>
+  <p>The eye sees continuously, but pictures start to look like motion at one rate and stop flickering at a much higher one. Below about ten pictures a second, you see a run of separate pictures, and from about ten they start to join into motion. When sound arrived in the late 1920s, the picture had to run at one fixed speed to stay in step with the soundtrack, and the industry settled on 24 frames a second as a compromise between good sound and the cost of film. Most films are still made and shown at 24 frames a second today. Stopping an audience from seeing the picture flicker sets a higher bar. In bright light, a lamp flashing on and off looks steady only from about 60 flashes a second. Unlike a zoetrope, a film projector keeps the two rates apart. Its shutter closes while each frame moves into place and opens two or three times on every frame, so the picture changes 24 times a second while the light flashes 48 or 72 times.</p>
+  <p>In a zoetrope, each slit is both a flash of light and a new picture, so its flicker rate and its picture rate are always the same number. To pass 60 flashes a second, this drum would have to turn five times a second, playing its 12-picture waltz five times over each second. At those speeds you run into a second limit. Most screens, quite possibly the one you are reading this on, redraw 60 times a second, so they cannot show anything faster. Spin the drum yourself, and the line under the drawings shows how many pictures a second you reached.</p>
+</div>
+
+<div class="sources">
+  <a href="img/US64117-lincoln-zoetrope-1867.png"><img src="img/US64117-lincoln-zoetrope-1867.png" alt="William E. Lincoln's patent drawing for the zoetrope, 1867: the drum from the side, in section with lines of sight, from above, and the picture strip"></a>
+  <div>
+    <p>Drawings after William E. Lincoln, “Toy”, US patent 64,117, 23 April 1867, assigned to Milton Bradley &amp; Co. (<a href="https://patents.google.com/patent/US64117A/en">patent record</a>). His Fig. 2 draws the lines of sight from the eye through the slits.</p>
+    <p>Strip: “Zoetrope Strip, Dancers”, about 1860, Cooper Hewitt, Smithsonian Design Museum, public domain (<a href="https://collection.cooperhewitt.org/view/objects/asitem/id/256455">record</a>), cut into its twelve pictures.</p>
+    <p>Frame rates: Steven M. LaValle, <i>Virtual Reality</i>, “Frame rates” (<a href="https://lavalle.pl/vr/node177.html">online edition</a>); a 2015 study of flicker perception (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4314649/">article</a>), for flicker fusion near 60 Hz in uniform light; and Wikipedia, “Frame rate” (<a href="https://en.wikipedia.org/wiki/Frame_rate">article</a>), for 24 frames a second becoming the sound-film standard between 1927 and 1930. The zoetrope’s afterimage on this page is a simple model, not a measurement. Twenty-four frames a second as today’s standard: Wikipedia, “Film frame” (<a href="https://en.wikipedia.org/wiki/Film_frame">article</a>) and “High frame rate” (<a href="https://en.wikipedia.org/wiki/High_frame_rate">article</a>).</p>
+  </div>
+</div>
+</section>
+
+<section class="machine" id="mutoscope" aria-labelledby="mutoscope-h">
+<h2 id="mutoscope-h">The mutoscope <span>US patent, 1895</span></h2>
+
+<div class="stage">
+  <figure class="dialfig">
+    <svg id="m-dial" viewBox="0 0 240 240" tabindex="0" role="slider" aria-label="The crank. Turn it clockwise with your finger or mouse; with the keyboard, the right arrow releases one card." aria-valuemin="1" aria-valuemax="440" aria-valuenow="1">
+      <g id="m-dialArt"></g>
+    </svg>
+    <figcaption><b>Fig. 1</b>The crank, end on. Turn it clockwise.</figcaption>
+  </figure>
+  <figure class="reelfig">
+    <svg id="m-reel" viewBox="0 0 470 380" role="img" aria-label="The reel seen from the side with the case opened: a crank turns a worm, the worm turns a gear on the reel, and a pin at the top holds the cards back until each one snaps free">
+      <g id="m-reelArt"></g>
+    </svg>
+    <figcaption><b>Fig. 2</b>The reel from the side, case opened</figcaption>
+  </figure>
+  <figure class="viewfig">
+    <div class="viewer"><canvas id="m-view" width="912" height="540" aria-label="What the eye sees: the picture on the card held at the pin"></canvas></div>
+    <figcaption><b>Fig. 3</b>What the eye sees: the card held at the pin</figcaption>
+  </figure>
+</div>
+
+<div class="controls">
+  <div class="readout" id="m-readout"></div>
+  <button id="m-step" type="button">Turn the crank one card&rsquo;s worth</button>
+  <p class="note">The button releases one card at a time, so you can watch the pin let each one go. The reel holds 440 cards, every second frame of a 30-second Biograph film. Each turn of the crank releases 20 of them, so the whole film takes 22 turns. Fig. 2 shows only 120 cards, to keep the drawing legible.</p>
+</div>
+
+<div class="after">
+<p class="lede">The mutoscope, invented after the zoetrope, could show much longer scenes and allowed for more comfortable viewing by showing them through a much bigger opening. While a zoetrope strip loops through only about a dozen pictures, a mutoscope reel held about 850 to 1,000 cards, enough for a minute-long scene. This made it more commercially viable as the mechanism in coin-operated peep-show machines that showed risqué photographs to one viewer at a time.</p>
+<p class="lede">The mutoscope works like a flip book built as a machine. The crank turns a reel of cards, and a pin at the top of the reel holds each card back so that its face stands up to your eye. As the reel turns, the card slips off the pin and snaps out of the way, and the next picture takes its place. The drawings follow Herman Casler’s US patent of 1895, and the cards come from a Biograph film of 1899, <i>President McKinley Leaving Mount Tom Summit House</i>.</p>
+</div>
+
+<div class="sources">
+  <a href="img/US549309-casler-mutoscope-1895-sheet2.png"><img src="img/US549309-sheet2-display.png" alt="Herman Casler's patent drawing for the mutoscope, 1895, sheet 2: the reel from the side with its worm, gear, crank and pin, and sections through the case"></a>
+  <div>
+    <img class="plate" src="img/mckinley-0.jpg" alt="The first hundred cards of the reel: President and Mrs McKinley walk out of the Mount Tom Summit House through a crowd">
+    <p>Drawings after Herman Casler, “Mutoscope”, US patent 549,309, 5 November 1895 (<a href="https://patents.google.com/patent/US549309A/en">patent record</a>). His Fig. 2 shows the reel from the side: crank <i>d′</i>, worm <i>d</i>, worm-gear <i>c</i>, and the pin <i>e</i> that holds the cards back.</p>
+    <p>Peep shows: Wikipedia, “Mutoscope” (<a href="https://en.wikipedia.org/wiki/Mutoscope">article</a>), on the “girlie” reels, from risqué to soft-core, and <i>What the Butler Saw</i>.</p>
+    <p>Reels: about 850 cards and a minute of viewing, American Society of Cinematographers museum (<a href="https://theasc.com/asc-museum-mutoscope">page</a>); about 1,000 cards, George Eastman Museum (<a href="https://collections.eastman.org/objects/51667/mutoscope">record</a>).</p>
+    <p>Cards: <i>President McKinley Leaving Mount Tom Summit House</i>, American Mutoscope and Biograph Company, filmed by Billy Bitzer on 20 June 1899; original at the Library of Congress, public domain (<a href="https://commons.wikimedia.org/wiki/File:President_McKinley_Leaving_Mount_Tom_Summit_House.webm">Wikimedia Commons</a>). The cards are every second frame of the 30-frames-a-second transfer, with the side borders and the blank leader trimmed; above are the first hundred.</p>
+  </div>
+</div>
+</section>
+</main>
+
+<script>
+// ---------------- the zoetrope ----------------
+(() => {
+  const N = 12, STEP = 2 * Math.PI / N;
+  const SLIT = STEP * 0.16;          // angular width of a slit
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const MAXV = 2.5, FRICTION = 6;    // top speed in turns a second; seconds for a spin to lose most of its speed
+  const FLICK = 0.7;                 // share of the finger's speed the drum keeps on release
+  let theta = 0;                     // drum angle, radians; slits and frames sit at theta - k*STEP
+  let speed = reduce ? 0 : 1.1;      // revolutions per second: it starts with a spin and coasts down
+  let dragging = false, dragVel = 0, lastMoveT = 0;
+  let held = 0;                      // turns a second the drum is held at by a speed button, 0 when free
+  const presets = [...document.querySelectorAll('#zoetrope .presets button[data-pps]')];
+  const release = () => { held = 0; presets.forEach(b => b.setAttribute('aria-pressed', 'false')); };
+  document.getElementById('z-stop').addEventListener('click', () => {
+    release(); speed = 0; theta = Math.round(theta / STEP) * STEP;   // stop at the nearest slit, so the eye sees a picture
+  });
+  presets.forEach(b => b.addEventListener('click', () => {
+    held = +b.dataset.pps / N; speed = held;
+    presets.forEach(o => o.setAttribute('aria-pressed', String(o === b)));
+  }));
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+  const mod = (a, m) => ((a % m) + m) % m;
+
+  // ---------- Fig. 1: elevation ----------
+  const E = { cx: 150, top: 40, h: 150, rx: 110, ry: 18 };
+  const elev = document.getElementById('z-elevDrum');
+  // static parts: body outline, top and bottom ellipses, spindle, foot
+  el('path', { class: 'line', d: `M${E.cx-E.rx},${E.top} L${E.cx-E.rx},${E.top+E.h} M${E.cx+E.rx},${E.top} L${E.cx+E.rx},${E.top+E.h}` }, elev);
+  el('ellipse', { class: 'line', cx: E.cx, cy: E.top, rx: E.rx, ry: E.ry }, elev);
+  el('path', { class: 'line', d: `M${E.cx-E.rx},${E.top+E.h} A${E.rx},${E.ry} 0 0 0 ${E.cx+E.rx},${E.top+E.h}` }, elev);
+  el('path', { class: 'line', d: `M${E.cx-8},${E.top+E.h+E.ry} L${E.cx-8},${E.top+E.h+80} M${E.cx+8},${E.top+E.h+E.ry} L${E.cx+8},${E.top+E.h+80}` }, elev);
+  el('path', { class: 'line', d: `M${E.cx-70},${E.top+E.h+96} L${E.cx+70},${E.top+E.h+96} L${E.cx+56},${E.top+E.h+80} L${E.cx-56},${E.top+E.h+80} Z` }, elev);
+  const elevSlits = el('g', {}, elev);
+  // a faint band where the strip runs inside
+  el('path', { d: `M${E.cx-E.rx},${E.top+E.h-44} A${E.rx},${E.ry} 0 0 0 ${E.cx+E.rx},${E.top+E.h-44}`, fill: 'none', stroke: '#8a8178', 'stroke-dasharray': '2 3', 'stroke-width': 1 }, elev);
+  el('text', { x: E.cx + E.rx + 8, y: E.top + 30 }, elev).textContent = 'slits';
+  el('text', { x: E.cx + E.rx + 8, y: E.top + E.h - 40 }, elev).textContent = 'strip inside';
+
+  function drawElevation() {
+    elevSlits.textContent = '';
+    const w = 2 * E.rx * Math.sin(SLIT / 2) * 1.6;
+    for (let k = 0; k < N; k++) {
+      const a = theta - k * STEP;               // a = 0 faces the viewer
+      const c = Math.cos(a);
+      if (c <= 0.02) continue;                   // back half hidden
+      const x = E.cx + E.rx * Math.sin(a);
+      const y = E.top + E.ry * c + 6;            // follows the near rim
+      el('rect', { x: x - (w * c) / 2, y, width: Math.max(0.6, w * c), height: 48, fill: '#38211A' }, elevSlits);
+    }
+  }
+
+  // ---------- Fig. 2: plan with line of sight ----------
+  const P = { cx: 170, cy: 150, R: 112, r: 100 };
+  const EYE = { x: P.cx, y: P.cy + P.R + 70 };
+  const plan = document.getElementById('z-planDrum');
+  const rim = el('g', {}, plan);
+  const strip = el('g', {}, plan);
+  const sightBlocked = el('line', { x1: EYE.x, y1: EYE.y, x2: P.cx, y2: P.cy + P.R, stroke: '#8a8178', 'stroke-width': 1.2, 'stroke-dasharray': '4 4' }, plan);
+  const sightOpen = el('line', { x1: EYE.x, y1: EYE.y, x2: P.cx, y2: P.cy - P.r, stroke: 'var(--red)', 'stroke-width': 1.6 }, plan);
+  // the eye
+  el('path', { class: 'line', d: `M${EYE.x-14},${EYE.y+6} Q${EYE.x},${EYE.y-8} ${EYE.x+14},${EYE.y+6} Q${EYE.x},${EYE.y+14} ${EYE.x-14},${EYE.y+6} Z` }, plan);
+  el('circle', { cx: EYE.x, cy: EYE.y + 4, r: 3.2, fill: 'var(--ink)' }, plan);
+  el('text', { x: EYE.x + 22, y: EYE.y + 9, class: 'lbl-strong' }, plan).textContent = 'eye';
+  el('circle', { cx: P.cx, cy: P.cy, r: 3, fill: 'var(--ink)' }, plan);
+  const seenLabel = el('text', { x: P.cx, y: P.cy - P.R - 14, 'text-anchor': 'middle', class: 'lbl-strong' }, plan);
+  el('text', { x: P.cx + P.R + 6, y: P.cy + 4 }, plan).textContent = 'drum';
+  el('text', { x: P.cx - P.R - 6, y: P.cy + 4, 'text-anchor': 'end' }, plan).textContent = 'strip';
+
+  function arc(r, a0, a1) { // angles measured from the eye side (bottom), clockwise in screen space
+    const p = a => [P.cx + r * Math.sin(a), P.cy + r * Math.cos(a)];
+    const [x0, y0] = p(a0), [x1, y1] = p(a1);
+    const large = Math.abs(a1 - a0) > Math.PI ? 1 : 0;
+    return `M${x0},${y0} A${r},${r} 0 ${large} ${a1 > a0 ? 0 : 1} ${x1},${y1}`;
+  }
+
+  function drawPlan(openNow, seen) {
+    rim.textContent = ''; strip.textContent = '';
+    for (let k = 0; k < N; k++) {
+      const a = theta - k * STEP;
+      // rim: wall from one slit to the next
+      el('path', { d: arc(P.R, a + SLIT / 2, a + STEP - SLIT / 2), fill: 'none', stroke: 'var(--ink)', 'stroke-width': 5 }, rim);
+      // strip: one segment per picture, centred half a step from the slits
+      const f = a + Math.PI;                    // the picture opposite slit k
+      const isSeen = pictureFor(k) === seen;
+      el('path', { d: arc(P.r, f - STEP / 2 + 0.03, f + STEP / 2 - 0.03), fill: 'none', stroke: isSeen && openNow ? 'var(--red)' : '#b9b0a2', 'stroke-width': isSeen && openNow ? 4 : 2.5 }, strip);
+      const tx = P.cx + (P.r - 13) * Math.sin(f), ty = P.cy + (P.r - 13) * Math.cos(f) + 4;
+      el('text', { x: tx, y: ty, 'text-anchor': 'middle', style: 'font-size:9px' }, strip).textContent = String(mod(k + N / 2, N) + 1);
+    }
+    sightOpen.style.opacity = openNow ? 1 : 0;
+    sightBlocked.style.opacity = openNow ? 0 : 1;
+    seenLabel.textContent = openNow ? `picture ${seen + 1} of 12` : 'the wall blocks the view';
+  }
+
+  // ---------- hints: where to put your hand (fade after the first hand spin) ----------
+  const hintE = el('g', { class: 'hint' }, elev);
+  {
+    // Fig. 1: a left-right arrow across the drum's body, under the slits
+    const y = E.top + E.h - 22, x0 = E.cx - 52, x1 = E.cx + 52;
+    el('line', { x1: x0, y1: y, x2: x1, y2: y }, hintE);
+    el('path', { d: `M${x0 + 8},${y - 5} L${x0},${y} L${x0 + 8},${y + 5}` }, hintE);
+    el('path', { d: `M${x1 - 8},${y - 5} L${x1},${y} L${x1 - 8},${y + 5}` }, hintE);
+    el('text', { x: E.cx, y: y - 9, 'text-anchor': 'middle' }, hintE).textContent = 'swipe';
+  }
+  let hinted = true;
+  const dropHints = () => { if (!hinted) return; hinted = false; hintE.classList.add('gone'); };
+
+  // ---------- Fig. 3: what the eye sees, with persistence ----------
+  const canvas = document.getElementById('z-view'), ctx = canvas.getContext('2d');
+  const sprite = new Image(); sprite.src = 'img/zoetrope-strip.jpg';
+  const FW = 360, FH = 428, TAU = 0.11;      // persistence time constant (a model, not a measurement)
+  ctx.fillStyle = '#38211A'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+  function showFrame(i, alpha) {
+    if (!sprite.complete) return;
+    ctx.globalAlpha = alpha;
+    ctx.drawImage(sprite, i * FW, 0, FW, FH, 0, 0, canvas.width, canvas.height);
+    ctx.globalAlpha = 1;
+  }
+
+  // which picture slit k shows: the one opposite it, so pictures advance as the drum turns
+  const pictureFor = k => mod(k - N / 2, N);
+
+  // ---------- loop ----------
+  let prevT = performance.now(), prevTheta = theta, flashes = [];
+
+  // The readout: the number follows the speed every frame; the sentence after it changes only when the
+  // rate has stayed past a threshold for HOLD ms, so it doesn't flicker when the rate sits near one.
+  const makeReadout = el => {
+    const n = document.createElement('b'), u = document.createElement('span'), m = document.createElement('span');
+    el.append(n, u, m);
+    const HOLD = 600; let kind = null, shown = null, cand = null, since = 0;
+    const put = (node, text) => { if (node.textContent !== text) node.textContent = text; };
+    return (t, k, num, unit, msg) => {
+      put(n, num === null ? '' : String(num));
+      put(u, num === null ? '' : ` ${unit}${num === 1 ? '' : 's'} a second. `);
+      if (msg !== cand) { cand = msg; since = t; }
+      if (k !== kind || (msg !== shown && t - since >= HOLD)) { kind = k; shown = msg; put(m, msg); }
+    };
+  };
+  const readout = makeReadout(document.getElementById('z-readout'));
+
+  function frame(t) {
+    const dt = Math.min(0.1, (t - prevT) / 1000); prevT = t;
+    if (!dragging) {
+      theta += speed * 2 * Math.PI * dt;
+      if (held) speed = held;
+      else { speed *= Math.exp(-dt / FRICTION); if (Math.abs(speed) < 0.02) speed = 0; }
+    }
+
+    // slits that passed the line of sight since the last frame
+    const n0 = Math.floor((prevTheta + SLIT / 2) / STEP), n1 = Math.floor((theta + SLIT / 2) / STEP);
+    // fade what the eye last saw
+    ctx.globalAlpha = 1 - Math.exp(-dt / TAU);
+    ctx.fillStyle = '#38211A'; ctx.fillRect(0, 0, canvas.width, canvas.height);
+    ctx.globalAlpha = 1;
+    const crossed = n1 !== n0;
+    if (crossed) {
+      const lo = Math.min(n0, n1) + 1, hi = Math.max(n0, n1);
+      for (let n = lo; n <= hi && n - lo < 3; n++) { showFrame(pictureFor(n), 1); flashes.push(t); }
+    }
+    // a slit sitting in the line of sight (slow or stopped)
+    const nearest = Math.round(theta / STEP);
+    const openNow = Math.abs(theta - nearest * STEP) <= SLIT / 2;
+    if (openNow) showFrame(pictureFor(nearest), 1);
+    prevTheta = theta;
+
+    drawElevation();
+    drawPlan(openNow || crossed, pictureFor(crossed ? n1 : nearest));
+
+    flashes = flashes.filter(x => t - x < 1000);
+    const pps = held ? Math.round(held * N) : flashes.length;   // a held speed is exact; a free one is counted
+    if (speed === 0 && !dragging) readout(t, 'still', null, '', 'The drum is still. Swipe it to spin it, or pick a speed below.');
+    else readout(t, 'moving', pps, 'picture', pps < 8 ? 'You see separate pictures, with the dark of the drum between them.' : pps < 12 ? 'The pictures start to join up.' : 'The pictures join into one moving couple.');
+    requestAnimationFrame(frame);
+  }
+
+  // ---------- controls ----------
+
+  // Swipe either drawing to spin the drum. While a finger is down the drum follows it;
+  // on release it keeps the finger's speed and coasts down.
+  function makeSpinnable(svg, vbW, vbH, deltaFor) {
+    let last = null;
+    const toVB = e => { const r = svg.getBoundingClientRect(); return [(e.clientX - r.left) * vbW / r.width, (e.clientY - r.top) * vbH / r.height]; };
+    svg.addEventListener('pointerdown', e => {
+      release(); dropHints(); dragging = true; svg.classList.add('dragging'); try { svg.setPointerCapture(e.pointerId); } catch (_) {}
+      last = toVB(e); lastMoveT = performance.now(); dragVel = 0; speed = 0;
+    });
+    svg.addEventListener('pointermove', e => {
+      if (!dragging || !last) return;
+      const p = toVB(e), d = deltaFor(last, p);
+      theta += d; last = p;
+      const now = performance.now(), dt = Math.max(1, now - lastMoveT) / 1000; lastMoveT = now;
+      dragVel = 0.7 * dragVel + 0.3 * (d / (2 * Math.PI) / dt);
+    });
+    const end = () => {
+      if (!dragging) return;
+      dragging = false; last = null; svg.classList.remove('dragging');
+      if (performance.now() - lastMoveT > 120) dragVel = 0;   // a hold, not a flick
+      speed = Math.max(-MAXV, Math.min(MAXV, dragVel * FLICK));
+    };
+    svg.addEventListener('pointerup', end);
+    svg.addEventListener('pointercancel', end);
+    svg.addEventListener('keydown', e => {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+      e.preventDefault();
+      release();
+      const dir = e.key === 'ArrowRight' ? 1 : -1;
+      speed = Math.max(-MAXV, Math.min(MAXV, speed + 0.25 * dir));
+    });
+  }
+  // Fig. 1: a sideways swipe moves the near side of the drum
+  makeSpinnable(document.getElementById('z-elev'), 360, 330, (a, b) => (b[0] - a[0]) / E.rx);
+
+  requestAnimationFrame(frame);
+})();
+
+// ---------------- the mutoscope ----------------
+(() => {
+  const N = 120, STEP = 2 * Math.PI / N;  // cards drawn on the reel
+  const TEETH = 6;                       // teeth on the worm-gear: one tooth per crank turn, so N / TEETH = 20 cards a turn
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // The crank turns the worm once per turn; each worm turn moves the gear on by one tooth.
+  let psi = 0;                           // crank angle, radians
+  let lastCrankT = -1e9;                 // when the crank last moved by hand
+  let stepLeft = 0;                      // crank angle still to turn for "Release the next card"
+  const phiOf = p => -p / TEETH - 0.38;  // reel angle (starts with card 1 at the front of the pin); negative = anticlockwise, so the top moves left
+
+  const NS = 'http://www.w3.org/2000/svg';
+  const el = (tag, attrs, parent) => { const e = document.createElementNS(NS, tag); for (const k in attrs) e.setAttribute(k, attrs[k]); parent && parent.appendChild(e); return e; };
+  const mod = (a, m) => ((a % m) + m) % m;
+  const wrap = a => mod(a + Math.PI, 2 * Math.PI) - Math.PI;
+
+  // ---------- Fig. 1 geometry ----------
+  const C = { x: 220, y: 222 };          // reel centre
+  const R0 = 34, R1 = 134;               // cards run from the hub to here
+  const AP = 0.10, RP = 124;             // the pin: angle from straight up (clockwise +), radius
+  const AR = AP - 0.52;                  // a held card slips off the pin when its root reaches here
+  const GEAR = 24, YW = C.y - GEAR - 13; // worm-gear radius; worm shaft height
+  const polar = (r, a) => [C.x + r * Math.sin(a), C.y - r * Math.cos(a)];
+  const PIN = polar(RP, AP);
+  const EYE = { x: 26, y: 64 };
+
+  const art = document.getElementById('m-reelArt');
+  // case A
+  el('rect', { class: 'line', x: 74, y: 44, width: 290, height: 312 }, art);
+  el('rect', { x: 80, y: 50, width: 278, height: 300, fill: 'none', stroke: '#b9b0a2', 'stroke-width': 1 }, art);
+  // cards
+  const cardsG = el('g', {}, art);
+  const cards = [];
+  for (let k = 0; k < N; k++) cards.push(el('path', { fill: 'none', stroke: 'var(--ink)', 'stroke-width': 0.9 }, cardsG));
+  const front = el('path', { fill: 'none', stroke: 'var(--red)', 'stroke-width': 2.2 }, art);
+  // the pin e
+  el('circle', { cx: PIN[0], cy: PIN[1], r: 3.6, fill: 'var(--paper)', stroke: 'var(--ink)', 'stroke-width': 1.4 }, art);
+  // worm-gear c on the reel
+  const gearG = el('g', {}, art);
+  // worm d and its shaft, with crank d′ outside the case
+  el('line', { x1: 44, y1: YW, x2: 352, y2: YW, stroke: 'var(--ink)', 'stroke-width': 2 }, art);
+  const WX0 = 176, WX1 = 268;
+  el('rect', { x: WX0, y: YW - 8, width: WX1 - WX0, height: 16, fill: 'var(--paper)', stroke: 'var(--ink)', 'stroke-width': 1.3 }, art);
+  const threads = el('g', {}, art);
+  const crank = el('g', {}, art);
+  // sight line and eye
+  const sight = el('line', { x1: EYE.x + 10, y1: EYE.y + 6, x2: PIN[0], y2: PIN[1], stroke: 'var(--red)', 'stroke-width': 1.3, 'stroke-dasharray': '5 3' }, art);
+  el('path', { class: 'line', d: `M${EYE.x-13},${EYE.y-6} Q${EYE.x+2},${EYE.y-12} ${EYE.x+13},${EYE.y+4} Q${EYE.x-2},${EYE.y+10} ${EYE.x-13},${EYE.y-6} Z` }, art);
+  el('circle', { cx: EYE.x + 3, cy: EYE.y, r: 3, fill: 'var(--ink)' }, art);
+  el('text', { x: EYE.x - 14, y: EYE.y - 16, class: 'lbl-strong' }, art).textContent = 'eye';
+
+  // labels, fixed
+  const label = (x, y, letter, words, anchor = 'start', lx, ly) => {
+    if (lx !== undefined) el('line', { x1: lx[0], y1: lx[1], x2: ly[0], y2: ly[1], stroke: 'var(--faint)', 'stroke-width': 0.8 }, art);
+    const t = el('text', { x, y, 'text-anchor': anchor }, art);
+    const l = el('tspan', { class: 'letter' }, t); l.textContent = letter + ' ';
+    const w = el('tspan', {}, t); w.textContent = words;
+  };
+  label(PIN[0] + 40, PIN[1] - 26, 'e', 'pin', 'start', [PIN[0] + 4, PIN[1] - 4], [PIN[0] + 36, PIN[1] - 22]);
+  label(372, YW + 4, 'd', 'worm', 'start', [WX1 + 2, YW], [368, YW]);
+  label(36, YW + 52, 'd′', 'crank', 'middle');
+
+  // ---------- Fig. 1: the crank end on, the one place to turn it ----------
+  const D = { x: 120, y: 120, r: 74 };
+  const dialArt = document.getElementById('m-dialArt');
+  el('circle', { cx: D.x, cy: D.y, r: 112, fill: '#F1EBD6', stroke: '#ddd6c4', 'stroke-width': 1 }, dialArt);
+  el('circle', { cx: D.x, cy: D.y, r: D.r, fill: 'none', stroke: 'var(--faint)', 'stroke-width': 1, 'stroke-dasharray': '3 5' }, dialArt);
+  // a clockwise arrow round the outside, to say which way
+  {
+    const R = 96, a0 = -2.4, a1 = -0.9;   // angles from straight up, clockwise
+    const pt = a => [D.x + R * Math.sin(a), D.y - R * Math.cos(a)];
+    const [x0, y0] = pt(a0), [x1, y1] = pt(a1);
+    const g = el('g', { class: 'hint', id: 'm-hint' }, dialArt);
+    el('path', { d: `M${x0},${y0} A${R},${R} 0 0 1 ${x1},${y1}` }, g);
+    const tx = Math.cos(a1), ty = Math.sin(a1);  // direction of travel at the arrow's end
+    el('path', { d: `M${x1 + 7 * tx},${y1 + 7 * ty} L${x1 - 4 * ty - 3 * tx},${y1 + 4 * tx - 3 * ty} L${x1 + 4 * ty - 3 * tx},${y1 - 4 * tx - 3 * ty} Z`, style: 'fill:var(--red);stroke:none' }, g);
+    el('text', { x: x1 - 12, y: y1 - 12, 'text-anchor': 'end' }, g).textContent = 'turn';   // beside the arrow's tip
+  }
+  const dialArm = el('line', { x1: D.x, y1: D.y, x2: D.x, y2: D.y + D.r, stroke: 'var(--ink)', 'stroke-width': 9, 'stroke-linecap': 'round' }, dialArt);
+  el('circle', { cx: D.x, cy: D.y, r: 10, fill: 'var(--paper)', stroke: 'var(--ink)', 'stroke-width': 2 }, dialArt);
+  const dialKnob = el('circle', { cx: D.x, cy: D.y + D.r, r: 17, fill: 'var(--red)', stroke: 'var(--ink)', 'stroke-width': 1.5 }, dialArt);
+  { const t = el('text', { x: D.x + 16, y: D.y - 12, class: 'letter' }, dialArt); t.textContent = 'd′'; }
+  label(372, C.y + 40, 'c', 'worm-gear', 'start', [C.x + GEAR + 4, C.y + 8], [368, C.y + 36]);
+  label(372, C.y + 120, 'a′', 'cards', 'start', [C.x + 96, C.y + 86], [368, C.y + 116]);
+  label(352, 340, 'A', 'case', 'end');
+
+  function cardPath(k, phi, t) {
+    const a = wrap(phi + k * STEP);
+    const root = polar(R0, a);
+    let tip, held = false;
+    if (a <= AP && a > AR) {
+      // held: the root keeps turning, the top is caught at the pin, so the card bends
+      const u = (a - AR) / (AP - AR);
+      tip = polar(RP + (R1 - RP) * u, AP);
+      held = true;
+    } else {
+      const s = released[k] === undefined ? Infinity : (t - released[k]) / 1000;
+      if (s < 0.4 && a <= AR && a > AR - 1) {
+        // snapping free: a damped spring from the pin back to straight
+        const off = (AP - a) * Math.exp(-s / 0.045) * Math.cos(s * 2 * Math.PI / 0.13);
+        const r = R1 - (R1 - RP) * Math.exp(-s / 0.03);
+        tip = polar(r, a + off);
+      } else {
+        tip = polar(R1, a);
+      }
+    }
+    const d = Math.hypot(tip[0] - root[0], tip[1] - root[1]) * 0.55;
+    const ctl = [root[0] + d * Math.sin(a), root[1] - d * Math.cos(a)];
+    return { a, held, d: `M${root[0].toFixed(1)},${root[1].toFixed(1)} Q${ctl[0].toFixed(1)},${ctl[1].toFixed(1)} ${tip[0].toFixed(1)},${tip[1].toFixed(1)}`, mid: [(root[0] + 2 * ctl[0] + tip[0]) / 4, (root[1] + 2 * ctl[1] + tip[1]) / 4] };
+  }
+
+  function drawReel(phi, t) {
+    let frontK = -1, frontA = Infinity, frontD = '', frontMid = PIN;
+    for (let k = 0; k < N; k++) {
+      const c = cardPath(k, phi, t);
+      cards[k].setAttribute('d', c.d);
+      if (c.held && c.a < frontA) { frontA = c.a; frontK = k; frontD = c.d; frontMid = c.mid; }
+    }
+    front.setAttribute('d', frontD);
+    sight.setAttribute('x2', frontMid[0].toFixed(1)); sight.setAttribute('y2', frontMid[1].toFixed(1));
+
+    gearG.textContent = '';
+    el('circle', { cx: C.x, cy: C.y, r: GEAR, fill: 'var(--paper)', stroke: 'var(--ink)', 'stroke-width': 1.3 }, gearG);
+    el('circle', { cx: C.x, cy: C.y, r: GEAR - 9, fill: 'none', stroke: 'var(--ink)', 'stroke-width': 1 }, gearG);
+    el('circle', { cx: C.x, cy: C.y, r: 3.5, fill: 'var(--ink)' }, gearG);
+    for (let i = 0; i < TEETH; i++) {
+      const a = phi + i * 2 * Math.PI / TEETH;
+      const [x0, y0] = polar(GEAR, a), [x1, y1] = polar(GEAR + 6, a);
+      el('line', { x1: x0, y1: y0, x2: x1, y2: y1, stroke: 'var(--ink)', 'stroke-width': 4 }, gearG);
+    }
+    for (let i = 0; i < 6; i++) {
+      const a = phi + i * Math.PI / 3;
+      const [x0, y0] = polar(4, a), [x1, y1] = polar(GEAR - 9, a);
+      el('line', { x1: x0, y1: y0, x2: x1, y2: y1, stroke: 'var(--ink)', 'stroke-width': 1.6 }, gearG);
+    }
+    return frontK;
+  }
+
+  function drawDrive(p) {
+    // worm threads travel along the shaft as it turns, one pitch per turn
+    threads.textContent = '';
+    const pitch = 10, L = WX1 - WX0 - 6, shift = (p / (2 * Math.PI)) * pitch;
+    for (let i = 0; i * pitch < L + pitch; i++) {
+      const x = WX0 + 3 + mod(i * pitch - shift, L);
+      el('line', { x1: x, y1: YW - 8, x2: Math.min(x + 5, WX1), y2: YW + 8, stroke: 'var(--ink)', 'stroke-width': 1.1 }, threads);
+    }
+    // the crank turns in a plane across the shaft, so from the side its arm grows and shrinks
+    crank.textContent = '';
+    const arm = 24 * Math.cos(p), hx = 44, hy = YW + arm;
+    el('line', { x1: hx, y1: YW, x2: hx, y2: hy, stroke: 'var(--ink)', 'stroke-width': 3, 'stroke-linecap': 'round' }, crank);
+    el('line', { x1: hx, y1: hy, x2: hx - 18, y2: hy, stroke: 'var(--ink)', 'stroke-width': 5, 'stroke-linecap': 'round' }, crank);
+    // Fig. 3: the same crank seen end on. Only the arm and handle move.
+    const kx = D.x - D.r * Math.sin(p), ky = D.y + D.r * Math.cos(p);
+    dialArm.setAttribute('x2', kx); dialArm.setAttribute('y2', ky);
+    dialKnob.setAttribute('cx', kx); dialKnob.setAttribute('cy', ky);
+  }
+
+  // ---------- Fig. 2: the card in view ----------
+  const canvas = document.getElementById('m-view'), ctx = canvas.getContext('2d');
+  // The film: 440 cards cut from a Biograph film of 1899, 100 to a contact sheet
+  const FILM = { count: 440, fw: 304, fh: 180, cols: 10, per: 100 };
+  const sheets = [0, 1, 2, 3, 4].map(i => { const im = new Image(); im.src = `img/mckinley-${i}.jpg`; return im; });
+  const FW = FILM.fw, FH = FILM.fh, FLIP = 0.09;
+  let leaving = null;                     // leaving: {pic, t}
+  const card = (pic, dx, dy, dw, dh) => {   // draw film card pic, if its sheet has loaded
+    const im = sheets[Math.floor(pic / FILM.per)], k = pic % FILM.per;
+    if (!im.complete || !im.naturalWidth) return false;
+    ctx.drawImage(im, (k % FILM.cols) * FW, Math.floor(k / FILM.cols) * FH, FW, FH, dx, dy, dw, dh); return true;
+  };
+  function drawView(pic, t) {
+    const W = canvas.width, H = canvas.height;
+    if (!card(pic, 0, 0, W, H)) return;
+    // show the card flipping away only when cranking slowly; at speed the flips would shade the picture and flicker
+    const slow = releases.filter(x => t - x < 1000).length < 4;
+    if (leaving && !reduce && slow) {
+      const p = (t - leaving.t) / 1000 / FLIP;
+      if (p < 1) {
+        // the released card drops away from the top edge, hinged at the bottom where it is held to the reel
+        const h = H * Math.cos(p * Math.PI / 2);
+        card(leaving.pic, 0, H - h, W, h);
+        ctx.fillStyle = `rgba(56,33,26,${0.55 * p})`; ctx.fillRect(0, H - h, W, h);
+      } else leaving = null;
+    }
+  }
+
+  // ---------- loop ----------
+  const released = [];
+  let shown = 0;                         // cards released since the start: the film runs on, it doesn't loop back after twelve
+
+  // The readout: the number follows the speed every frame; the sentence after it changes only when the
+  // rate has stayed past a threshold for HOLD ms, so it doesn't flicker when the rate sits near one.
+  const makeReadout = el => {
+    const n = document.createElement('b'), u = document.createElement('span'), m = document.createElement('span');
+    el.append(n, u, m);
+    const HOLD = 600; let kind = null, shown = null, cand = null, since = 0;
+    const put = (node, text) => { if (node.textContent !== text) node.textContent = text; };
+    return (t, k, num, unit, msg) => {
+      put(n, num === null ? '' : String(num));
+      put(u, num === null ? '' : ` ${unit}${num === 1 ? '' : 's'} a second. `);
+      if (msg !== cand) { cand = msg; since = t; }
+      if (k !== kind || (msg !== shown && t - since >= HOLD)) { kind = k; shown = msg; put(m, msg); }
+    };
+  };
+  const readout = makeReadout(document.getElementById('m-readout'));
+  let prevT = performance.now(), prevPhi = phiOf(psi), releases = [], prevFront = -1;
+
+  function frame(t) {
+    const dt = Math.min(0.1, (t - prevT) / 1000); prevT = t;
+    // no momentum: the worm turns only while the crank does, so the cards stop when the hand stops
+    if (stepLeft > 0) { const d = Math.min(stepLeft, 2 * Math.PI * 1.2 * dt); psi += d; stepLeft -= d; }
+    const phi = phiOf(psi);
+
+    // cards whose root passed the release angle since the last frame
+    for (let k = 0; k < N; k++) {
+      const a0 = wrap(prevPhi + k * STEP), a1 = wrap(phi + k * STEP);
+      if (a0 > AR && a1 <= AR && a0 - a1 < 1) { released[k] = t; releases.push(t); leaving = { pic: shown % FILM.count, t }; shown++; }
+    }
+    prevPhi = phi;
+
+    const frontK = drawReel(phi, t);
+    drawDrive(psi);
+    const pic = shown % FILM.count;
+    drawView(pic, t);
+    if (pic + 1 !== +dial.getAttribute('aria-valuenow')) dial.setAttribute('aria-valuenow', pic + 1);
+
+    releases = releases.filter(x => t - x < 1000);
+    const pps = releases.length;
+    if (pps === 0 && stepLeft <= 0 && t - lastCrankT > 400) readout(t, 'still-' + pic, null, '', `Card ${pic + 1} of ${FILM.count} is held at the pin. Turn the crank in Fig. 1, clockwise.`);
+    else if (pps === 0) readout(t, 'bending', null, '', 'Keep turning: the next card is bending against the pin.');
+    else readout(t, 'moving', pps, 'card', pps < 8 ? 'You see each card snap past, like a flip book thumbed slowly.' : pps < 14 ? 'The pictures start to join up.' : 'The pictures join into one moving scene.');
+    requestAnimationFrame(frame);
+  }
+
+  // ---------- controls ----------
+  const oneCard = () => { stepLeft += STEP * TEETH; };   // one card's worth of crank
+  document.getElementById('m-step').addEventListener('click', oneCard);
+
+  // Turn the crank by turning its handle in Fig. 3: the crank follows the finger's angle round
+  // the axle. Backward turning builds a debt that forward turning must undo first, because a
+  // released card can't climb back past the pin.
+  const dial = document.getElementById('m-dial');
+  let turn = null;                       // {angle, debt}
+  const dialAngle = e => {
+    const r = dial.getBoundingClientRect();
+    const x = (e.clientX - r.left) * 240 / r.width - D.x, y = (e.clientY - r.top) * 240 / r.height - D.y;
+    return Math.hypot(x, y) < 12 ? null : Math.atan2(-x, y);   // same convention as the handle
+  };
+  dial.addEventListener('pointerdown', e => {
+    try { dial.setPointerCapture(e.pointerId); } catch (_) {}
+    dial.classList.add('turning');
+    turn = { angle: dialAngle(e), debt: 0 };
+  });
+  dial.addEventListener('pointermove', e => {
+    if (!turn) return;
+    const a = dialAngle(e);
+    if (a === null) return;
+    if (turn.angle !== null) {
+      const net = turn.debt + wrap(a - turn.angle);
+      if (net > 0) { psi += net; turn.debt = 0; lastCrankT = performance.now(); document.getElementById('m-hint').classList.add('gone'); }
+      else turn.debt = Math.max(-Math.PI, net);
+    }
+    turn.angle = a;
+  });
+  const endTurn = () => { turn = null; dial.classList.remove('turning'); };
+  dial.addEventListener('pointerup', endTurn);
+  dial.addEventListener('pointercancel', endTurn);
+  dial.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowUp') { e.preventDefault(); oneCard(); } });
+
+  requestAnimationFrame(frame);
+})();
+</script>
+</body>
+</html>
