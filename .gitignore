@@ -3,6 +3,7 @@ _site
 .jekyll-metadata
 
 .claude/settings.local.json
+.claude/settings.json
 
 _posts/.DS_Store
 
