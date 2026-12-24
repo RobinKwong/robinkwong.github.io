@@ -1,7 +1,7 @@
 ---
 layout: site
 ---
-<div class="post lt"><div class="label">{% if page.kind %}<b>{{ page.kind }}</b>{% endif %}{{ page.date | date: "%-d %B %Y" }}{% if page.object %}{% include greenhouse-object.html %}{% endif %}</div><div>
+<div class="post lt"><div class="label">{% if page.kind %}<b>{{ page.kind }}</b>{% endif %}{{ page.date | date: "%-d %B %Y" }}{% if page.object %}{% include greenhouse-object.html %}{% elsif page.garden %}<a class="gh-crumb" href="/garden/">In the {{ page.garden }}</a>{% endif %}</div><div>
 <h1{% if page.lang %} lang="{{ page.lang }}"{% endif %}>{{ page.title | smartify }}</h1>{% if page.dek %}<p class="dek">{{ page.dek | smartify }}</p>{% endif %}
 <div class="body">
 {{ content }}

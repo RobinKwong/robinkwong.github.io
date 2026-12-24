@@ -50,9 +50,10 @@ footer.colophon{max-width:calc(var(--label) + var(--gap) + var(--col));margin:40
 @media (pointer:coarse){header.site nav a,header.site a.name,ul.posts a,.dl a,footer.colophon a{padding:6px 0}}
 
 /* Plate credits in the footer (home page and the greenhouse pages). */
-footer.plates{font:400 14px/1.45 'Newsreader',serif;margin-top:72px;padding-top:14px}
-footer.plates i{font-style:italic}
-@media (min-width:761px){footer.plates{padding-left:calc(24px + var(--label) + var(--gap))}}
+footer.colophon p{margin:0}
+footer.colophon .credit{font:400 14px/1.45 'Newsreader',serif;margin-bottom:14px}
+footer.colophon .credit i{font-style:italic}
+@media (min-width:761px){footer.colophon .credit{padding-left:calc(var(--label) + var(--gap))}}
 
 /* Even out ragged last lines (craft rulebook E10, design QA 21 December 2026). */
 h1,h2,h3{text-wrap:balance}

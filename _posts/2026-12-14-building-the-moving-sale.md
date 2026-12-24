@@ -5,6 +5,7 @@ tags: [claude, building, product, moving]
 permalink: /building-the-moving-sale/
 group: main
 kind: Essay
+garden: potting shed
 ---
 
 In September, I found myself with just six weeks to completely empty my flat in Astoria before moving to London at the beginning of November. I had about 470 things that needed a home. How did I know that number? I did a full inventory of everything I possessed.

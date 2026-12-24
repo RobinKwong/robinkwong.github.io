@@ -12,11 +12,11 @@
 <link rel="canonical" href="{{ page.url | replace:'index.html','' | absolute_url }}">
 <link rel="alternate" type="application/rss+xml" title="{{ site.title }}" href="/feed.xml">
 <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32"><link rel="icon" type="image/png" href="/favicon-16x16.png" sizes="16x16"><link rel="apple-touch-icon-precomposed" sizes="152x152" href="/apple-touch-icon-152x152.png">
-<link rel="stylesheet" href="/assets/css/site.css">{% if page.css %}<link rel="stylesheet" href="/assets/css/{{ page.css }}.css">{% endif %}
+{% assign v = site.time | date: "%s" %}<link rel="stylesheet" href="/assets/css/site.css?v={{ v }}">{% if page.css %}<link rel="stylesheet" href="/assets/css/{{ page.css }}.css?v={{ v }}">{% endif %}
 </head>
 <body>
 <header class="site"><a class="name" href="/">Robin Kwong</a><nav><a href="/about/"{% if page.nav == "about" %} aria-current="page"{% endif %}>About</a><a href="/writing/"{% if page.nav == "writing" %} aria-current="page"{% endif %}>Writing</a><a href="/speaking/"{% if page.nav == "speaking" %} aria-current="page"{% endif %}>Speaking</a><a href="/#contact">Contact</a></nav></header><main>
 {{ content }}
-</main>{% if page.object %}{% assign fn = site.data.greenhouse[page.object].credit %}{% else %}{% assign fn = page.footer_note %}{% endif %}{% if fn %}<footer class="colophon plates">{{ fn }}</footer>{% else %}<footer class="colophon">Robin Kwong · <a href="/about/">About</a> · <a href="/writing/">Writing</a> · <a href="/speaking/">Speaking</a> · <a href="/feed.xml">RSS</a></footer>{% endif %}
+</main>{% if page.object %}{% assign fn = site.data.greenhouse[page.object].credit %}{% else %}{% assign fn = page.footer_note %}{% endif %}<footer class="colophon">{% if fn %}<p class="credit">{{ fn }}</p>{% endif %}<p class="links">Robin Kwong · <a href="/about/">About</a> · <a href="/writing/">Writing</a> · <a href="/speaking/">Speaking</a> · <a href="/garden/"{% if page.url == "/garden/" %} aria-current="page"{% endif %}>Garden</a> · <a href="/feed.xml">RSS</a></p></footer>
 </body>
 </html>
